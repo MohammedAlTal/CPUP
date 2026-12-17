@@ -67,7 +67,7 @@ We used two evaluations, one for typical accuracy and one for finding unusual re
 
 ## Implementation
 
-Our analysis is implemented in Python (NumPy, pandas, scikit-learn) and is available in the project [repository](https://github.com/MohammedAlTal/CDSE). Marker lists, gene identifiers, pair assignments and control membership are stored separately from the code, and the repository README gives the commands to reproduce the reported results.
+Our analysis is implemented in Python (NumPy, pandas, scikit-learn) and is available in the project [repository](https://github.com/MohammedAlTal/CPUP). Marker lists, gene identifiers, pair assignments and control membership are stored separately from the code, and the repository README gives the commands to reproduce the reported results.
 
 **Table 2.** Marker genes for the four programs in the initial K562 analysis.
 

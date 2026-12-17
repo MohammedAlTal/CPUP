@@ -9,8 +9,8 @@ The authors’ revised BMEN4480 manuscript presents the rationale, principal res
 | File | Description |
 | --- | --- |
 | [study_paper_report.md](study_paper_report.md) | Current report with the expanded Figure 3 and benchmark comparisons. |
-| [study_paper_transcription.md](study_paper_transcription.md) | Faithful Markdown conversion of the reviewed PDF, including its original figures and captions. |
-| [study_paper_report.pdf](study_paper_report.pdf) | “Predicting cell-program responses to paired genetic perturbations from single-gene measurements,” by Mohammed Al-Tal and Chunni Ji. Revised 12-page course manuscript. |
+| [study_paper_transcription.md](study_paper_transcription.md) | Transcription of the earlier reviewed report with its original three figures and captions. The repository link points to the public release. |
+| [study_paper_report.pdf](study_paper_report.pdf) | PDF edition of the current Markdown report, including the expanded network in Figure 3 and benchmark results in Figure 4. |
 
 The original illustrations embedded in the transcription are [Figure 1](study_paper_figureOne.png), [Figure 2](study_paper_figureTwo.png) and [Figure 3](study_paper_figureThree.png).
 

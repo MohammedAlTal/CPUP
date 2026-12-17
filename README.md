@@ -2,7 +2,7 @@
 
 **How well can we predict what two gene perturbations do together from measurements of what each does alone?** A screen of 100 genes has 100 single perturbations but 4,950 possible pairs. CPUP studies which pairs can be understood from their singles and which produce an unexpected RNA response.
 
-We measure a **cell program** by averaging changes in RNA for a fixed set of marker genes. For example, the replication program uses four genes that cells express as they prepare to copy DNA. Its score tells us how the abundance of those transcripts changed relative to control cells. We can check a prediction because both screens measured cells carrying the actual pair. [Read the manuscript](paper/study_paper/study_paper_report.md) · [Download the reviewed PDF](paper/study_paper/study_paper_report.pdf) · [Scientific appendix](paper/suppl_notes/suppl_notes_appendix.md)
+We measure a **cell program** by averaging changes in RNA for a fixed set of marker genes. For example, the replication program uses four genes that cells express as they prepare to copy DNA. Its score tells us how the abundance of those transcripts changed relative to control cells. We can check a prediction because both screens measured cells carrying the actual pair. [Read the manuscript](paper/study_paper/study_paper_report.md) · [Read the PDF edition](paper/study_paper/study_paper_report.pdf) · [Scientific appendix](paper/suppl_notes/suppl_notes_appendix.md)
 
 ## What we found
 

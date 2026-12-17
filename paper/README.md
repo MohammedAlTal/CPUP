@@ -2,7 +2,7 @@
 
 The authors’ revised BMEN4480 report is the primary account of the study. Earlier drafts and supplements document how the analyses were developed.
 
-[Repository guide](../README.md) · [Revised manuscript](study_paper/study_paper_report.md) · [Original PDF](study_paper/study_paper_report.pdf)
+[Repository guide](../README.md) · [Revised manuscript](study_paper/study_paper_report.md) · [Current PDF](study_paper/study_paper_report.pdf)
 
 The [Markdown transcription](study_paper/study_paper_transcription.md) preserves the figures and captions from the reviewed PDF. The current report adds the expanded network and published benchmark comparisons. The [earlier draft](first_draft/paper_manuscript_draft.md) and its supplement use the earlier numbering.
 

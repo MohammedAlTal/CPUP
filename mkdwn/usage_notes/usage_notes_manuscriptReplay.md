@@ -1,6 +1,6 @@
 # Reproduce the five figures registered for the earlier manuscript
 
-These five comparisons were registered for the [earlier manuscript](../../paper/first_draft/paper_manuscript_draft.md). The [revised team report](../../paper/study_paper/study_paper_report.pdf) presents three figures and uses its own numbering. Its Figure 3 compares measured and predicted relationships among four Norman programs.
+The replay covers the five comparisons registered for the earlier manuscript draft. The original course report presented three figures, including a comparison of measured and predicted relationships among four Norman programs in Figure 3. The current manuscript expands that comparison to ten programs and adds the benchmark results in Figure 4. [Earlier draft](../../paper/first_draft/paper_manuscript_draft.md) · [Original course report transcription](../../paper/study_paper/study_paper_transcription.md) · [Current PDF](../../paper/study_paper/study_paper_report.pdf)
 
 The historical replay at commit `a14763a022477eeaf27eed375eb9c9a6a6cb722c` matched all five main PNG files byte for byte. It verified 76 data and reference file hashes and recorded 88 loaded source modules. All forecast, technical-repeat, marker attribution and benchmark checks listed below passed. [Execution receipt](../../stats/study_check/study_check_receipt.json)
 
