@@ -1,0 +1,33 @@
+{
+  "protocol_commit": "360c017758e8ef3f17b0b77aa9c1b24474333690",
+  "program_id": "ribosome_biogenesis_nucleolar",
+  "input_sha256": {
+    "mkd/project/planning/external/mediator-pair-design.md": "b1cb6c046c35d7ea40bfb892a972fb83ef90119487454eeb2955308980e650b3",
+    "results/cohort_audit/external-pair-support.csv": "cbf1d771488791b0ec471cf8d0d6254d70f5d801d7bbc395284d2455ea6aef76",
+    "results/mediator_pairs/source/guide-order-support.csv": "ccff3d84dbc791baaa89fe8ca60eb332e72bd151374f91d64c999eef663baaa7",
+    "results/knockdown_replication/measurement-manifest.json": "47a0c87d717672d9a32a41d7d2e78f590809b05c8041049292b416f0789c9f3d",
+    "results/knockdown_replication/pair-support.csv": "a541f31588d791e49967994d209d725caf254487f90517e28410ba798dc35971",
+    "results/knockdown_replication/full-residuals.csv.gz": "74b23854f0efdef0c6957f010b06b67db2934568a1fbde30de5d4fa4f7f490c3",
+    "results/knockdown_replication/half-residuals.csv.gz": "499a1b46d0e374e6eba7ef2c3f04f9d81c076d3a05289a822cfef9ac1c72884b",
+    "results/knockdown_replication/guide-order-residuals.csv.gz": "cc76d71da2c5b300933ef67790a7b418010d78e322b9fc247d124a80f6ee459b",
+    "results/knockdown_replication/evaluation-manifest.json": "9d4cda030446b686a93e0ed98fb4c4b45936348d958b1d95a2eb031fc0838ef5",
+    "results/knockdown_replication/event-cutoffs.csv": "5c1919045b8ea7c5eeaf563cd5724e1f75fbb433676ee155be150454c86f0876"
+  },
+  "counts": {
+    "assayed": 15,
+    "pooled_eligible": 10,
+    "order_eligible": 8,
+    "pooled_above": 3,
+    "all_orders_above": 1,
+    "strict_above": 1,
+    "pooled_below": 0,
+    "all_orders_below": 0,
+    "strict_below": 0
+  },
+  "output_sha256": {
+    "pair-comparison.csv": "b74a644ca99326062888447c9e2e9ee3cbcdecc252f6c63553ab8a63599d860a",
+    "order-views.csv": "2bc54839c1a62432c9a6d532763b56381055861ac26d65f4ecd0f90fec6866c0",
+    "pooled-views.csv": "930bde2ee8ed61fc32b3dee18cde717bd20659cb92d21f76bef7c74bd46e9531",
+    "mixed-half-views.csv": "02281a80193d7fffd1d6fd00c7a34f4757224fc6d18aeca44cbad40ff1787cac"
+  }
+}

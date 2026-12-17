@@ -1,0 +1,248 @@
+{
+  "protocol_commit": "8b20fc0964869c86d42c93e7dee64b5e22afbfdb",
+  "input_sha256": {
+    "mkd/project/planning/models/half-cell-ranking-protocol.md": "e5e29b2370df0fd581e7e289da1b8722bc09991327edbcaecd684e369faca65c",
+    "results/addition_scales/measurement-manifest.json": "8ed2b9d024f531190672f1aa7f65bacc46e606bfb20ac5596b6bb236a14e4f2b",
+    "results/program_errors/robustness/manifest.json": "57b0ac2cbcfe62c4e8fb810fe9a63a1014c723a002d83a3db8bacf7213833df3",
+    "results/shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+    "results/addition_scales/program-forecasts.csv": "33c84cfa705eb4cecfba77f695a47d850c3737b0a0deaa4ac4b086f75ac12a00",
+    "results/shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "results/program_errors/robustness/half-scores.csv": "7d00498fa5ddffa60956915aa836f73083101b7fed65c6fd1bbbf12a8090e3ea"
+  },
+  "scope": "Norman: 104 development double conditions, 105 single conditions, independent S/D controls.",
+  "programs": 32,
+  "markers": 749,
+  "seeds": [
+    4480,
+    4481,
+    4482,
+    4483,
+    4484,
+    4485,
+    4486,
+    4487,
+    4488,
+    4489
+  ],
+  "half_assignment": "Sort barcodes then apply response_half_mask within condition role, condition and lane.",
+  "halves": {
+    "4480": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "5c5301a3b34ffe4b71963fbf7c32688f5e5cc990e81d45ed57685ec58d06d407"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "fc4f6f665db7e22158a36af582e07932f825bee5f0d905e8034ea97fe2ab1cb7"
+      }
+    },
+    "4481": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "6d5a0b767ce22aae5ea943b71d83ff002efb47c99eec805aa00c31f2b0a51603"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "acdf295baafce0b2faf2bd0462869d2ee0bbb510ea491e0801ea6092a077c595"
+      }
+    },
+    "4482": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "857b498daf4cc46bce799c9a0c486e4da2e81c10b452bca5709614927ddfd0ab"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "dc078c753be570519528944b053a219d4b8ffcef8365ce47e4dea5ae9dd5337c"
+      }
+    },
+    "4483": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "db1f86112d4c8c5f12d2b7f358646fec7252801d5dcd7c986a807a743c509980"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "bc04416bf669fd60fc2eabbb6a9c91caaaf637937809589762ad2e592512814a"
+      }
+    },
+    "4484": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "3302213a1a37e600dd32ca7c4d079d9f88186fc7c348ee89b56a332a7976ce9c"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "4f6100e28d7b86322d124511ff13afc8a118ec37441b718de26c8f8eedeec13f"
+      }
+    },
+    "4485": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "beef2b9185628c65b0fc7940bf40be617595172a178642f952252a12f4573c74"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "49059b9db480bcd08e565d995b8c4db5079167d5c3bc895f2a95dd1f2dce5788"
+      }
+    },
+    "4486": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "7ded82eb1fd282b08935319a13fecb678db496129b63c9ea0e5e7f43ffe5d43e"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "8b09c2f2c17277b1d7d11848d2963961474d05da8887e515b9ac3e46411448d4"
+      }
+    },
+    "4487": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "e1ee3edab119b576291cb6bc980696d1a1b78d6a87bfe9ec20b232d7db037acf"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "a02322e7f4e3206a56e446f095bbcca123a180578088354b3f6b22e738d2d970"
+      }
+    },
+    "4488": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "cf6a83c738d19db651daa569bae996718e9d55089e3158cddcf58cd2a636b81e"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "ff9a9e953b11173b9e62ea1cc796e8f0341f011bbd06dad7e9ca9251fc794aed"
+      }
+    },
+    "4489": {
+      "A": {
+        "cell_counts": {
+          "single": 23634,
+          "development": 14141,
+          "D_control": 1213,
+          "S_control": 1212
+        },
+        "sorted_barcodes_sha256": "a8aa507572203b580c8ca953d9900ded80ba7356b7847b45bed193e99538c735"
+      },
+      "B": {
+        "cell_counts": {
+          "single": 23635,
+          "development": 14140,
+          "S_control": 1213,
+          "D_control": 1212
+        },
+        "sorted_barcodes_sha256": "c480af9d2313f58c4de4948dbe937bf20469e331170cba6dab4ae0e4f7e286f4"
+      }
+    }
+  },
+  "recombined_condition_lane_counts_sha256": "d86fc0eeece3c3567e48a20998caab4355c2cd2df13523149840b29463a68d15",
+  "seed_4480_verification": {
+    "A": {
+      "max_abs_difference_prior_unbounded_log_residual": 2.2856383452563023e-11,
+      "physical_log_floor_affected_observations": 0
+    },
+    "B": {
+      "max_abs_difference_prior_unbounded_log_residual": 3.3942626487259986e-11,
+      "physical_log_floor_affected_observations": 3
+    }
+  },
+  "residual_units": "Original full single-response scales in each readout.",
+  "boundary": "Floor each negative predicted marker CPM at zero before program aggregation.",
+  "n_half_observations": 66560,
+  "output_sha256": {
+    "half-residuals.csv.gz": "94bf85447559d0bb80975d42fa44e522b375ee68e227c92e9479cab855b0d7a4",
+    "half-measurements.csv.gz": "2e0db8300e093ab7eaa499242cbf8c544b0490c083722d798b876bf404c135a3"
+  }
+}

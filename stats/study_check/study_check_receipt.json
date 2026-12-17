@@ -1,0 +1,491 @@
+{
+  "git_commit": "a14763a022477eeaf27eed375eb9c9a6a6cb722c",
+  "clean_checkout": true,
+  "runtime": {
+    "system": "Darwin",
+    "system_release": "25.6.0",
+    "architecture": "arm64",
+    "python": "3.13.9",
+    "python_executable_sha256": "8116faf25ab40b24bc5cd512ba42e6186464892a6d5d696954f18bc2be4f1072",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.9",
+      "Pillow": "12.2.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "numeric_libraries": [
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "threading_layer": null,
+        "architecture": null
+      }
+    ],
+    "sha256": "6e43499da9923bc1dd5b9bb56762023e639bf50e2d5cf01f50c78bd897312138"
+  },
+  "input_and_reference_sha256": {
+    "results/cross_panel_inputs/norman.npz": "08d1df2d6b7be0b66b3a32ab68c9071aa8ae57a2448a0a224f471e0983f59d0f",
+    "results/cross_panel_inputs/wessels.npz": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+    "results/cross_panel_models/norman-donors.csv.gz": "3b161ff21dd79973b554dbe10447a19c930586d3b428561933e4b1c95e13a7f7",
+    "results/cross_panel_models/norman-predictions.csv.gz": "29a977a755b43726674a6f7413a9f0c1ac9448b7235b62a65ecdfa37a4687c21",
+    "results/cross_panel_models/wessels-donors.csv.gz": "f2d7409890df3b11f069534eaa45efc66367454fa436a4ca68a5ad06d05d55e0",
+    "results/cross_panel_models/wessels-predictions.csv.gz": "5f687d69c1c0f6f838c7b38e5eee477be0898528fb8af27c47d03e57b463f282",
+    "results/cross_panel_review/figures/measured-panel-gain.png": "6d4ec24d0a42a7536858b12e833cc805180084236bc678b7ad5d9e7d112992ed",
+    "results/cross_panel_review/overall.csv": "ad87f30b074065e23f9e729bc4b4ed237962aea1a36ece19a0b0ae120181eea7",
+    "results/cross_panel_review/pair-errors.csv.gz": "456a8250a7dfdb98db7c91c1429bce2a8865616e036e43018aa78282e648768c",
+    "results/cross_panel_review/parent-sensitivity.csv": "870ba7f3eff3dca8a627413580e768d546115dba95729b693478367f0e1a998f",
+    "results/cross_panel_review/primary-breakdown.csv": "41ecde804e250559b4dbb92f0ffb054a1b8a0e376a47252df85745fec4a5738a",
+    "results/cross_panel_review/primary-correlations.csv": "570a9e987b7942bec15a4a35b47366610fe46eed4103b3e2e335a78395455cf6",
+    "results/cross_panel_review/primary-events.csv": "641d1cb38a367eadf5d90d6e40a274715d09fd51895c64a98157f7014021d5cb",
+    "results/family_inputs/control-genes.csv": "1e089a85388b97976b063eeb2991b76ddd33d296c240e159a41c7e3fa0a20294",
+    "results/family_inputs/norman-memberships.csv": "40c5c1961b53217b0a6268399ce44ed0a6cb3ade0339a2ae00d9056e560652c2",
+    "results/family_inputs/norman.npz": "d7fe12d56d9e0b49d839fa2305e24031d7add8b18e206e1d6668691b3f4853b3",
+    "results/family_inputs/wessels-memberships.csv": "6dc5d49025b77ba2a828997ee320667eb5ddc265530dc76e33c5ea6fdd309d6c",
+    "results/family_inputs/wessels.npz": "b1d8f9acb6a2dd1e9fecc5cfeb1cf5932ae412ce7002f3014ebcfb6dde8b1631",
+    "results/grouping_control/grouping-manifest.json": "adb416bde6c23f8585f294f3f02cae447481dda0c9f195d05f930678530df60d",
+    "results/grouping_review/draw-scores.csv": "cc899f4c3e675f793a2f74d5e14a4aebe3c5d4e7b1b49185894c39147fe45325",
+    "results/interaction_retrieval/splits.csv": "6e1a7b413349907c30467bab1ab23ce1df159c1257a58885ad33bdef9eb9bed0",
+    "results/interaction_retrieval/summary.csv": "c18862fcbc118aa29aad695da76c27d47ab15a777ff4d142c9edea23d428a62e",
+    "results/mediator_followup/event-summary.csv": "40e161ec484516318020c8db82c8f6f7025947d25ba5b4075aed4949bb4e5337",
+    "results/mediator_followup/figures/guide-order-markers.png": "39e0b390375dd39789a98b5f6939fa86e9cb0f92db0dc12afc1e1d8020832e4d",
+    "results/mediator_followup/marker-contributions.csv": "200b10423684db9c36eb3b1d5588ef560cfd427233dadce0bf3d87ae87e30a03",
+    "results/mediator_followup/marker-drivers.csv": "02528b564467745078a5047316d7f187c5a5da865cfef797aefb9d5768a826ed",
+    "results/mediator_followup/marker-omissions.csv": "7f7d52d74ec5c97a9a84c43f5287b5e4db73bf7fe40fc204e3d65533c0341536",
+    "results/mediator_followup/order-summary.csv": "c44b63e581da1ea501f8542842069b3d08d2647542a13ed5f5ace31e255ecd77",
+    "results/mediator_followup/program-views.csv": "dec370635e3b071a753d177620977d97edcd91305c08fe97d1603d0baca528aa",
+    "results/mediator_followup/readout-leaders.csv": "9fe04d75106bedda3095d2471ca0248319312c121b966f4789f7daacdfb6bb5a",
+    "results/pair_split/pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "results/program_event_checks/event-repeatability.csv": "ac3f76e1a4a92fc61c42922044f321444d91330f99d0607ba4d0dcdcbb0d3cbb",
+    "results/program_event_checks/near-addition-bands.csv": "8523ae53a7e2f3845fb74fd1b91deeedd1879611d7654da273e6b03ede448022",
+    "results/program_event_checks/norman-halves.npz": "86ace2cc7f46797a91d3f7decfd8d272e5d3b3a7d13cf8e571f8f836c98080c7",
+    "results/program_event_checks/program-technical-checks.csv": "b03df587caace198fb3831de349001fe32c6eeaca1233aa4536a07a08c2fe5ca",
+    "results/program_event_checks/wessels-halves.npz": "8134c33e1e412be037f1ed5ac48688d460b6cd8a24746469d171049d53804891",
+    "results/program_event_forecasts/contrasts.csv": "09f67477d382fab5a9bd3370a2f0a46970ef8dd8fac8d5ccd22dbc474b33debc",
+    "results/program_event_forecasts/figures/program-event-recovery.png": "25a39b4724766a03c8b8db465907b80358e1d3cdaae02ced24dce050ef54f845",
+    "results/program_event_forecasts/fold-scores.csv": "8ec8802e3199ef011b0f56b9528b71468d21b62db067466aee8128fe0cd73a79",
+    "results/program_event_forecasts/metrics.csv": "f5394cae18abfc01e14463a1319ca27e6fee9c4bb97bcde6fdad9fb57cc1d15b",
+    "results/program_event_forecasts/predictions.csv.gz": "96f0a9a50b4545c631e7bb263a03f6da60af9ad41c7d77b251f85976addc821d",
+    "results/program_event_forecasts/program-scores.csv": "ab4d5e6248ebeaf8976704dd2d9f876e0ce7f276a7febf3681034e7db1d99ab8",
+    "results/program_event_forecasts/target-deletions.csv": "e6e2bfe13173b334102789a63764a1de1094730d58a4a8fba5dfffd3738c5df5",
+    "results/program_event_forecasts/thresholds.csv": "38de836f1ea1caada6e4f9deaf2fc1ff51080d611afe1f9ff8fb397451eb8e89",
+    "results/publication/pair-forecasts.png": "33dbe82a0d0924c8c95ecc38813c09f5f1bebfe3f46be3a34d7ac1dbb71dfda3",
+    "results/published_benchmark/ranking.csv": "eb8463e2861d6cc88e1f7e6e4378c3bca84a9e8a885c56bf26e2c7cd77b124d9",
+    "results/published_benchmark/scores.csv": "296490ba2c0699f512df5f5c47b3de042c0e796f4e91c84385de220d359b46a2",
+    "results/random_family_inputs/norman.npz": "22ff408afb3e3b4d65ebdcc49efc252fdefd323b1281893bf0c17b059b3b9c1a",
+    "results/random_family_inputs/wessels.npz": "2ededeb52d10228c4f01d054ed5c9e6703fb3316851c1c9297180a10e9c1b541",
+    "results/selection_control/selection-manifest.json": "7c7a19600d0202f49ea6d959db36515db116c37e22cc97ec072de7f972b5df7e",
+    "results/selection_review/draw-scores.csv": "d8f7bd45a828354e280a455a846be8950904a9d6c19c54421a8e6e63c30399fd",
+    "results/selection_review/overall.csv": "82a8b9f280d1189ea5021da5fc9f85f2c8f94ff73a1e4b491263cd2589560e59",
+    "results/selection_review/pair-scores.csv": "ce3905805813533c322ee6bbffc663241028dfc99237c5f3e8bc4e3aadb44823",
+    "results/selection_review/program-scores.csv": "aacc35ea98eb14966cd8b75b8efcedbe1934947a831dfdb29d5be5c5bbc9f1e6",
+    "results/selection_review/target-deletions.csv": "154680fa6430885b86faf92ffa7a02c325759b411ffef0b31fe93d435595b854",
+    "results/selection_review/target-scores.csv": "9129935d50dc462ac383a6d9416b943c3d293a499e773e5cadac5c1691fb42ab",
+    "results/sherlock_comparison/reported-runs.csv": "19fa72f95323283aa652b04c4930555d9006f36bbd954b16a79226a26c78f13f",
+    "results/sherlock_comparison/scores.csv": "e9c19064645e9a760370c2984c4f1a32de0e41f3f562dbdeaea576f6a4042524",
+    "results/target_holdout/held-errors.npz": "79391fb58d00997a83a6b56be40a62ea64ea636ba4493f363a52d3f4cd36ea5d",
+    "results/target_holdout/memberships.csv.gz": "15056c1e3148c3c89d60b643d1bd3f80aa73281bffe9284c8d2ee7cf6f950077",
+    "results/target_holdout/training-scopes.csv": "83acbec9c63d3932ce55c662599c205d3c79631b525c1d3a7bc9302cc0fae244",
+    "results/v1_freeze/development/paired-comparisons.csv": "310c9bd88e479a53f4b81cce84673351cb62495c7cf6b55702337288acdf3c4e",
+    "results/v1_freeze/weights.csv": "1ca2e29c0e6983dae18a26d64d476e48f06e81fa231544807280e09724a88f3a",
+    "results/v1_test/manifest.json": "89c63ec5420124c07a621672fb1d57aa39dabfb7333aab2d996c92f299a2f72f",
+    "results/v1_test/model-metrics.csv": "b72d45c1a1bf4a398692e73a1eeb5c2df6479123bf47107653f9bd339e8eb79f",
+    "results/v1_test/pair-errors.csv": "22177a6faaa3c5a817a866a51a182999e65064da3785069f49db07ffcd5c102e",
+    "results/v1_test/paired-comparisons.csv": "bbd3ae6b51028bbda4a5e4ec7fec623868835d9523936d43f79244fc7b4dee5e",
+    "results/wessels_freeze/pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "results/wessels_selection_review/draw-scores.csv": "340ed7c182c32c17fd6a39373ca192f34155ee13ede8df6dd7c49da2c2ea893c",
+    "results/wessels_selection_review/figures/norman-wessels-gene-selection.png": "82edbef56b7fd1c256835fc82108c816f8cf929a1c835253612c34460959303a",
+    "results/wessels_selection_review/overall.csv": "502da26ae6ee1abf5dc64cf0c868a754ed9dfbd5cf50b70a89476a6cfc6836c7",
+    "results/wessels_selection_review/pair-scores.csv": "165c60eec7dc0ece06a398da379897067e061c0221e50300f93e731ba7464c7a",
+    "results/wessels_selection_review/program-scores.csv": "421783e243a1d2f8ac41fdb8bfe658006408657540656b20805cc0ec2d0fcddb",
+    "results/wessels_selection_review/screen-comparison.csv": "6617aebf372608eb31d423908a9e90afaa80d4541c635f8ad96044690089830f",
+    "results/wessels_selection_review/target-deletions.csv": "28e692634912488b823a8a3851a6a6f127024ace1f5d2e47dffc541e05d24710",
+    "results/wessels_selection_review/target-scores.csv": "c069c3d364b63be2af21069dc13e2803518c73e6cdb4d02bdf3e981e4ab7741e"
+  },
+  "loaded_project_source_sha256": {
+    "src/cdse_panel/__init__.py": "e761b42806dca31c8699a4e641b8274ec6448ea648611a754eb620635a504e37",
+    "src/cdse_panel/benchmark_evaluate.py": "cf63028ec17a83e60035f82940094ab56734b5172e8d486b49c5eb71bd55917f",
+    "src/cdse_panel/benchmark_gene_ridge.py": "ce204b4c41298325dba959e7249c869f8612b0bccad7726d38430e5142dc14bc",
+    "src/cdse_panel/benchmark_metrics.py": "e95f0c891a9e12659f56182492de40c9c55f89edaee89f7885cdd0a93df6d400",
+    "src/cdse_panel/benchmark_ranking.py": "203957d57379b45749d67a96ebcdbb07ce758c4478f41e9f6b4f6b1a66508d58",
+    "src/cdse_panel/cross_panel_review/__init__.py": "5038d34d962ff5dfb94dcbea4327f00feccf2edfddaa3296164eefd517ed4516",
+    "src/cdse_panel/cross_panel_review/endpoint_groups.py": "b7ac2a1ba928b0891525bdf56361357c7c6a2151e1a5cf349358a54d2bb4f4a6",
+    "src/cdse_panel/cross_panel_review/event_recovery.py": "0948709f271f8dbc644b3e308e1b8bb436e58ad672e77ff100d6b0794cb4cc2d",
+    "src/cdse_panel/cross_panel_review/loss_summary.py": "0776a9705a9944128ed48575d5089393bbdf1d291cc35874fa9251a6e72587fc",
+    "src/cdse_panel/cross_panel_review/paired_losses.py": "9e4f2540f159b911bbc009f71ecad0ba0171eadbb4dbcfbb9637ce9847de7df8",
+    "src/cdse_panel/cross_panel_review/parent_sensitivity.py": "284b59eb662e6263e72e66b981c564fda6a29219004aef44f7b8dd4a4cdda141",
+    "src/cdse_panel/cross_panel_review/plot_measured_gain.py": "de57fd4ebf4f0110bf9786261cc43376b64104ade7d63c05bc49ddb4492ddd94",
+    "src/cdse_panel/cross_panel_review/relationship_errors.py": "0c05956e37f9e5f8811cb685bfc232244a30bf98db94088ec2e0056f514cf4eb",
+    "src/cdse_panel/cross_panel_review/replay_primary.py": "eebccfbd2d50a958b6e118dce447b4d9ab90857a06e12b23e5c8223d34141aee",
+    "src/cdse_panel/cross_panel_review/review_cross_panel.py": "dd81f1e8a1f30766ba2cb584ffa9a8ca340bef9b2d38fea813c4e504c56db167",
+    "src/cdse_panel/cross_panel_review/sensitivity_contrasts.py": "606c5c8fc65d7f16f5dc37616fc78720276483adf79d35289bbe9d1cce919d9a",
+    "src/cdse_panel/cross_panel_review/validate_views.py": "283cf3d338b2198ed9a7c6aa9ee61ac94c3ccbfd2aeebd21473519871c263c8a",
+    "src/cdse_panel/ensemble_display.py": "cf9b245fa7deb14c9cad0f4d852ac0ee4ab93523b9f0fd5b0be32002974a2110",
+    "src/cdse_panel/ensemble_paired_comparisons.py": "d4449ed25112dd3fc77ad6f4e18767ec7c7d1b4f6d94c2a2ae7c404aacad296f",
+    "src/cdse_panel/ensemble_parent_features.py": "b5e39aa2dd1db3aa460331300eb629528179e9883ef6bae07136dd69a6e79970",
+    "src/cdse_panel/family_models/__init__.py": "a88165335d8d42389ffbdd9c3b5f13e4ab45b891cff28eacfacf248d783e72f2",
+    "src/cdse_panel/family_models/feature_block.py": "7b3d09ed9fcae711c764bf24eafa64af5b6ea85a9f64c2ff72d264ccd773d97b",
+    "src/cdse_panel/family_models/fit_parent_components.py": "d48246b91c1c4b90896e4c18f236b97e9c5595911c50f67502a163f57bf9e086",
+    "src/cdse_panel/family_models/ridge_coefficients.py": "48a59040cabf86367263b071ce876a9a4865667d2dcaef0256e0e1887e4fae94",
+    "src/cdse_panel/family_models/scope_predictions.py": "923b8b811580e368c436dd4bf5a1f8241d6eec9bf636f45a7d2821f2bd02bb1a",
+    "src/cdse_panel/fit_ensemble_weights.py": "4e2d25beedbda377b2bf8332fb57af2365a4088c329f9fa16c34fbd17c247ba4",
+    "src/cdse_panel/fit_ridge_fold.py": "22709eb7af19effee0afac768780bdf679b9bf94d8abdfe7deb7bfc15fb6b256",
+    "src/cdse_panel/grouping_control/__init__.py": "5ab76b70f47368de77796024fc7bb069a7482d1fc701c1870743870a33ee6811",
+    "src/cdse_panel/grouping_control/fit_grouping_control.py": "7d4e523611432594a0c61417d73fee2ab7cd7b612bfcc0ace7ebb591b942516f",
+    "src/cdse_panel/grouping_control/grouping_priorities.py": "faa28777623b1e04ece5a2f8b576f5ddd4c13b1c7c4b2fddbd6c2019d32a7710",
+    "src/cdse_panel/grouping_control/selected_gene_maps.py": "40a9646bfd82c8d9e865f9787d10fbb074aa7acedbaf97df7c3ba19243656b14",
+    "src/cdse_panel/manuscript_replay/__init__.py": "296d17de702f7f4a6409eb4807f7ebaa1ea2aac914f81b14504c8629f9ffdba6",
+    "src/cdse_panel/manuscript_replay/check_replay_tables.py": "647a3cac8cc4fb244fc7d24d51d0061ac765382fe23cabc1326bc1baf5e91479",
+    "src/cdse_panel/manuscript_replay/record_input_reads.py": "491f1dfd8eac28bec4304ddf82cecfa34cb5d4eea43ddc5dc911322c2dd53dd4",
+    "src/cdse_panel/manuscript_replay/replay_cross_panel.py": "c9d5209f9c36af276906ead59d55dc390b6c0820fc3f82f2c346dde61f3611da",
+    "src/cdse_panel/manuscript_replay/replay_environment.py": "dbd17088045f665dff38760079e3f50304b59ed676489de119880b2cc991c035",
+    "src/cdse_panel/manuscript_replay/replay_events.py": "e475dbc87824de23c796effe4fa88aae183a703a97b46767d46d205c4a9d1d34",
+    "src/cdse_panel/manuscript_replay/replay_historical.py": "a0d03664ef256d6d088da37a99c961857fcc36c4f5da01f1b0178834623b05a0",
+    "src/cdse_panel/manuscript_replay/replay_manuscript.py": "ba4e50672822c9b0a81796c2b2d8ea17bb91fc32acc5c77ad5205de3c44c6254",
+    "src/cdse_panel/manuscript_replay/replay_mediator.py": "1dc574bc8bacbdb99b3e979eac1710508963c340c394748541a15c73a6612931",
+    "src/cdse_panel/manuscript_replay/replay_published.py": "8e67a6e519016579c2e3fc48e1cd1735d0d065c959a5d316072cc82af5151ee6",
+    "src/cdse_panel/manuscript_replay/replay_selection.py": "eab385e93f99084f6c445a41763aa095ffa10296a6e9ad0f123aaae94d433093",
+    "src/cdse_panel/mediator_followup/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/cdse_panel/mediator_followup/attribute_markers.py": "9091d76dfba83f10f123b4f87feb44bc6b7d62ba2ee684801d2cea54c0405db9",
+    "src/cdse_panel/mediator_followup/omit_one_marker.py": "91ef7dadedb178d77624244d967762e231badcba0f85579d74837f7ba7985530",
+    "src/cdse_panel/mediator_followup/plot_guide_markers.py": "d22e9bfa008a738ebe5061c894d8acaca356f6c4bfd0e4dabb98047017933309",
+    "src/cdse_panel/mediator_followup/rank_marker_drivers.py": "111e0921398eb25891d46e8bfd94730b76a7d22ab86e988a9caf5ad86f3a0c52",
+    "src/cdse_panel/mediator_followup/readout_leaders.py": "1eb108789d485478549b0562e5ebcbb7b485c276a18c1da0f1e371d24efd2fc3",
+    "src/cdse_panel/mediator_followup/summarize_marker_evidence.py": "ef67c703089671f6773b1666eea6075509c5cfdfc072c8036788749c9b7f1818",
+    "src/cdse_panel/mediator_followup/verify_attribution.py": "a5efba4ed1ceb24568b2b089ea4912e2e6e38e3745f27e3b00d55c6b6b1288b7",
+    "src/cdse_panel/plot_publication_pair_forecasts.py": "18d845565732804f4dd8348e8d701b9f8bd085606b39523a0937b6da441728fe",
+    "src/cdse_panel/program_event_checks/__init__.py": "2ba16727a35816fed3090f9d3663a85581323719162f8052256e612a69f0b886",
+    "src/cdse_panel/program_event_checks/summarize_event_halves.py": "72a4a3bb01f202f18cfad56f40ef4fcf14aad93dfe0158030f3c1b3f7687f48e",
+    "src/cdse_panel/program_events/__init__.py": "ab736af3c9b6aed5351c9b02896b14aa85ad64314cefd46066b84ba251d6c073",
+    "src/cdse_panel/program_events/evaluate_program_events.py": "1a35cad803a22b356a9261533637f7544daed9de716737218caf8fd5ab17ee58",
+    "src/cdse_panel/program_events/fit_event_fold.py": "f3ab78301cbe19856d1f2758db8ce1c4030cfe0ef9c2a59fb196ed5b4ffdf04a",
+    "src/cdse_panel/program_events/forecast_program_events.py": "7d77fa5cbe92c1471bd0fe25db6b917b941a3607c1ba728c362890518538c3e4",
+    "src/cdse_panel/program_events/paired_event_contrasts.py": "5f2607fa80785c8b107e3a0eb9c2aab26261a9ef4d1a3727b35c4c388177042e",
+    "src/cdse_panel/program_events/plot_event_recovery.py": "c3d8f3721e1a7fb499324820a06ed0f1f57055cc7523e4051cd5c15c8a04d399",
+    "src/cdse_panel/program_events/summarize_event_calls.py": "d3cd405e7340bb961b9c431f01f623eabdf9fb74bfff2cc6b4e9fd7ed327d7cb",
+    "src/cdse_panel/random_family_features/__init__.py": "7588c5f164b8fd056b3700bf1901b2701edaf4fd7b7590e6ae0ebbc7c686da4d",
+    "src/cdse_panel/random_family_features/eligible_genes.py": "e5fe0032d667d0212775b7efcf8d69407b0a21562bac7715404b33c9875c183b",
+    "src/cdse_panel/random_family_features/parent_shifts.py": "5b4529b142279a64cac64a865a85b1d8477e67405bc39b0c7463da771e16e520",
+    "src/cdse_panel/replication_sum_only.py": "a0633aaa6fb9687e5f81bc3c088aeda07bb1fcd210a0ae1980c4d47c9571961a",
+    "src/cdse_panel/response_figure_style.py": "fd5a30395bd4fba28674eb45836086f1205c548157ff4636d513a8ab34c9e147",
+    "src/cdse_panel/retrieval_bootstrap_ap.py": "60617458e1c2abbe67cc4dbcb24489d60284c8d808f1ec7bb813244f7a0a0475",
+    "src/cdse_panel/retrieval_features.py": "fbc736a9a2bdc0f045555f6be200e20f5d3f3085e049f00da13d7c0a0fdf3a11",
+    "src/cdse_panel/retrieval_fit.py": "93a0b66a4fb4002f950d4ec6a8fbf06fadcf58bff977025877401a72a1220012",
+    "src/cdse_panel/retrieval_memory.py": "42dcdba26ae82725e3b1914f3100d04af75c7e42fc79aad3498eff2a16c53c4e",
+    "src/cdse_panel/selection_control/__init__.py": "4ccb451c5da52a44c9cdc27f90641df0db40f2be8d62169712c99b53394709e0",
+    "src/cdse_panel/selection_control/fit_selection_control.py": "eb871f7f83bb4825fe7b16fb1fbdd3d48b22b8db155a0e7ae300badc10850cf7",
+    "src/cdse_panel/selection_control/fit_wessels_selection.py": "3cc0f4b96b42aeeb4c7d7977fd67d50cdbb6d0363b4af9123d852b1591bb0132",
+    "src/cdse_panel/selection_control/reconstruct_center_pool.py": "d2743ab135ddd9647316fbab677a5ce01b2a5572864a2cd465d6c514d287b79e",
+    "src/cdse_panel/selection_control/shuffled_pool_profiles.py": "140afe92c6064875450395dbf70e1fbc76a9fe55ab56d2ee49455145516dbc6b",
+    "src/cdse_panel/selection_control/variance_markers.py": "0864950bad06b0093bc7b5d8a2808a61e70a90fe9f631885c95f44cd06b53c79",
+    "src/cdse_panel/selection_control/verify_center_draws.py": "f305ed05a4b35e1b07f3acb200110774757f4c139e29610e267255411e86764c",
+    "src/cdse_panel/selection_control/verify_selection_fits.py": "8a1436b4553b1a6a439addbf0f59e6f67cac9cb888c6679dac25bfaadd590690",
+    "src/cdse_panel/selection_review/__init__.py": "75ee0c11e25bb76dfe4c6d6709db123172eec89f0ea8a8587d864c7e05b6f45d",
+    "src/cdse_panel/selection_review/plot_screen_selection.py": "7ae6429bc5756b72fb5ebec95a040cc3d6700a2b9c38b38bbdf9f77c907328a2",
+    "src/cdse_panel/selection_review/plot_selection.py": "13d3a7cbd7827e00548c3a515bf13cd391154af6ef1ac44775ae32d616d56b54",
+    "src/cdse_panel/selection_review/selection_scores.py": "7bca38d3a7698d11167d689b1623d569fb685971ef2b90e79e71576c3c120a84",
+    "src/cdse_panel/selection_review/selection_tables.py": "6390bde34dff0c2232b3e3fbf8b1eaa2ad6718836d71932a59856ea6ebd1e303",
+    "src/cdse_panel/selection_review/summarize_selection.py": "9670df8ab86ed18a7e047974abc9736bb57ffd84ebfb8bc7829e63740bd8c70a",
+    "src/cdse_panel/selection_review/summarize_wessels_selection.py": "4e8ed5190181c82a469bb72a932b30524cc63ab422d49cf0f5965ed045066481",
+    "src/cdse_panel/target_holdout/__init__.py": "62f67aab5751d89218da412feaa83ab24763438bcd89ac8ca1513bc7197f47c6",
+    "src/cdse_panel/target_holdout/discover_coresponse.py": "f7034adb9d39cc1ffc151521a871968269eba8b997a688279416febc2958f0db",
+    "src/cdse_panel/target_holdout/matched_panel_scores.py": "f91e281fdb1e3269669500591410250f0e60cac0dc02a308b547068d90a9c960",
+    "src/cdse_panel/target_holdout/predict_ridge_scope.py": "c5a0b0d03a50419bb462fefd33a8888ddb650f77b09d73a92811c3c38af29783"
+  },
+  "main_figures": {
+    "original_forecasts": {
+      "figure": "results/publication/pair-forecasts.png",
+      "width_height": [
+        3440,
+        2260
+      ],
+      "rgba_sha256": "60367990d0fc668e1de0c8453204e7bb0896aba8e7502064d0c2c2cedba9cc05",
+      "regenerated_png_sha256": "33dbe82a0d0924c8c95ecc38813c09f5f1bebfe3f46be3a34d7ac1dbb71dfda3",
+      "numerical_checks": {
+        "source": "Archived pair errors from the original scored release",
+        "pairs": 27,
+        "programs": 4,
+        "model_mae": {
+          "addition": 0.6870614723835918,
+          "calibrated_addition": 0.6127170706492309,
+          "equal_blend": 0.6151509714441531,
+          "program_blend": 0.5943111381944405,
+          "repeatability_blend": 0.5903706425678573,
+          "ridge": 0.5853007587256784,
+          "shared_blend": 0.5904355066684571,
+          "zero": 1.2419558895161995
+        },
+        "penalty_gain": 0.003940495626583138,
+        "penalty_interval": [
+          -0.002392049635084641,
+          0.010000222217671408
+        ]
+      }
+    },
+    "whole_target": {
+      "figure": "results/wessels_selection_review/figures/norman-wessels-gene-selection.png",
+      "width_height": [
+        2400,
+        1230
+      ],
+      "rgba_sha256": "f8ea512c6366fcb0d8b0c9072d78bb58a188f5ec80b86e9a52505ddd5a615c5e",
+      "regenerated_png_sha256": "82edbef56b7fd1c256835fc82108c816f8cf929a1c835253612c34460959303a",
+      "numerical_checks": {
+        "source": "Within-screen refits from stored single and development-double measurements",
+        "independent_checks": {
+          "norman": {
+            "checked_marker_lists": 70,
+            "checked_errors": 2112,
+            "sampled_targets": [
+              "C19orf26",
+              "KLF1"
+            ],
+            "largest_absolute_discrepancy": 1.049160758270773e-14
+          },
+          "wessels": {
+            "checked_marker_lists": 24,
+            "checked_errors": 3840,
+            "sampled_targets": [
+              "MED24",
+              "SMARCA5"
+            ],
+            "largest_absolute_discrepancy": 7.494005416219807e-15
+          }
+        },
+        "scores": [
+          {
+            "screen": "Norman",
+            "n_pairs": 104,
+            "variance_mae": 0.53579404556,
+            "center_mae": 0.540578487704,
+            "variance_minus_center": -0.00478444214429,
+            "pair_bootstrap_low": -0.0104111985947,
+            "pair_bootstrap_high": 0.000716668828769
+          },
+          {
+            "screen": "Wessels",
+            "n_pairs": 136,
+            "variance_mae": 0.428527319593,
+            "center_mae": 0.422864102224,
+            "variance_minus_center": 0.0056632173685,
+            "pair_bootstrap_low": 0.00196891954926,
+            "pair_bootstrap_high": 0.00934956432767
+          }
+        ]
+      }
+    },
+    "program_events": {
+      "figure": "results/program_event_forecasts/figures/program-event-recovery.png",
+      "width_height": [
+        2415,
+        1155
+      ],
+      "rgba_sha256": "d6677535a47f346f590a8e9c23e242e4ba8ad99c666b350ebe7ac592a9ebb43e",
+      "regenerated_png_sha256": "25a39b4724766a03c8b8db465907b80358e1d3cdaae02ced24dce050ef54f845",
+      "numerical_checks": {
+        "source": "Fresh event fits on 104 Norman and 136 Wessels development pairs",
+        "matched_tables": [
+          "predictions.csv.gz",
+          "thresholds.csv",
+          "metrics.csv",
+          "contrasts.csv",
+          "program-scores.csv",
+          "target-deletions.csv",
+          "fold-scores.csv"
+        ],
+        "scores": [
+          {
+            "screen": "Norman",
+            "model": "calibrated",
+            "events": 357,
+            "candidates": 3328,
+            "prevalence": 0.10727163461538,
+            "precision": 0.30357142857143,
+            "recall": 0.28571428571429,
+            "average_precision": 0.28746640691319
+          },
+          {
+            "screen": "Norman",
+            "model": "ridge",
+            "events": 357,
+            "candidates": 3328,
+            "prevalence": 0.10727163461538,
+            "precision": 0.32738095238095,
+            "recall": 0.30812324929972,
+            "average_precision": 0.30449031120958
+          },
+          {
+            "screen": "Norman",
+            "model": "partner",
+            "events": 357,
+            "candidates": 3328,
+            "prevalence": 0.10727163461538,
+            "precision": 0.29761904761905,
+            "recall": 0.28011204481793,
+            "average_precision": 0.2785282748634
+          },
+          {
+            "screen": "Norman",
+            "model": "singles_tail",
+            "events": 357,
+            "candidates": 3328,
+            "prevalence": 0.10727163461538,
+            "precision": 0.32738095238095,
+            "recall": 0.30812324929972,
+            "average_precision": 0.28762936168861
+          },
+          {
+            "screen": "Norman",
+            "model": "unweighted",
+            "events": 357,
+            "candidates": 3328,
+            "prevalence": 0.10727163461538,
+            "precision": 0.32440476190476,
+            "recall": 0.30532212885154,
+            "average_precision": 0.29185072022524
+          },
+          {
+            "screen": "Wessels",
+            "model": "calibrated",
+            "events": 471,
+            "candidates": 4352,
+            "prevalence": 0.10822610294118,
+            "precision": 0.6027397260274,
+            "recall": 0.56050955414013,
+            "average_precision": 0.65905653901203
+          },
+          {
+            "screen": "Wessels",
+            "model": "ridge",
+            "events": 471,
+            "candidates": 4352,
+            "prevalence": 0.10822610294118,
+            "precision": 0.59360730593607,
+            "recall": 0.552016985138,
+            "average_precision": 0.65732503933515
+          },
+          {
+            "screen": "Wessels",
+            "model": "partner",
+            "events": 471,
+            "candidates": 4352,
+            "prevalence": 0.10822610294118,
+            "precision": 0.60958904109589,
+            "recall": 0.56687898089172,
+            "average_precision": 0.65824156462141
+          },
+          {
+            "screen": "Wessels",
+            "model": "singles_tail",
+            "events": 471,
+            "candidates": 4352,
+            "prevalence": 0.10822610294118,
+            "precision": 0.58447488584475,
+            "recall": 0.54352441613588,
+            "average_precision": 0.63403279795826
+          },
+          {
+            "screen": "Wessels",
+            "model": "unweighted",
+            "events": 471,
+            "candidates": 4352,
+            "prevalence": 0.10822610294118,
+            "precision": 0.60045662100457,
+            "recall": 0.5583864118896,
+            "average_precision": 0.65641855707948
+          }
+        ],
+        "technical_replay": "Regenerated tables from archived single and double half-cell measurements",
+        "technical_tables": [
+          "event-repeatability.csv",
+          "near-addition-bands.csv",
+          "program-technical-checks.csv"
+        ]
+      }
+    },
+    "measured_panel": {
+      "figure": "results/cross_panel_review/figures/measured-panel-gain.png",
+      "width_height": [
+        2910,
+        1650
+      ],
+      "rgba_sha256": "9db2e258eafa194a494677f7f74eae404a0a8dc4bad434ad3252d49909fe5578",
+      "regenerated_png_sha256": "6d4ec24d0a42a7536858b12e833cc805180084236bc678b7ad5d9e7d112992ed",
+      "numerical_checks": {
+        "source": "Independent primary refits from disjoint-cell measurements; archived sensitivity forecasts",
+        "replay_checks": {
+          "norman": 4.945599485495222e-12,
+          "wessels": 4.977795953209352e-12
+        },
+        "scores": [
+          {
+            "dataset": "norman",
+            "n_pairs": 104,
+            "singles_mae": 0.690862139078,
+            "measured_mae": 0.663588687792,
+            "absolute_gain": 0.0272734512856,
+            "ci_low": 0.0116087000039,
+            "ci_high": 0.0439789216736
+          },
+          {
+            "dataset": "wessels",
+            "n_pairs": 136,
+            "singles_mae": 0.49708089827,
+            "measured_mae": 0.467729710831,
+            "absolute_gain": 0.0293511874385,
+            "ci_low": 0.0165147103549,
+            "ci_high": 0.0415866914624
+          }
+        ]
+      }
+    },
+    "mediator": {
+      "figure": "results/mediator_followup/figures/guide-order-markers.png",
+      "width_height": [
+        2023,
+        979
+      ],
+      "rgba_sha256": "bf1a1d269eb144fe750eb840f08917d271fad9d6f480f6d2a6124f7f45e6f72a",
+      "regenerated_png_sha256": "39e0b390375dd39789a98b5f6939fa86e9cb0f92db0dc12afc1e1d8020832e4d",
+      "numerical_checks": {
+        "source": "Released marker CPM and program views pooled by guide order and reference half",
+        "independent_checks": "Verified 3,180 marker contributions and 795 single-marker omissions.",
+        "observed_log2": -0.5859070253377426,
+        "addition_log2": -1.2831503684180523,
+        "order_reference_views_passing": 4,
+        "weakest_cutoff_ratio": 1.276102590900327,
+        "top_three_markers": "RRP12, NOC4L, IMP4"
+      }
+    }
+  },
+  "supplementary_benchmarks": {
+    "source": "Archived split-level scores and five published SHERLOCK correlations",
+    "profile_distance": {
+      "cdse_ridge": 2.392257708980873,
+      "additive_model": 2.7658072203116983
+    },
+    "profile_roster": 10,
+    "ridge_profile_rank": 1,
+    "gene_retrieval": {
+      "partner": {
+        "average_precision": 0.35306882947756,
+        "within_pair_ap": 0.43736549128105595,
+        "recall20": 0.0384157407249043,
+        "prevalence": 0.039387096774193595
+      },
+      "singles_tail": {
+        "average_precision": 0.35935944821562,
+        "within_pair_ap": 0.402024098515618,
+        "recall20": 0.06262511499495134,
+        "prevalence": 0.039387096774193595
+      }
+    },
+    "sherlock_pooled_correlations": {
+      "cdse_ridge": 0.888216287018,
+      "additive_model": 0.871745654948,
+      "sherlock": 0.8362336
+    }
+  }
+}

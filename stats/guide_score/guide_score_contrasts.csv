@@ -1,0 +1,11 @@
+study,endpoint_group,model,comparison,n_pairs,absolute_gain,ci_low,ci_high,pairs_positive
+registered_views,All hidden programs,ridge,panels_mixed,86,0.0174981628532,0.00853996008432,0.0276475553981,55
+registered_views,All hidden programs,ridge,panels_opposite,86,0.00742438832258,0.000496090494012,0.0141477176721,48
+registered_views,All hidden programs,ridge,mixed_minus_opposite,86,0.0100737745306,-0.000105953661874,0.0206297009098,51
+registered_views,All hidden programs,ridge,original_gain_attenuation,86,0.0221855888827,0.00798763987265,0.0352459348812,60
+registered_views,All hidden programs,ridge,cell_cycle_gain_attenuation,86,0.0322593634133,0.0217939003338,0.0431336471303,62
+registered_views,All hidden programs,ensemble,panels_mixed,86,0.0171511848747,0.00816033173398,0.0271523826638,53
+registered_views,All hidden programs,ensemble,panels_opposite,86,0.00748212906221,0.000557807675937,0.0140796124269,48
+registered_views,All hidden programs,ensemble,mixed_minus_opposite,86,0.0096690558125,-5.32377727786e-05,0.019634000249,50
+registered_views,All hidden programs,ensemble,original_gain_attenuation,86,0.022011799035,0.00830567539345,0.0346690777276,62
+registered_views,All hidden programs,ensemble,cell_cycle_gain_attenuation,86,0.0316808548475,0.0212880825571,0.0423803506595,61

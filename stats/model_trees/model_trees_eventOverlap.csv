@@ -1,0 +1,5 @@
+role,direction,both_correct,nonlinear_only,calibrated_only,neither_correct,pairs_with_new_hits,pairs_with_lost_hits
+primary,above,16,8,4,159,7,2
+primary,below,3,3,0,164,3,0
+sensitivity,above,0,0,0,47,0,0
+sensitivity,below,2,0,0,28,0,0

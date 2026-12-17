@@ -1,0 +1,45 @@
+{
+  "source_sha256": {
+    "ALL_panels_validated.csv": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+    "BMEN4480_Program_Panel_Contexts.html": "d75bebf63edf97da7d5164da2a56b8fc1c82e0a4842fc6cb27747374f6acd7c3",
+    "manifest.json": "902807036692c8848b7b4b82d1e3025b6cc07982b5c8f1d906c16f7f1ce181b7",
+    "panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "responses.csv": "2a1e52f5d9384940b0460f857e645a102fed7a87c3ed068f958fddd232eb0cee",
+    "half-scores.csv": "b82f029064572d155c1ca5e98da02921c8683a3d3d5992ce2281b1ce9d379fd6"
+  },
+  "raw_source_manifest": "data/program-panels/k562-review-v1/manifest.json",
+  "role": "Exploratory single-target diagnostics across every supplied Norman list, regardless of usable",
+  "s_controls": 2425,
+  "singles": 47269,
+  "targets": 105,
+  "eligible_background_genes": 9409,
+  "v1_reproduction": {
+    "whole_scores": 420,
+    "max_whole_difference": 4.6629367034256575e-15,
+    "half_scores": 8400,
+    "max_half_difference": 4.884981308350689e-15
+  },
+  "cell_half_seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "matched_set_seed": 4520,
+  "matched_set_neighbors": 50,
+  "output_sha256": {
+    "family-counts.csv": "3c280178e58995ac56f1559f15fa3d52ba0c4976a9bcff23cce9d2396562e0cd",
+    "v1-correspondence.csv": "593c2e2170feb3aefcb57062f965dfdf90a4eeac0bed8428d71a877c414be4ea",
+    "overlap-and-signs.csv": "47e4dbc85be237974e2f7fa465aa1c67bec585e4e0e30cfa0c5fe45c6ae87836",
+    "norman-screen.csv": "641794c232200e89f40635c4759f29cfe4b7458ef52598403282f50a8b5e7fb4",
+    "candidate-reference.csv": "5a541c697dce1256680cc30e61e445cb37b6e26bd615580f682138e386ad32a2",
+    "norman-repeatability.png": "a5519b9869ed91fd9ac86301af1918dcb3f874dafb0e36a9f24547fdc9f42fd8",
+    "norman-repeatability.svg": "fd077c91987c82031e0a2799d84709bdda4895fb41a851abcf5a5db5b1c5dc56"
+  }
+}

@@ -1,0 +1,1 @@
+The Joung design audit reads GEO sample metadata and a small allowlist of perturbation annotations in the distributed H5AD. The external archive stays in the local cache. See the [audit and reproduction command](../../mkdwn/extra_notes/extra_notes_joungAudit.md).

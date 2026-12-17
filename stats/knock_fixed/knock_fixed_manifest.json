@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "mkd/ensemble/wessels-protocol.md": "422eeaf11758a928951b2cafbe28997b8d3faba089256f9ca0449f61ed96f1f0",
+    "data/csv/ALL_panels_validated.csv": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+    "results/cohort_audit/external-pair-support.csv": "cbf1d771488791b0ec471cf8d0d6254d70f5d801d7bbc395284d2455ea6aef76",
+    "results/wessels_singles/control-roles.csv": "44db5f8130e8bbbf2f248b6212b560820014e199c47223926886bbebaa1808de",
+    "results/wessels_singles/panel-qc.csv": "d0af64475d3f46bd9de378e01cf859ebd14c041f73aa4031852186c2803ade35",
+    "data/h5ad/WesselsSatija2023.h5ad": "5da0485aed81b23bda57b4a7b4510a394682d54911416db89b4846ff6dd34732"
+  },
+  "frozen": {
+    "pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "panels.json": "23cf8d91d15b7463d510e5a78f9aa40dad5035edc8d5e1f1d4c00922fb05a337"
+  },
+  "seed": 4549
+}

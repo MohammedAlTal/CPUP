@@ -1,0 +1,27 @@
+{
+  "archive_commit": "c4dd70cca10e743d511820b36278578d843e08ab",
+  "input_sha256": {
+    "results/program_ablation/oof-predictions.csv": "a28a6bd7054c71c523633befb953f874c37522e6a3b86e52bf24bf88f0dfd224",
+    "results/pair_split/pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "results/shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b"
+  },
+  "pairs": 104,
+  "programs_by_role": {
+    "primary": 32,
+    "sensitivity": 7
+  },
+  "parent_direction": "Signs of the scaled single responses. Either parent exactly zero gets a separate group.",
+  "double_direction": "Observed signed shift minus the raw additive forecast for this pair and program.",
+  "double_tie_absolute_tolerance_scaled_units": 1e-12,
+  "signed_miss": "Observed shift minus out-of-fold calibrated prediction. Positive means underprediction.",
+  "calibration_gain": "Raw additive absolute error minus calibrated absolute error, in program-scale units.",
+  "weighting": "Average observations within each represented pair and stratum, then average pairs. Marginals and overall are recomputed from underlying observations. Roles remain separate.",
+  "uncertainty": "10,000 common whole-pair bootstrap samples; seed 4480; percentile 95% intervals, fixed predictions. Each sample reweights only represented pairs within each stratum. Contrasts are differences between stratum means from the same draws. Parent-omission drops all evaluation pairs involving that parent without refitting.",
+  "interpretation": "Observed departures define retrospective groups. Shared outcomes, parents and overlapping training folds limit interpretation. Above and below refer to signed expression change; an increase, synergy or antagonism cannot be assumed.",
+  "output_sha256": {
+    "pair-program-errors.csv": "c0194f04d007748047f26d2ce24a87a36d267e95c22df06cf15e3244bbb10305",
+    "error-strata.csv": "ac2f0c4df53e152cdbb53e9bd63945c214f01cb311225033b6c8108c51c145c0",
+    "direction-contrasts.csv": "0ad8383af919dffdb5153a9c9e88043b0406220d4400412a3a8f43fee52e5061",
+    "parent-omission.csv": "a636cb224fe9fadeb0108a1e479a3f717d620f18bad632118cbfac446e915aea"
+  }
+}

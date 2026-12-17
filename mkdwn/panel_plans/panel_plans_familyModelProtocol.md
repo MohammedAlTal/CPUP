@@ -1,0 +1,22 @@
+# Comparing five ways to define programs on the same RNA outcomes
+
+Use the archived development folds for 104 Norman double activations and 136 Wessels double knockdowns. Fit the models separately in each screen. Reserve the historical 27 Norman pair outcomes until predictions from every candidate have been frozen. This split was evaluated for v1. Its reuse here is a retrospective check on new outcomes. Joung remains sealed.
+
+## Which programs enter?
+
+Count all supplied manual, Hallmark, CollecTRI, control-NMF and single-perturbation co-response definitions by screen. Use the genes field for membership. Use unique endogenous features mapping one-to-one across the screens, exclude targets from either screen, require detection in at least 5% of S controls and at least 1 pooled CPM in each screen, and require at least four retained markers. Do not select on the supplied usable flag, double responses, lane-response statistics or forecast accuracy. Score equal-weight marker log2 RNA shifts relative to the designated lane-matched controls.
+
+Relearn the ten control-NMF factors per screen on the S controls alone. The original NMF had access to controls reserved for other measurements. Apply log1p CPM to endogenous RNA, take up to 2,000 variable eligible genes and retain the top 25 loadings per factor. Compare factor loadings across disjoint S-cell halves as a stability check. The supplied co-response clusters use single perturbations. All parent singles are permitted in this task, which holds out combinations. A future whole-target holdout would require relearning the clusters without those targets. Record how the upstream definitions were produced and keep grouped CollecTRI target RNA distinct from experimentally verified TF activity.
+
+## Two evaluations
+
+1. **Common outcomes, primary ranking.** Each family predicts the same 32 frozen primary programs and the identical measured pair outcomes. Give all models access to the same anchor-program singles and additive forecast. Remove all 749 primary anchor marker IDs from the family features, and apply the four-marker minimum again. Reduce the family inputs to three principal components learned from the single targets represented in the training pairs. Refit centering, scaling and projection inside each inner and outer training partition. For each component use the parent sum, absolute difference and product. Add those nine features to the anchor’s three v1 features. Evaluate the anchor-only ridge and penalized ensemble alongside the augmented models to measure the incremental value of a family.
+2. **Each family’s own RNA panels.** Fit the original three-feature ridge and repeatability-penalized ensemble for every measurable panel. Report mean gain over addition by family, with equal weighting of programs and pairs within each family. The five families have different endpoints in this evaluation. Their shared-outcome ranking comes from the first evaluation.
+
+Use raw log addition, Josh’s calibrated sum (ridge on the sum, with an intercept), residual ridge (penalty 0.1) and the repeatability-penalized ensemble. Estimate the ensemble correction weight from inner out-of-fold predictions, shrink it toward the shared weight and include the original 0.25 penalty on disagreement between ten A/B parent measurements. Report the unpenalized blend and v1 through-origin calibration separately. Standardize errors using each endpoint’s RMS across allowed singles, floored at 0.05. No held-out double outcome enters model fitting, feature selection or weight tuning for that pair.
+
+Rank the five families by penalized-ensemble mean absolute error on the common outcomes within each screen. Report raw error, gain over addition, gain over the same core model without family inputs, and pair-level uncertainty. Examine whether rankings persist when omitting pairs that share one parent. Tie interpretation to measured coverage, repeatability or forecast errors. Differences in a descriptive point ranking alone do not establish family superiority.
+
+Before reading the 27 outcomes, materialize and hash **all** final Norman forecasts from fits on the 104 development pairs. Score them together in one release, with no selection or refit based on the result. Use T controls for the 27-double RNA measurements. The Wessels replication uses five-fold out-of-fold forecasts from Wessels training pairs.
+
+[Master plan](../README.md) · [Family comparison design](panel_plans_familyComparison.md) · [Shared control rule](panel_plans_sharedPanelFreeze.md)

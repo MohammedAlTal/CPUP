@@ -1,0 +1,31 @@
+{
+  "protocol_commit": "173f5ff5c72077d68a0d0719edf6e504d6d66055",
+  "input_sha256": {
+    "mkd/project/planning/external/wessels-rank-link-protocol.md": "179bdb837b6a2a10bdd257a5dcca65708dcdc2dc7628a3a5ec90c9057544ca4d",
+    "results/wessels_freeze/pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "results/wessels_replication/arrays.csv": "1c153af07233c43c959e7ac6652f16214b668a9a07e6d5c6d144aff1cd785483",
+    "results/program_repeatability/program-ranking.csv": "2dec96ad0520c58e2242711db8e824cf4f938536a3badbb62e72efe8c86b6ee9",
+    "results/program_repeatability/networks/network-edges.csv": "96971053953e59e7fa5f103fd0f73e63d26e4f89a81482cd8705d9bd34724858",
+    "results/shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+    "results/shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "measurement-manifest.json": "47a0c87d717672d9a32a41d7d2e78f590809b05c8041049292b416f0789c9f3d",
+    "full-residuals.csv.gz": "74b23854f0efdef0c6957f010b06b67db2934568a1fbde30de5d4fa4f7f490c3",
+    "half-residuals.csv.gz": "499a1b46d0e374e6eba7ef2c3f04f9d81c076d3a05289a822cfef9ac1c72884b",
+    "guide-order-residuals.csv.gz": "cc76d71da2c5b300933ef67790a7b418010d78e322b9fc247d124a80f6ee459b"
+  },
+  "primary_pairs": 136,
+  "guide_order_pairs": 86,
+  "programs": 32,
+  "nominated_responses": 109,
+  "repeated_responses": 38,
+  "links_tested": 29,
+  "links_repeated": 0,
+  "output_sha256": {
+    "rank-comparison.csv": "9df3470c05398d332965196465f3aed37fca74e4e5816574140f44e1c6d3e079",
+    "link-comparison.csv": "a2437403a876182b9c87e31511d43ff175b3043fe6f9cb4838a1b141b3db51ef",
+    "event-cutoffs.csv": "5c1919045b8ea7c5eeaf563cd5724e1f75fbb433676ee155be150454c86f0876",
+    "pair-program-decisions.csv.gz": "c5ecc86cc1e573138cfa0d78b5b93c84c11cec5965f5e0eba15893fc9034b562",
+    "link-correlations.csv.gz": "81505a44a9445ca36e7b7b20158269695acbd26b7a4c916cc2e7f15574c8eb5e",
+    "program-self-correlations.csv": "e3e1aafee70eb85a841c408145cd034d9fac82e0111f0316371d994498f37658"
+  }
+}

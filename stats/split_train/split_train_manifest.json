@@ -1,0 +1,40 @@
+{
+  "input_sha256": {
+    "development_addition/development-addition.csv": "1f4f41cdcd15d746361c93d162f12c20a14b3199e9db72839ebcbaf3c0f03d55",
+    "pair_split/pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "development_addition/single-score-scales.csv": "823e492e381c47eddda2d02d354e1b8af409ed69fa35a4bba9d2a2406e417be1",
+    "single_responses/half-scores.csv": "b82f029064572d155c1ca5e98da02921c8683a3d3d5992ce2281b1ce9d379fd6"
+  },
+  "output_sha256": {
+    "contrasts.csv": "27906a762442471117a69bb4059c1a7da26d86d170644a08f06770c558a596e6",
+    "errors.csv": "b59e8d9dfc4dfe96a8d236dd8703ac5a08ab5f89a15ffe68b4644b0f068ea1aa",
+    "parent-holdouts.csv": "3e4f05154430b27f2562e7aa2545f83025c1fa96c2bc7eaad9786ea4d0c354a6",
+    "parent-training.png": "9de1da3f0536b4a9869323d7e667446b34b6bd012125e744c924bd2f46703cf5",
+    "parent-training.svg": "d80851efe1e82e1476c2aa92a582c3a3966c67502c8df734be7b7222c04552ba",
+    "predictions.csv": "1ae660a5ce7f9d089a2ca7cac1e218ffbbbbb6c28cb612b5c15c96b2f3d33473",
+    "relationships.csv": "6328e11f8cf60c6f7e8cbb58ba2e4321abacf2dd66a6f0fe4661e5a8e2c82bdc",
+    "tuning.csv": "897ce35077f8baa203f945b168f71e458442e3ff82228fcad2dbd77832cbc25d"
+  },
+  "rows": {
+    "predictions": 416,
+    "parent-holdouts": 832,
+    "tuning": 900,
+    "errors": 360,
+    "contrasts": 135,
+    "relationships": 48
+  },
+  "primary": "D-based observed doubles, 104 pairs, 4 signed programs, original 5 folds",
+  "training": "20 equal rows per pair, seeds 4500\u20134509, A and B exchanged within each seed",
+  "prediction": "Full parent sum plus correction evaluated at full parent features, in log2 units",
+  "fixed_penalty": 0.1,
+  "secondary_grid": [
+    10.0,
+    1.0,
+    0.1,
+    0.01
+  ],
+  "tuning": "Inner validation MAE over original remaining folds, shared across half arms, largest penalty on ties",
+  "contrasts": "First minus second standardized MAE, negative favors first",
+  "uncertainty": "10000 pair bootstrap draws, seed 4482, fixed predictions, shared parents",
+  "parent_check": "Remove incident doubles for each parent, average losses within pair before summary"
+}

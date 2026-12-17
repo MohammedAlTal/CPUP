@@ -1,0 +1,15 @@
+{
+  "dataset": "wessels",
+  "development_pairs": 136,
+  "panels": 7,
+  "distinct_gene_ids": 91,
+  "primary_seed": 4500,
+  "original_parent_max_error": 0.0,
+  "original_double_max_error": 0.0,
+  "marker_register_sha256": "3817127055e8db6565d444c7299d7ff804a509c5767a7e3cf13ee1af564cf426",
+  "reference_inputs_sha256": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+  "output_sha256": {
+    "wessels.npz": "cf0c9440717f8257e5782da825c6da470873a6429d92536ef5b26e28a8af1d58",
+    "wessels-cell-audit.csv": "a965987999870bea0dd883cb5a22d57f3e31fa452ce15461f7e91d5b7b8647b9"
+  }
+}

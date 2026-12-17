@@ -1,0 +1,589 @@
+endpoint_group,model,first,second,first_advantage,simultaneous_low,simultaneous_high,dataset
+All hidden programs,ridge,bioenergetics,cell_cycle,-0.0144925653957,-0.0428617194758,0.0138765886844,norman
+All hidden programs,ridge,bioenergetics,growth,-0.0108334013874,-0.0341594469037,0.012492644129,norman
+All hidden programs,ridge,bioenergetics,inflammatory,-0.00189135593085,-0.020055777538,0.0162730656763,norman
+All hidden programs,ridge,bioenergetics,original,-0.0170038915402,-0.0452452568493,0.0112374737689,norman
+All hidden programs,ridge,bioenergetics,proteostasis,0.00955350167679,-0.0113123400415,0.0304193433951,norman
+All hidden programs,ridge,bioenergetics,redox_hypoxia,0.0128335029006,-0.00624668381835,0.0319136896197,norman
+All hidden programs,ridge,cell_cycle,growth,0.00365916400832,-0.0162478125261,0.0235661405428,norman
+All hidden programs,ridge,cell_cycle,inflammatory,0.0126012094648,-0.01388228227,0.0390847011997,norman
+All hidden programs,ridge,cell_cycle,original,-0.00251132614452,-0.0272450849856,0.0222224326965,norman
+All hidden programs,ridge,cell_cycle,proteostasis,0.0240460670725,-0.00897541296152,0.0570675471065,norman
+All hidden programs,ridge,cell_cycle,redox_hypoxia,0.0273260682963,-0.00518512166783,0.0598372582605,norman
+All hidden programs,ridge,growth,inflammatory,0.00894204545652,-0.0113993526131,0.0292834435262,norman
+All hidden programs,ridge,growth,original,-0.00617049015284,-0.0305657472409,0.0182247669352,norman
+All hidden programs,ridge,growth,proteostasis,0.0203869030642,-0.00694539521465,0.047719201343,norman
+All hidden programs,ridge,growth,redox_hypoxia,0.023666904288,-0.00240786450577,0.0497416730818,norman
+All hidden programs,ridge,inflammatory,original,-0.0151125356094,-0.0445024903135,0.0142774190948,norman
+All hidden programs,ridge,inflammatory,proteostasis,0.0114448576076,-0.0113230487825,0.0342127639978,norman
+All hidden programs,ridge,inflammatory,redox_hypoxia,0.0147248588315,-0.00909065204611,0.0385403697091,norman
+All hidden programs,ridge,original,proteostasis,0.026557393217,-0.00367151267734,0.0567862991113,norman
+All hidden programs,ridge,original,redox_hypoxia,0.0298373944409,0.000372088042928,0.0593027008388,norman
+All hidden programs,ridge,proteostasis,redox_hypoxia,0.00328000122386,-0.0171012999856,0.0236613024333,norman
+All hidden programs,ensemble,bioenergetics,cell_cycle,-0.0141846323891,-0.0346262944506,0.00625702967235,norman
+All hidden programs,ensemble,bioenergetics,growth,-0.0158405128666,-0.0325039502862,0.000822924553065,norman
+All hidden programs,ensemble,bioenergetics,inflammatory,-0.00467261083864,-0.0170022453244,0.00765702364716,norman
+All hidden programs,ensemble,bioenergetics,original,-0.015483373539,-0.0373778256772,0.00641107859925,norman
+All hidden programs,ensemble,bioenergetics,proteostasis,0.00310497768236,-0.0108628712362,0.0170728266009,norman
+All hidden programs,ensemble,bioenergetics,redox_hypoxia,0.00707231284546,-0.00551074671011,0.019655372401,norman
+All hidden programs,ensemble,cell_cycle,growth,-0.00165588047747,-0.0173587404757,0.0140469795207,norman
+All hidden programs,ensemble,cell_cycle,inflammatory,0.00951202155048,-0.0101602526679,0.0291842957689,norman
+All hidden programs,ensemble,cell_cycle,original,-0.00129874114986,-0.0203989887903,0.0178015064906,norman
+All hidden programs,ensemble,cell_cycle,proteostasis,0.0172896100715,-0.00738570854095,0.0419649286839,norman
+All hidden programs,ensemble,cell_cycle,redox_hypoxia,0.0212569452346,-0.00220283202941,0.0447167224986,norman
+All hidden programs,ensemble,growth,inflammatory,0.011167902028,-0.00508199156366,0.0274177956196,norman
+All hidden programs,ensemble,growth,original,0.000357139327604,-0.0186086994164,0.0193229780716,norman
+All hidden programs,ensemble,growth,proteostasis,0.018945490549,-0.00152916998755,0.0394201510855,norman
+All hidden programs,ensemble,growth,redox_hypoxia,0.0229128257121,0.0036122005148,0.0422134509093,norman
+All hidden programs,ensemble,inflammatory,original,-0.0108107627003,-0.0339136843494,0.0122921589487,norman
+All hidden programs,ensemble,inflammatory,proteostasis,0.007777588521,-0.00716625728015,0.0227214343222,norman
+All hidden programs,ensemble,inflammatory,redox_hypoxia,0.0117449236841,-0.00455868219941,0.0280485295676,norman
+All hidden programs,ensemble,original,proteostasis,0.0185883512214,-0.00508445096229,0.042261153405,norman
+All hidden programs,ensemble,original,redox_hypoxia,0.0225556863845,-0.0002553224484,0.0453666952173,norman
+All hidden programs,ensemble,proteostasis,redox_hypoxia,0.0039673351631,-0.0100906312967,0.0180253016229,norman
+Cell cycle and DNA repair,ridge,bioenergetics,cell_cycle,-0.0245177314456,-0.0907772871314,0.0417418242401,norman
+Cell cycle and DNA repair,ridge,bioenergetics,growth,-0.000724817908415,-0.0447904021615,0.0433407663447,norman
+Cell cycle and DNA repair,ridge,bioenergetics,inflammatory,-0.016859525576,-0.0557888903381,0.022069839186,norman
+Cell cycle and DNA repair,ridge,bioenergetics,original,-0.0289975628548,-0.0930207817647,0.0350256560551,norman
+Cell cycle and DNA repair,ridge,bioenergetics,proteostasis,-0.000306545403224,-0.045016121156,0.0444030303495,norman
+Cell cycle and DNA repair,ridge,bioenergetics,redox_hypoxia,0.0156041931797,-0.0194082229648,0.0506166093242,norman
+Cell cycle and DNA repair,ridge,cell_cycle,growth,0.0237929135372,-0.0351729327442,0.0827587598186,norman
+Cell cycle and DNA repair,ridge,cell_cycle,inflammatory,0.00765820586958,-0.0516865248297,0.0670029365688,norman
+Cell cycle and DNA repair,ridge,cell_cycle,original,-0.00447983140922,-0.0651339090753,0.0561742462569,norman
+Cell cycle and DNA repair,ridge,cell_cycle,proteostasis,0.0242111860424,-0.054733955173,0.103156327258,norman
+Cell cycle and DNA repair,ridge,cell_cycle,redox_hypoxia,0.0401219246253,-0.028092924648,0.108336773899,norman
+Cell cycle and DNA repair,ridge,growth,inflammatory,-0.0161347076676,-0.052678563539,0.0204091482038,norman
+Cell cycle and DNA repair,ridge,growth,original,-0.0282727449464,-0.0932334475463,0.0366879576534,norman
+Cell cycle and DNA repair,ridge,growth,proteostasis,0.000418272505191,-0.0511645375955,0.0520010826059,norman
+Cell cycle and DNA repair,ridge,growth,redox_hypoxia,0.0163290110881,-0.0326048903339,0.0652629125101,norman
+Cell cycle and DNA repair,ridge,inflammatory,original,-0.0121380372788,-0.0764633809316,0.052187306374,norman
+Cell cycle and DNA repair,ridge,inflammatory,proteostasis,0.0165529801728,-0.0396496599034,0.072755620249,norman
+Cell cycle and DNA repair,ridge,inflammatory,redox_hypoxia,0.0324637187557,-0.0117840245997,0.0767114621112,norman
+Cell cycle and DNA repair,ridge,original,proteostasis,0.0286910174516,-0.0376315154441,0.0950135503473,norman
+Cell cycle and DNA repair,ridge,original,redox_hypoxia,0.0446017560345,-0.0190315126034,0.108235024673,norman
+Cell cycle and DNA repair,ridge,proteostasis,redox_hypoxia,0.0159107385829,-0.0321105758279,0.0639320529937,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,cell_cycle,-0.016166873926,-0.0673377464716,0.0350039986195,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,growth,-0.00775198536754,-0.039506224278,0.0240022535429,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,inflammatory,-0.0129258358658,-0.0397921718066,0.013940500075,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,original,-0.0216647412823,-0.0692246376007,0.025895155036,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,proteostasis,-0.00299581485738,-0.0333048282926,0.0273131985778,norman
+Cell cycle and DNA repair,ensemble,bioenergetics,redox_hypoxia,0.00753973378809,-0.0174464824565,0.0325259500327,norman
+Cell cycle and DNA repair,ensemble,cell_cycle,growth,0.00841488855847,-0.0387727122809,0.0556024893978,norman
+Cell cycle and DNA repair,ensemble,cell_cycle,inflammatory,0.00324103806022,-0.043713321296,0.0501953974165,norman
+Cell cycle and DNA repair,ensemble,cell_cycle,original,-0.00549786735633,-0.0520359523292,0.0410402176166,norman
+Cell cycle and DNA repair,ensemble,cell_cycle,proteostasis,0.0131710590686,-0.047884422231,0.0742265403682,norman
+Cell cycle and DNA repair,ensemble,cell_cycle,redox_hypoxia,0.0237066077141,-0.0277608823464,0.0751740977746,norman
+Cell cycle and DNA repair,ensemble,growth,inflammatory,-0.00517385049825,-0.0329264747349,0.0225787737384,norman
+Cell cycle and DNA repair,ensemble,growth,original,-0.0139127559148,-0.0621968314449,0.0343713196153,norman
+Cell cycle and DNA repair,ensemble,growth,proteostasis,0.00475617051016,-0.0323209153111,0.0418332563314,norman
+Cell cycle and DNA repair,ensemble,growth,redox_hypoxia,0.0152917191556,-0.0208610434471,0.0514444817583,norman
+Cell cycle and DNA repair,ensemble,inflammatory,original,-0.00873890541654,-0.0575321962561,0.0400543854231,norman
+Cell cycle and DNA repair,ensemble,inflammatory,proteostasis,0.00993002100841,-0.0282820510761,0.048142093093,norman
+Cell cycle and DNA repair,ensemble,inflammatory,redox_hypoxia,0.0204655696539,-0.0113476362292,0.052278775537,norman
+Cell cycle and DNA repair,ensemble,original,proteostasis,0.018668926425,-0.0307648536345,0.0681027064844,norman
+Cell cycle and DNA repair,ensemble,original,redox_hypoxia,0.0292044750704,-0.0185849530779,0.0769939032187,norman
+Cell cycle and DNA repair,ensemble,proteostasis,redox_hypoxia,0.0105355486455,-0.0222838839033,0.0433549811943,norman
+Degradation,ridge,bioenergetics,cell_cycle,-0.0148483416979,-0.0450965498244,0.0153998664286,norman
+Degradation,ridge,bioenergetics,growth,-0.0227300136557,-0.0483988661593,0.00293883884799,norman
+Degradation,ridge,bioenergetics,inflammatory,-0.0184316679798,-0.0502988429986,0.013435507039,norman
+Degradation,ridge,bioenergetics,original,-0.00354679803548,-0.0261104344856,0.0190168384146,norman
+Degradation,ridge,bioenergetics,proteostasis,0.00411417982264,-0.0296885583659,0.0379169180112,norman
+Degradation,ridge,bioenergetics,redox_hypoxia,0.0201747054971,-0.00640053830288,0.0467499492971,norman
+Degradation,ridge,cell_cycle,growth,-0.00788167195775,-0.0282596376097,0.0124962936942,norman
+Degradation,ridge,cell_cycle,inflammatory,-0.00358332628189,-0.0338488802292,0.0266822276654,norman
+Degradation,ridge,cell_cycle,original,0.0113015436624,-0.0146935667875,0.0372966541124,norman
+Degradation,ridge,cell_cycle,proteostasis,0.0189625215205,-0.0185358428072,0.0564608858483,norman
+Degradation,ridge,cell_cycle,redox_hypoxia,0.035023047195,0.00379773333946,0.0662483610506,norman
+Degradation,ridge,growth,inflammatory,0.00429834567586,-0.0288885070006,0.0374851983524,norman
+Degradation,ridge,growth,original,0.0191832156202,-0.00461667340061,0.042983104641,norman
+Degradation,ridge,growth,proteostasis,0.0268441934783,-0.0112196101922,0.0649079971488,norman
+Degradation,ridge,growth,redox_hypoxia,0.0429047191528,0.0126234937763,0.0731859445293,norman
+Degradation,ridge,inflammatory,original,0.0148848699443,-0.0168839530506,0.0466536929392,norman
+Degradation,ridge,inflammatory,proteostasis,0.0225458478024,-0.0115545571048,0.0566462527097,norman
+Degradation,ridge,inflammatory,redox_hypoxia,0.0386063734769,0.00803889514718,0.0691738518067,norman
+Degradation,ridge,original,proteostasis,0.00766097785812,-0.0250397319169,0.0403616876331,norman
+Degradation,ridge,original,redox_hypoxia,0.0237215035326,-0.00160246987676,0.049045476942,norman
+Degradation,ridge,proteostasis,redox_hypoxia,0.0160605256745,-0.0150400927856,0.0471611441345,norman
+Degradation,ensemble,bioenergetics,cell_cycle,-0.0180650910183,-0.0424182633406,0.00628808130395,norman
+Degradation,ensemble,bioenergetics,growth,-0.0256610218671,-0.0488153833719,-0.00250666036238,norman
+Degradation,ensemble,bioenergetics,inflammatory,-0.0251226420896,-0.0510477459278,0.000802461748636,norman
+Degradation,ensemble,bioenergetics,original,-0.00363214604608,-0.0211476066384,0.0138833145463,norman
+Degradation,ensemble,bioenergetics,proteostasis,-0.00386295032498,-0.0312120961782,0.0234861955283,norman
+Degradation,ensemble,bioenergetics,redox_hypoxia,0.0131801427346,-0.004742884534,0.0311031700032,norman
+Degradation,ensemble,cell_cycle,growth,-0.00759593084881,-0.0246449537364,0.00945309203874,norman
+Degradation,ensemble,cell_cycle,inflammatory,-0.00705755107127,-0.0329182365726,0.0188031344301,norman
+Degradation,ensemble,cell_cycle,original,0.0144329449722,-0.00656516720139,0.0354310571458,norman
+Degradation,ensemble,cell_cycle,proteostasis,0.0142021406933,-0.0187021360309,0.0471064174176,norman
+Degradation,ensemble,cell_cycle,redox_hypoxia,0.0312452337529,0.00718983072539,0.0553006367804,norman
+Degradation,ensemble,growth,inflammatory,0.000538379777535,-0.0276115169525,0.0286882765075,norman
+Degradation,ensemble,growth,original,0.022028875821,0.00118781456652,0.0428699370756,norman
+Degradation,ensemble,growth,proteostasis,0.0217980715421,-0.0118141275403,0.0554102706245,norman
+Degradation,ensemble,growth,redox_hypoxia,0.0388411646017,0.0127115181933,0.0649708110102,norman
+Degradation,ensemble,inflammatory,original,0.0214904960435,-0.00498023985298,0.04796123194,norman
+Degradation,ensemble,inflammatory,proteostasis,0.0212596917646,-0.00670491599277,0.049224299522,norman
+Degradation,ensemble,inflammatory,redox_hypoxia,0.0383027848242,0.0118248803706,0.0647806892778,norman
+Degradation,ensemble,original,proteostasis,-0.000230804278903,-0.0270846010089,0.0266229924511,norman
+Degradation,ensemble,original,redox_hypoxia,0.0168122887807,-0.00233973251622,0.0359643100776,norman
+Degradation,ensemble,proteostasis,redox_hypoxia,0.0170430930596,-0.00833058863014,0.0424167747493,norman
+Metabolism,ridge,bioenergetics,cell_cycle,-0.0067470881683,-0.0429649405629,0.0294707642263,norman
+Metabolism,ridge,bioenergetics,growth,-0.00899845435333,-0.0439189207284,0.0259220120218,norman
+Metabolism,ridge,bioenergetics,inflammatory,-0.00206136948847,-0.0292034248311,0.0250806858542,norman
+Metabolism,ridge,bioenergetics,original,-0.0102367248312,-0.0485419878709,0.0280685382085,norman
+Metabolism,ridge,bioenergetics,proteostasis,0.0164011406714,-0.0127484870957,0.0455507684386,norman
+Metabolism,ridge,bioenergetics,redox_hypoxia,0.0120118220409,-0.0188004356597,0.0428240797415,norman
+Metabolism,ridge,cell_cycle,growth,-0.00225136618504,-0.0235569256582,0.0190541932881,norman
+Metabolism,ridge,cell_cycle,inflammatory,0.00468571867983,-0.030504597115,0.0398760344747,norman
+Metabolism,ridge,cell_cycle,original,-0.00348963666288,-0.0374283530401,0.0304490797143,norman
+Metabolism,ridge,cell_cycle,proteostasis,0.0231482288397,-0.01589832037,0.0621947780495,norman
+Metabolism,ridge,cell_cycle,redox_hypoxia,0.0187589102092,-0.0196993165529,0.0572171369713,norman
+Metabolism,ridge,growth,inflammatory,0.00693708486487,-0.0262430901576,0.0401172598874,norman
+Metabolism,ridge,growth,original,-0.00123827047785,-0.0352078533621,0.0327313124064,norman
+Metabolism,ridge,growth,proteostasis,0.0253995950248,-0.0103396530772,0.0611388431268,norman
+Metabolism,ridge,growth,redox_hypoxia,0.0210102763942,-0.0164774256831,0.0584979784716,norman
+Metabolism,ridge,inflammatory,original,-0.00817535534271,-0.0455234581962,0.0291727475108,norman
+Metabolism,ridge,inflammatory,proteostasis,0.0184625101599,-0.00996392579447,0.0468889461143,norman
+Metabolism,ridge,inflammatory,redox_hypoxia,0.0140731915294,-0.0213265981379,0.0494729811967,norman
+Metabolism,ridge,original,proteostasis,0.0266378655026,-0.0110495136406,0.0643252446459,norman
+Metabolism,ridge,original,redox_hypoxia,0.0222485468721,-0.0132855885476,0.0577826822918,norman
+Metabolism,ridge,proteostasis,redox_hypoxia,-0.00438931863055,-0.0342768551206,0.0254982178595,norman
+Metabolism,ensemble,bioenergetics,cell_cycle,-0.0139422237184,-0.0362181766017,0.00833372916496,norman
+Metabolism,ensemble,bioenergetics,growth,-0.0180171377776,-0.0396951594382,0.00366088388304,norman
+Metabolism,ensemble,bioenergetics,inflammatory,-0.0126185607049,-0.0291737490213,0.00393662761152,norman
+Metabolism,ensemble,bioenergetics,original,-0.0173643997099,-0.042910742367,0.00818194294713,norman
+Metabolism,ensemble,bioenergetics,proteostasis,0.00255383015037,-0.0160897197573,0.021197380058,norman
+Metabolism,ensemble,bioenergetics,redox_hypoxia,0.00216459350098,-0.0156091519033,0.0199383389052,norman
+Metabolism,ensemble,cell_cycle,growth,-0.0040749140592,-0.0187101355731,0.0105603074547,norman
+Metabolism,ensemble,cell_cycle,inflammatory,0.00132366301353,-0.0203151854406,0.0229625114677,norman
+Metabolism,ensemble,cell_cycle,original,-0.00342217599153,-0.0284219439995,0.0215775920164,norman
+Metabolism,ensemble,cell_cycle,proteostasis,0.0164960538688,-0.010266640641,0.0432587483785,norman
+Metabolism,ensemble,cell_cycle,redox_hypoxia,0.0161068172194,-0.00899845623919,0.0412120906779,norman
+Metabolism,ensemble,growth,inflammatory,0.00539857707273,-0.0163475728721,0.0271447270176,norman
+Metabolism,ensemble,growth,original,0.000652738067671,-0.0244566926348,0.0257621687701,norman
+Metabolism,ensemble,growth,proteostasis,0.020570967928,-0.00469518903871,0.0458371248946,norman
+Metabolism,ensemble,growth,redox_hypoxia,0.0201817312786,-0.00450806741239,0.0448715299695,norman
+Metabolism,ensemble,inflammatory,original,-0.00474583900506,-0.0302354852672,0.0207438072571,norman
+Metabolism,ensemble,inflammatory,proteostasis,0.0151723908552,-0.00379642245865,0.0341412041691,norman
+Metabolism,ensemble,inflammatory,redox_hypoxia,0.0147831542058,-0.00677355759498,0.0363398660067,norman
+Metabolism,ensemble,original,proteostasis,0.0199182298603,-0.00501682852999,0.0448532882506,norman
+Metabolism,ensemble,original,redox_hypoxia,0.0195289932109,-0.00483263939888,0.0438906258207,norman
+Metabolism,ensemble,proteostasis,redox_hypoxia,-0.000389236649391,-0.0196178759427,0.0188394026439,norman
+RNA and translation,ridge,bioenergetics,cell_cycle,-0.0137726467329,-0.0399693616531,0.0124240681873,norman
+RNA and translation,ridge,bioenergetics,growth,-0.0211112443529,-0.0462975675315,0.00407507882569,norman
+RNA and translation,ridge,bioenergetics,inflammatory,-0.000787626142925,-0.0278584509226,0.0262831986368,norman
+RNA and translation,ridge,bioenergetics,original,-0.0169001587033,-0.0446071933717,0.010806875965,norman
+RNA and translation,ridge,bioenergetics,proteostasis,0.0165529400968,-0.0103956462971,0.0435015264907,norman
+RNA and translation,ridge,bioenergetics,redox_hypoxia,0.0252686537961,-0.00337620185658,0.0539135094488,norman
+RNA and translation,ridge,cell_cycle,growth,-0.00733859761998,-0.0272311141587,0.0125539189187,norman
+RNA and translation,ridge,cell_cycle,inflammatory,0.01298502059,-0.0192221597198,0.0451922008997,norman
+RNA and translation,ridge,cell_cycle,original,-0.00312751197043,-0.0314649799112,0.0252099559703,norman
+RNA and translation,ridge,cell_cycle,proteostasis,0.0303255868297,-0.0051919670849,0.0658431407442,norman
+RNA and translation,ridge,cell_cycle,redox_hypoxia,0.039041300529,0.00484706854377,0.0732355325143,norman
+RNA and translation,ridge,growth,inflammatory,0.02032361821,-0.0123655067985,0.0530127432184,norman
+RNA and translation,ridge,growth,original,0.00421108564955,-0.0214643944071,0.0298865657062,norman
+RNA and translation,ridge,growth,proteostasis,0.0376641844497,0.000940287253604,0.0743880816457,norman
+RNA and translation,ridge,growth,redox_hypoxia,0.046379898149,0.0131687922143,0.0795910040838,norman
+RNA and translation,ridge,inflammatory,original,-0.0161125325604,-0.0538665249598,0.021641459839,norman
+RNA and translation,ridge,inflammatory,proteostasis,0.0173405662397,-0.0146466435027,0.0493277759821,norman
+RNA and translation,ridge,inflammatory,redox_hypoxia,0.0260562799391,-0.00867967214539,0.0607922320235,norman
+RNA and translation,ridge,original,proteostasis,0.0334530988001,-0.0017615022858,0.068667699886,norman
+RNA and translation,ridge,original,redox_hypoxia,0.0421688124995,0.00992741890701,0.0744102060919,norman
+RNA and translation,ridge,proteostasis,redox_hypoxia,0.00871571369937,-0.0196794408356,0.0371108682343,norman
+RNA and translation,ensemble,bioenergetics,cell_cycle,-0.0142468993689,-0.0363730775503,0.0078792788126,norman
+RNA and translation,ensemble,bioenergetics,growth,-0.0210166444634,-0.0420060657503,-2.72231765874e-05,norman
+RNA and translation,ensemble,bioenergetics,inflammatory,-0.000631763496853,-0.0215979227444,0.0203343957507,norman
+RNA and translation,ensemble,bioenergetics,original,-0.0136293478265,-0.037730853386,0.0104721577331,norman
+RNA and translation,ensemble,bioenergetics,proteostasis,0.0106750855673,-0.0117049153188,0.0330550864534,norman
+RNA and translation,ensemble,bioenergetics,redox_hypoxia,0.0189603858389,-0.00176464788117,0.0396854195589,norman
+RNA and translation,ensemble,cell_cycle,growth,-0.00676974509456,-0.0237117609433,0.0101722707542,norman
+RNA and translation,ensemble,cell_cycle,inflammatory,0.013615135872,-0.0124682229635,0.0396984947075,norman
+RNA and translation,ensemble,cell_cycle,original,0.000617551542407,-0.0219786195673,0.0232137226521,norman
+RNA and translation,ensemble,cell_cycle,proteostasis,0.0249219849361,-0.00447013813371,0.054314108006,norman
+RNA and translation,ensemble,cell_cycle,redox_hypoxia,0.0332072852077,0.0062931166315,0.0601214537839,norman
+RNA and translation,ensemble,growth,inflammatory,0.0203848809666,-0.0070203453931,0.0477901073263,norman
+RNA and translation,ensemble,growth,original,0.00738729663697,-0.0142038403075,0.0289784335815,norman
+RNA and translation,ensemble,growth,proteostasis,0.0316917300307,0.000461737692735,0.0629217223687,norman
+RNA and translation,ensemble,growth,redox_hypoxia,0.0399770303023,0.0125264205003,0.0674276401043,norman
+RNA and translation,ensemble,inflammatory,original,-0.0129975843296,-0.0444998359325,0.0185046672733,norman
+RNA and translation,ensemble,inflammatory,proteostasis,0.0113068490641,-0.0122564378873,0.0348701360155,norman
+RNA and translation,ensemble,inflammatory,redox_hypoxia,0.0195921493357,-0.00538228659387,0.0445665852653,norman
+RNA and translation,ensemble,original,proteostasis,0.0243044333937,-0.00565955405038,0.0542684208379,norman
+RNA and translation,ensemble,original,redox_hypoxia,0.0325897336653,0.00548462894432,0.0596948383863,norman
+RNA and translation,ensemble,proteostasis,redox_hypoxia,0.00828530027157,-0.0116115484221,0.0281821489652,norman
+Respiration and mitochondria,ridge,bioenergetics,cell_cycle,-0.0145023143907,-0.0399607315742,0.0109561027928,norman
+Respiration and mitochondria,ridge,bioenergetics,growth,-0.01656715867,-0.0354291589747,0.00229484163464,norman
+Respiration and mitochondria,ridge,bioenergetics,inflammatory,0.00781246787033,-0.0197711000868,0.0353960358275,norman
+Respiration and mitochondria,ridge,bioenergetics,original,-0.0305471315044,-0.0566695235729,-0.00442473943589,norman
+Respiration and mitochondria,ridge,bioenergetics,proteostasis,0.00300094686549,-0.0209947889827,0.0269966827136,norman
+Respiration and mitochondria,ridge,bioenergetics,redox_hypoxia,0.00284363960202,-0.0208965014532,0.0265837806572,norman
+Respiration and mitochondria,ridge,cell_cycle,growth,-0.00206484427934,-0.0194091188178,0.0152794302591,norman
+Respiration and mitochondria,ridge,cell_cycle,inflammatory,0.022314782261,-0.00716388663791,0.05179345116,norman
+Respiration and mitochondria,ridge,cell_cycle,original,-0.0160448171137,-0.0433911301457,0.0113014959183,norman
+Respiration and mitochondria,ridge,cell_cycle,proteostasis,0.0175032612562,-0.0155055041877,0.0505120267,norman
+Respiration and mitochondria,ridge,cell_cycle,redox_hypoxia,0.0173459539927,-0.0120810576229,0.0467729656084,norman
+Respiration and mitochondria,ridge,growth,inflammatory,0.0243796265404,-0.00214818282793,0.0509074359087,norman
+Respiration and mitochondria,ridge,growth,original,-0.0139799728343,-0.0374371317597,0.00947718609103,norman
+Respiration and mitochondria,ridge,growth,proteostasis,0.0195681055355,-0.00801159449722,0.0471478055683,norman
+Respiration and mitochondria,ridge,growth,redox_hypoxia,0.0194107982721,-0.00706323041746,0.0458848269616,norman
+Respiration and mitochondria,ridge,inflammatory,original,-0.0383595993747,-0.074459839523,-0.00225935922644,norman
+Respiration and mitochondria,ridge,inflammatory,proteostasis,-0.00481152100484,-0.0330752597621,0.0234522177525,norman
+Respiration and mitochondria,ridge,inflammatory,redox_hypoxia,-0.00496882826832,-0.0339130180426,0.023975361506,norman
+Respiration and mitochondria,ridge,original,proteostasis,0.0335480783699,0.00559979881387,0.0614963579259,norman
+Respiration and mitochondria,ridge,original,redox_hypoxia,0.0333907711064,0.00131331827898,0.0654682239338,norman
+Respiration and mitochondria,ridge,proteostasis,redox_hypoxia,-0.000157307263474,-0.027739019604,0.0274244050771,norman
+Respiration and mitochondria,ensemble,bioenergetics,cell_cycle,-0.0107524784848,-0.0298822682176,0.0083773112479,norman
+Respiration and mitochondria,ensemble,bioenergetics,growth,-0.0144365311463,-0.0299765278788,0.00110346558615,norman
+Respiration and mitochondria,ensemble,bioenergetics,inflammatory,0.00955604858977,-0.0123107185809,0.0314228157605,norman
+Respiration and mitochondria,ensemble,bioenergetics,original,-0.0238867450372,-0.04550861291,-0.00226487716433,norman
+Respiration and mitochondria,ensemble,bioenergetics,proteostasis,0.00445166707981,-0.0161001522933,0.0250034864529,norman
+Respiration and mitochondria,ensemble,bioenergetics,redox_hypoxia,0.000847596369771,-0.0169743294305,0.01866952217,norman
+Respiration and mitochondria,ensemble,cell_cycle,growth,-0.00368405266148,-0.0168512730229,0.00948316769993,norman
+Respiration and mitochondria,ensemble,cell_cycle,inflammatory,0.0203085270746,-0.00373606713209,0.0443531212813,norman
+Respiration and mitochondria,ensemble,cell_cycle,original,-0.0131342665524,-0.0341936815711,0.00792514846643,norman
+Respiration and mitochondria,ensemble,cell_cycle,proteostasis,0.0152041455646,-0.0124440418295,0.0428523329588,norman
+Respiration and mitochondria,ensemble,cell_cycle,redox_hypoxia,0.0116000748546,-0.00893841421063,0.0321385639198,norman
+Respiration and mitochondria,ensemble,growth,inflammatory,0.0239925797361,0.000587444563275,0.0473977149089,norman
+Respiration and mitochondria,ensemble,growth,original,-0.00945021389088,-0.0274331136979,0.0085326859161,norman
+Respiration and mitochondria,ensemble,growth,proteostasis,0.0188881982261,-0.00567719123478,0.043453587687,norman
+Respiration and mitochondria,ensemble,growth,redox_hypoxia,0.0152841275161,-0.00439965889291,0.0349679139251,norman
+Respiration and mitochondria,ensemble,inflammatory,original,-0.033442793627,-0.063300553216,-0.00358503403792,norman
+Respiration and mitochondria,ensemble,inflammatory,proteostasis,-0.00510438150996,-0.0288223773641,0.0186136143442,norman
+Respiration and mitochondria,ensemble,inflammatory,redox_hypoxia,-0.00870845222,-0.031490306247,0.014073401807,norman
+Respiration and mitochondria,ensemble,original,proteostasis,0.028338412117,0.00389346782384,0.0527833564102,norman
+Respiration and mitochondria,ensemble,original,redox_hypoxia,0.024734341407,0.000542816767471,0.0489258660464,norman
+Respiration and mitochondria,ensemble,proteostasis,redox_hypoxia,-0.00360407071004,-0.0264821640144,0.0192740225943,norman
+Stress response,ridge,bioenergetics,cell_cycle,-0.0080178434207,-0.0521246810481,0.0360889942067,norman
+Stress response,ridge,bioenergetics,growth,0.0033789803298,-0.0316499041656,0.0384078648252,norman
+Stress response,ridge,bioenergetics,inflammatory,0.025652865882,-0.0219732009129,0.073278932677,norman
+Stress response,ridge,bioenergetics,original,0.0108056357603,-0.0254974228594,0.04710869438,norman
+Stress response,ridge,bioenergetics,proteostasis,0.0170801164825,-0.0276123781923,0.0617726111573,norman
+Stress response,ridge,bioenergetics,redox_hypoxia,-0.00924779435366,-0.0614466327125,0.0429510440052,norman
+Stress response,ridge,cell_cycle,growth,0.0113968237505,-0.0222217841745,0.0450154316755,norman
+Stress response,ridge,cell_cycle,inflammatory,0.0336707093027,-0.0128660587622,0.0802074773677,norman
+Stress response,ridge,cell_cycle,original,0.018823479181,-0.0159349548472,0.0535819132091,norman
+Stress response,ridge,cell_cycle,proteostasis,0.0250979599032,-0.0186849349613,0.0688808547677,norman
+Stress response,ridge,cell_cycle,redox_hypoxia,-0.00122995093296,-0.0546252074543,0.0521653055884,norman
+Stress response,ridge,growth,inflammatory,0.0222738855522,-0.0197578046969,0.0643055758014,norman
+Stress response,ridge,growth,original,0.00742665543046,-0.020606677782,0.0354599886429,norman
+Stress response,ridge,growth,proteostasis,0.0137011361527,-0.0246463198723,0.0520485921777,norman
+Stress response,ridge,growth,redox_hypoxia,-0.0126267746835,-0.063468178586,0.0382146292191,norman
+Stress response,ridge,inflammatory,original,-0.0148472301218,-0.0604019528603,0.0307074926168,norman
+Stress response,ridge,inflammatory,proteostasis,-0.00857274939955,-0.0486076478242,0.0314621490251,norman
+Stress response,ridge,inflammatory,redox_hypoxia,-0.0349006602357,-0.0853311340585,0.0155298135871,norman
+Stress response,ridge,original,proteostasis,0.00627448072222,-0.0305477753898,0.0430967368343,norman
+Stress response,ridge,original,redox_hypoxia,-0.0200534301139,-0.0720568654722,0.0319500052443,norman
+Stress response,ridge,proteostasis,redox_hypoxia,-0.0263279108361,-0.08026580255,0.0276099808777,norman
+Stress response,ensemble,bioenergetics,cell_cycle,-0.0130322139462,-0.0399110147813,0.013846586889,norman
+Stress response,ensemble,bioenergetics,growth,-0.0140758170166,-0.0343190993344,0.00616746530129,norman
+Stress response,ensemble,bioenergetics,inflammatory,0.0109670919463,-0.0185794422637,0.0405136261562,norman
+Stress response,ensemble,bioenergetics,original,0.00448061104317,-0.019556271683,0.0285174937694,norman
+Stress response,ensemble,bioenergetics,proteostasis,0.00317967328341,-0.0244499091681,0.0308092557349,norman
+Stress response,ensemble,bioenergetics,redox_hypoxia,-0.00563909344958,-0.0361895225758,0.0249113356766,norman
+Stress response,ensemble,cell_cycle,growth,-0.00104360307038,-0.0223935014553,0.0203062953145,norman
+Stress response,ensemble,cell_cycle,inflammatory,0.0239993058924,-0.00433161460673,0.0523302263916,norman
+Stress response,ensemble,cell_cycle,original,0.0175128249893,-0.00822413200434,0.043249781983,norman
+Stress response,ensemble,cell_cycle,proteostasis,0.0162118872296,-0.0138544546229,0.0462782290821,norman
+Stress response,ensemble,cell_cycle,redox_hypoxia,0.0073931204966,-0.0239387641167,0.0387250051099,norman
+Stress response,ensemble,growth,inflammatory,0.0250429089628,-0.00227527039414,0.0523610883198,norman
+Stress response,ensemble,growth,original,0.0185564280597,-0.00208344885848,0.0391963049779,norman
+Stress response,ensemble,growth,proteostasis,0.0172554903,-0.00868124367363,0.0431922242736,norman
+Stress response,ensemble,growth,redox_hypoxia,0.00843672356698,-0.0208835232861,0.03775697042,norman
+Stress response,ensemble,inflammatory,original,-0.00648648090309,-0.0321711407402,0.019198178934,norman
+Stress response,ensemble,inflammatory,proteostasis,-0.00778741866285,-0.0302967524448,0.0147219151191,norman
+Stress response,ensemble,inflammatory,redox_hypoxia,-0.0166061853958,-0.0473878432402,0.0141754724485,norman
+Stress response,ensemble,original,proteostasis,-0.00130093775976,-0.0244800368032,0.0218781612836,norman
+Stress response,ensemble,original,redox_hypoxia,-0.0101197044928,-0.0373505679353,0.0171111589497,norman
+Stress response,ensemble,proteostasis,redox_hypoxia,-0.00881876673299,-0.0409689614092,0.0233314279432,norman
+All hidden programs,ridge,bioenergetics,cell_cycle,-0.0154658826317,-0.0265658447255,-0.00436592053784,wessels
+All hidden programs,ridge,bioenergetics,growth,-0.00547278492945,-0.0154597226807,0.00451415282182,wessels
+All hidden programs,ridge,bioenergetics,inflammatory,0.00773055876185,-0.00672894484886,0.0221900623726,wessels
+All hidden programs,ridge,bioenergetics,original,-0.00800670667812,-0.0219440428983,0.00593062954206,wessels
+All hidden programs,ridge,bioenergetics,proteostasis,0.00726676432053,-0.00808951363872,0.0226230422798,wessels
+All hidden programs,ridge,bioenergetics,redox_hypoxia,0.0117880277144,-0.0041914928912,0.02776754832,wessels
+All hidden programs,ridge,cell_cycle,growth,0.00999309770224,4.5910753228e-05,0.0199402846513,wessels
+All hidden programs,ridge,cell_cycle,inflammatory,0.0231964413935,0.0093505694716,0.0370423133155,wessels
+All hidden programs,ridge,cell_cycle,original,0.00745917595357,-0.00470443209464,0.0196227840018,wessels
+All hidden programs,ridge,cell_cycle,proteostasis,0.0227326469522,0.00652966704452,0.0389356268599,wessels
+All hidden programs,ridge,cell_cycle,redox_hypoxia,0.0272539103461,0.0120308606122,0.04247696008,wessels
+All hidden programs,ridge,growth,inflammatory,0.0132033436913,0.00235105390792,0.0240556334747,wessels
+All hidden programs,ridge,growth,original,-0.00253392174867,-0.0171597011576,0.0120918576602,wessels
+All hidden programs,ridge,growth,proteostasis,0.01273954925,-0.000461355524258,0.0259404540242,wessels
+All hidden programs,ridge,growth,redox_hypoxia,0.0172608126439,0.00272529420489,0.0317963310828,wessels
+All hidden programs,ridge,inflammatory,original,-0.01573726544,-0.0317598757158,0.000285344835902,wessels
+All hidden programs,ridge,inflammatory,proteostasis,-0.000463794441321,-0.0127037232572,0.0117761343746,wessels
+All hidden programs,ridge,inflammatory,redox_hypoxia,0.00405746895257,-0.00967627183826,0.0177912097434,wessels
+All hidden programs,ridge,original,proteostasis,0.0152734709986,-0.00340414351239,0.0339510855097,wessels
+All hidden programs,ridge,original,redox_hypoxia,0.0197947343925,0.00185958109189,0.0377298876932,wessels
+All hidden programs,ridge,proteostasis,redox_hypoxia,0.00452126339389,-0.00957330013755,0.0186158269253,wessels
+All hidden programs,ensemble,bioenergetics,cell_cycle,-0.0151458180482,-0.0262247381806,-0.00406689791571,wessels
+All hidden programs,ensemble,bioenergetics,growth,-0.00520799377298,-0.0151829975735,0.00476701002754,wessels
+All hidden programs,ensemble,bioenergetics,inflammatory,0.00787690232394,-0.00652044311807,0.022274247766,wessels
+All hidden programs,ensemble,bioenergetics,original,-0.00755940758185,-0.0215908477974,0.00647203263368,wessels
+All hidden programs,ensemble,bioenergetics,proteostasis,0.00738676234538,-0.00789182314207,0.0226653478328,wessels
+All hidden programs,ensemble,bioenergetics,redox_hypoxia,0.0120748102872,-0.00372131830745,0.0278709388819,wessels
+All hidden programs,ensemble,cell_cycle,growth,0.00993782427517,4.44133827042e-05,0.0198312351676,wessels
+All hidden programs,ensemble,cell_cycle,inflammatory,0.0230227203721,0.00920071362471,0.0368447271195,wessels
+All hidden programs,ensemble,cell_cycle,original,0.00758641046631,-0.00466647664309,0.0198392975757,wessels
+All hidden programs,ensemble,cell_cycle,proteostasis,0.0225325803935,0.00643929748238,0.0386258633047,wessels
+All hidden programs,ensemble,cell_cycle,redox_hypoxia,0.0272206283354,0.0120691904612,0.0423720662095,wessels
+All hidden programs,ensemble,growth,inflammatory,0.0130848960969,0.00230067010078,0.0238691220931,wessels
+All hidden programs,ensemble,growth,original,-0.00235141380886,-0.0170147943117,0.012311966694,wessels
+All hidden programs,ensemble,growth,proteostasis,0.0125947561184,-0.000543422420967,0.0257329346577,wessels
+All hidden programs,ensemble,growth,redox_hypoxia,0.0172828040602,0.00283964213661,0.0317259659838,wessels
+All hidden programs,ensemble,inflammatory,original,-0.0154363099058,-0.0315437880798,0.000671168268228,wessels
+All hidden programs,ensemble,inflammatory,proteostasis,-0.000490139978569,-0.0125980505232,0.0116177705661,wessels
+All hidden programs,ensemble,inflammatory,redox_hypoxia,0.00419790796326,-0.0093564850393,0.0177523009658,wessels
+All hidden programs,ensemble,original,proteostasis,0.0149461699272,-0.00374145370545,0.0336337935599,wessels
+All hidden programs,ensemble,original,redox_hypoxia,0.0196342178691,0.00167988930424,0.0375885464339,wessels
+All hidden programs,ensemble,proteostasis,redox_hypoxia,0.00468804794183,-0.00923875115163,0.0186148470353,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,cell_cycle,-0.028857782518,-0.0546647726584,-0.00305079237763,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,growth,-0.0100871817139,-0.0322596207159,0.0120852572881,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,inflammatory,0.0108594280645,-0.0164412094853,0.0381600656143,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,original,-0.0139625564643,-0.045527051133,0.0176019382044,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,proteostasis,0.0182117862083,-0.0103617873137,0.0467853597303,wessels
+Cell cycle and DNA repair,ridge,bioenergetics,redox_hypoxia,0.00925244877416,-0.0213539473216,0.0398588448699,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,growth,0.0187706008041,-0.00237046441782,0.0399116660261,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,inflammatory,0.0397172105825,0.013304898759,0.0661295224059,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,original,0.0148952260537,-0.00975299256471,0.0395434446722,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,proteostasis,0.0470695687263,0.0180032087528,0.0761359286998,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,redox_hypoxia,0.0381102312922,0.00939214457564,0.0668283180087,wessels
+Cell cycle and DNA repair,ridge,growth,inflammatory,0.0209466097784,0.00100970079767,0.040883518759,wessels
+Cell cycle and DNA repair,ridge,growth,original,-0.00387537475042,-0.0350979373962,0.0273471878953,wessels
+Cell cycle and DNA repair,ridge,growth,proteostasis,0.0282989679222,0.00442333597129,0.052174599873,wessels
+Cell cycle and DNA repair,ridge,growth,redox_hypoxia,0.019339630488,-0.00934578539627,0.0480250463723,wessels
+Cell cycle and DNA repair,ridge,inflammatory,original,-0.0248219845288,-0.0555646950351,0.00592072597755,wessels
+Cell cycle and DNA repair,ridge,inflammatory,proteostasis,0.00735235814381,-0.0157540583287,0.0304587746164,wessels
+Cell cycle and DNA repair,ridge,inflammatory,redox_hypoxia,-0.00160697929031,-0.0300366499592,0.0268226913786,wessels
+Cell cycle and DNA repair,ridge,original,proteostasis,0.0321743426726,-0.00276397667089,0.067112662016,wessels
+Cell cycle and DNA repair,ridge,original,redox_hypoxia,0.0232150052385,-0.00995453998516,0.0563845504621,wessels
+Cell cycle and DNA repair,ridge,proteostasis,redox_hypoxia,-0.00895933743412,-0.037520454435,0.0196017795668,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,cell_cycle,-0.0283646781973,-0.0537664449821,-0.00296291141252,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,growth,-0.00972324380151,-0.0317159454678,0.0122694578648,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,inflammatory,0.0109829002444,-0.0161971341133,0.0381629346022,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,original,-0.013234831469,-0.0442840190548,0.0178143561168,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,proteostasis,0.018203194818,-0.0101315804438,0.0465379700798,wessels
+Cell cycle and DNA repair,ensemble,bioenergetics,redox_hypoxia,0.00988822024853,-0.0200574771365,0.0398339176336,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,growth,0.0186414343958,-0.00211791051567,0.0394007793073,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,inflammatory,0.0393475784417,0.0131810512317,0.0655141056517,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,original,0.0151298467283,-0.00940583441276,0.0396655278694,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,proteostasis,0.0465678730153,0.0178766545888,0.0752590914418,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,redox_hypoxia,0.0382528984458,0.0101199670159,0.0663858298758,wessels
+Cell cycle and DNA repair,ensemble,growth,inflammatory,0.0207061440459,0.00101708374923,0.0403952043426,wessels
+Cell cycle and DNA repair,ensemble,growth,original,-0.00351158766748,-0.0341298025806,0.0271066272456,wessels
+Cell cycle and DNA repair,ensemble,growth,proteostasis,0.0279264386195,0.00434472777856,0.0515081494605,wessels
+Cell cycle and DNA repair,ensemble,growth,redox_hypoxia,0.01961146405,-0.00847770303171,0.0477006311318,wessels
+Cell cycle and DNA repair,ensemble,inflammatory,original,-0.0242177317134,-0.0545612682494,0.00612580482253,wessels
+Cell cycle and DNA repair,ensemble,inflammatory,proteostasis,0.00722029457357,-0.0156321157102,0.0300727048574,wessels
+Cell cycle and DNA repair,ensemble,inflammatory,redox_hypoxia,-0.0010946799959,-0.0289651765704,0.0267758165786,wessels
+Cell cycle and DNA repair,ensemble,original,proteostasis,0.031438026287,-0.00295756670159,0.0658336192756,wessels
+Cell cycle and DNA repair,ensemble,original,redox_hypoxia,0.0231230517175,-0.00939169537832,0.0556377988134,wessels
+Cell cycle and DNA repair,ensemble,proteostasis,redox_hypoxia,-0.00831497456946,-0.0363552915196,0.0197253423806,wessels
+Degradation,ridge,bioenergetics,cell_cycle,-0.0100377296695,-0.0255728793933,0.00549742005425,wessels
+Degradation,ridge,bioenergetics,growth,0.000495700868102,-0.0143063245198,0.015297726256,wessels
+Degradation,ridge,bioenergetics,inflammatory,-0.00110706822766,-0.0186240467919,0.0164099103366,wessels
+Degradation,ridge,bioenergetics,original,-0.0128405429704,-0.0304494839666,0.00476839802568,wessels
+Degradation,ridge,bioenergetics,proteostasis,0.00474673178499,-0.0136909442854,0.0231844078554,wessels
+Degradation,ridge,bioenergetics,redox_hypoxia,0.0171671236582,0.00243374336914,0.0319005039472,wessels
+Degradation,ridge,cell_cycle,growth,0.0105334305376,-0.00506701845593,0.0261338795311,wessels
+Degradation,ridge,cell_cycle,inflammatory,0.00893066144185,-0.0100331064628,0.0278944293465,wessels
+Degradation,ridge,cell_cycle,original,-0.00280281330093,-0.0213653403495,0.0157597137476,wessels
+Degradation,ridge,cell_cycle,proteostasis,0.0147844614545,-0.00550842278196,0.035077345691,wessels
+Degradation,ridge,cell_cycle,redox_hypoxia,0.0272048533277,0.00914153887136,0.045268167784,wessels
+Degradation,ridge,growth,inflammatory,-0.00160276909576,-0.0186353543519,0.0154298161603,wessels
+Degradation,ridge,growth,original,-0.0133362438385,-0.0321273664092,0.00545487873214,wessels
+Degradation,ridge,growth,proteostasis,0.00425103091688,-0.0129094818928,0.0214115437265,wessels
+Degradation,ridge,growth,redox_hypoxia,0.0166714227901,5.09713201934e-05,0.0332918742599,wessels
+Degradation,ridge,inflammatory,original,-0.0117334747428,-0.0339467414662,0.0104797919807,wessels
+Degradation,ridge,inflammatory,proteostasis,0.00585380001264,-0.0103674579523,0.0220750579776,wessels
+Degradation,ridge,inflammatory,redox_hypoxia,0.0182741918858,0.00221789617551,0.0343304875961,wessels
+Degradation,ridge,original,proteostasis,0.0175872747554,-0.00213641330454,0.0373109628154,wessels
+Degradation,ridge,original,redox_hypoxia,0.0300076666286,0.0103863030981,0.0496290301591,wessels
+Degradation,ridge,proteostasis,redox_hypoxia,0.0124203918732,-0.00203285802785,0.0268736417742,wessels
+Degradation,ensemble,bioenergetics,cell_cycle,-0.0100374712025,-0.0255610789769,0.00548613657186,wessels
+Degradation,ensemble,bioenergetics,growth,0.000495959335087,-0.0142950372351,0.0152869559053,wessels
+Degradation,ensemble,bioenergetics,inflammatory,-0.00103818335967,-0.0185391892798,0.0164628225605,wessels
+Degradation,ensemble,bioenergetics,original,-0.0128402845035,-0.0304363789665,0.00475580995957,wessels
+Degradation,ensemble,bioenergetics,proteostasis,0.0047694093268,-0.0136565912258,0.0231954098794,wessels
+Degradation,ensemble,bioenergetics,redox_hypoxia,0.0170186225512,0.0021864653889,0.0318507797135,wessels
+Degradation,ensemble,cell_cycle,growth,0.0105334305376,-0.00505554900191,0.0261224100771,wessels
+Degradation,ensemble,cell_cycle,inflammatory,0.00899928784286,-0.0099558740513,0.027954449737,wessels
+Degradation,ensemble,cell_cycle,original,-0.00280281330093,-0.0213516931749,0.0157460665731,wessels
+Degradation,ensemble,cell_cycle,proteostasis,0.0148068805293,-0.00546795381958,0.0350817148782,wessels
+Degradation,ensemble,cell_cycle,redox_hypoxia,0.0270560937537,0.00897333655166,0.0451388509558,wessels
+Degradation,ensemble,growth,inflammatory,-0.00153414269475,-0.0185408806492,0.0154725952597,wessels
+Degradation,ensemble,growth,original,-0.0133362438385,-0.0321135511712,0.0054410634941,wessels
+Degradation,ensemble,growth,proteostasis,0.00427344999171,-0.012880514266,0.0214274142494,wessels
+Degradation,ensemble,growth,redox_hypoxia,0.0165226632161,-0.00010374542134,0.0331490718536,wessels
+Degradation,ensemble,inflammatory,original,-0.0118021011438,-0.0339867714481,0.0103825691606,wessels
+Degradation,ensemble,inflammatory,proteostasis,0.00580759268646,-0.0103931185232,0.0220083038961,wessels
+Degradation,ensemble,inflammatory,redox_hypoxia,0.0180568059109,0.00200253485069,0.034111076971,wessels
+Degradation,ensemble,original,proteostasis,0.0176096938302,-0.0020869811199,0.0373063687804,wessels
+Degradation,ensemble,original,redox_hypoxia,0.0298589070546,0.0101270082828,0.0495908058265,wessels
+Degradation,ensemble,proteostasis,redox_hypoxia,0.0122492132244,-0.00222407246581,0.0267224989146,wessels
+Metabolism,ridge,bioenergetics,cell_cycle,-0.02275270878,-0.0414090284822,-0.00409638907776,wessels
+Metabolism,ridge,bioenergetics,growth,-0.022610860394,-0.0402527144697,-0.00496900631839,wessels
+Metabolism,ridge,bioenergetics,inflammatory,0.00259799200051,-0.0220481253987,0.0272441093997,wessels
+Metabolism,ridge,bioenergetics,original,-0.012562307178,-0.0365519709068,0.0114273565507,wessels
+Metabolism,ridge,bioenergetics,proteostasis,0.0170901500708,-0.0095656181731,0.0437459183147,wessels
+Metabolism,ridge,bioenergetics,redox_hypoxia,0.0134975026544,-0.0115264473625,0.0385214526713,wessels
+Metabolism,ridge,cell_cycle,growth,0.000141848385966,-0.0144053270434,0.0146890238153,wessels
+Metabolism,ridge,cell_cycle,inflammatory,0.0253507007805,0.00437290263823,0.0463284989228,wessels
+Metabolism,ridge,cell_cycle,original,0.010190401602,-0.0122598507712,0.0326406539751,wessels
+Metabolism,ridge,cell_cycle,proteostasis,0.0398428588508,0.0138765114086,0.065809206293,wessels
+Metabolism,ridge,cell_cycle,redox_hypoxia,0.0362502114344,0.0137198621001,0.0587805607687,wessels
+Metabolism,ridge,growth,inflammatory,0.0252088523945,0.00549893641549,0.0449187683736,wessels
+Metabolism,ridge,growth,original,0.010048553216,-0.0141499895343,0.0342470959663,wessels
+Metabolism,ridge,growth,proteostasis,0.0397010104648,0.0142517198358,0.0651503010939,wessels
+Metabolism,ridge,growth,redox_hypoxia,0.0361083630484,0.0122130395074,0.0600036865895,wessels
+Metabolism,ridge,inflammatory,original,-0.0151602991786,-0.0402236998345,0.00990310147739,wessels
+Metabolism,ridge,inflammatory,proteostasis,0.0144921580703,-0.0061658862209,0.0351502023615,wessels
+Metabolism,ridge,inflammatory,redox_hypoxia,0.0108995106539,-0.0106934074339,0.0324924287416,wessels
+Metabolism,ridge,original,proteostasis,0.0296524572489,-0.00237487063018,0.0616797851279,wessels
+Metabolism,ridge,original,redox_hypoxia,0.0260598098324,-0.000457238120004,0.0525768577849,wessels
+Metabolism,ridge,proteostasis,redox_hypoxia,-0.00359264741643,-0.0251647120118,0.017979417179,wessels
+Metabolism,ensemble,bioenergetics,cell_cycle,-0.023047800634,-0.0419254690083,-0.00417013225977,wessels
+Metabolism,ensemble,bioenergetics,growth,-0.0228247893621,-0.0404509577174,-0.00519862100681,wessels
+Metabolism,ensemble,bioenergetics,inflammatory,0.00206199707253,-0.0221675140648,0.0262915082098,wessels
+Metabolism,ensemble,bioenergetics,original,-0.012649356308,-0.036907701602,0.011608988986,wessels
+Metabolism,ensemble,bioenergetics,proteostasis,0.0160724862333,-0.01006718608,0.0422121585465,wessels
+Metabolism,ensemble,bioenergetics,redox_hypoxia,0.0127752524756,-0.0119045672356,0.0374550721869,wessels
+Metabolism,ensemble,cell_cycle,growth,0.000223011271907,-0.0143401689751,0.0147861915189,wessels
+Metabolism,ensemble,cell_cycle,inflammatory,0.0251097977066,0.00402882269048,0.0461907727226,wessels
+Metabolism,ensemble,cell_cycle,original,0.010398444326,-0.0120910279527,0.0328879166048,wessels
+Metabolism,ensemble,cell_cycle,proteostasis,0.0391202868673,0.0131904398101,0.0650501339245,wessels
+Metabolism,ensemble,cell_cycle,redox_hypoxia,0.0358230531097,0.0132230688352,0.0584230373841,wessels
+Metabolism,ensemble,growth,inflammatory,0.0248867864346,0.00517262103795,0.0446009518313,wessels
+Metabolism,ensemble,growth,original,0.0101754330541,-0.0140788894339,0.0344297555421,wessels
+Metabolism,ensemble,growth,proteostasis,0.0388972755954,0.0136258438886,0.0641687073022,wessels
+Metabolism,ensemble,growth,redox_hypoxia,0.0356000418378,0.0117597036099,0.0594403800656,wessels
+Metabolism,ensemble,inflammatory,original,-0.0147113533805,-0.039930619957,0.010507913196,wessels
+Metabolism,ensemble,inflammatory,proteostasis,0.0140104891608,-0.00649383797989,0.0345148163014,wessels
+Metabolism,ensemble,inflammatory,redox_hypoxia,0.0107132554031,-0.0108325379606,0.0322590487668,wessels
+Metabolism,ensemble,original,proteostasis,0.0287218425413,-0.00338651763594,0.0608302027185,wessels
+Metabolism,ensemble,original,redox_hypoxia,0.0254246087836,-0.00119933250835,0.0520485500756,wessels
+Metabolism,ensemble,proteostasis,redox_hypoxia,-0.00329723375763,-0.0247310913992,0.018136623884,wessels
+RNA and translation,ridge,bioenergetics,cell_cycle,-0.0122183189491,-0.0256026001353,0.00116596223709,wessels
+RNA and translation,ridge,bioenergetics,growth,-0.00193914956167,-0.0146285640492,0.0107502649258,wessels
+RNA and translation,ridge,bioenergetics,inflammatory,0.00768520135778,-0.0078345606094,0.023204963325,wessels
+RNA and translation,ridge,bioenergetics,original,-0.00108990969912,-0.0169365231756,0.0147567037774,wessels
+RNA and translation,ridge,bioenergetics,proteostasis,-0.00890948470304,-0.0285039154182,0.0106849460122,wessels
+RNA and translation,ridge,bioenergetics,redox_hypoxia,0.00713561279418,-0.0113469277311,0.0256181533195,wessels
+RNA and translation,ridge,cell_cycle,growth,0.0102791693874,-0.00309205272193,0.0236503914968,wessels
+RNA and translation,ridge,cell_cycle,inflammatory,0.0199035203069,0.00175966428319,0.0380473763306,wessels
+RNA and translation,ridge,cell_cycle,original,0.01112840925,-0.00413595260243,0.0263927711024,wessels
+RNA and translation,ridge,cell_cycle,proteostasis,0.00330883424608,-0.0185533356213,0.0251710041134,wessels
+RNA and translation,ridge,cell_cycle,redox_hypoxia,0.0193539317433,0.00079689287359,0.037910970613,wessels
+RNA and translation,ridge,growth,inflammatory,0.00962435091945,-0.00240270709212,0.021651408931,wessels
+RNA and translation,ridge,growth,original,0.000849239862558,-0.0153848830619,0.017083362787,wessels
+RNA and translation,ridge,growth,proteostasis,-0.00697033514136,-0.0232357005708,0.0092950302881,wessels
+RNA and translation,ridge,growth,redox_hypoxia,0.00907476235585,-0.00702687477255,0.0251763994842,wessels
+RNA and translation,ridge,inflammatory,original,-0.0087751110569,-0.0242653380922,0.00671511597845,wessels
+RNA and translation,ridge,inflammatory,proteostasis,-0.0165946860608,-0.0333843816444,0.000195009522769,wessels
+RNA and translation,ridge,inflammatory,redox_hypoxia,-0.000549588563603,-0.0175615606903,0.0164623835631,wessels
+RNA and translation,ridge,original,proteostasis,-0.00781957500392,-0.0276261602407,0.0119870102329,wessels
+RNA and translation,ridge,original,redox_hypoxia,0.00822552249329,-0.0110983227182,0.0275493677048,wessels
+RNA and translation,ridge,proteostasis,redox_hypoxia,0.0160450974972,-0.00383886257137,0.0359290575658,wessels
+RNA and translation,ensemble,bioenergetics,cell_cycle,-0.0122780855696,-0.0256138968234,0.00105772568423,wessels
+RNA and translation,ensemble,bioenergetics,growth,-0.00214427955139,-0.0147237373363,0.0104351782335,wessels
+RNA and translation,ensemble,bioenergetics,inflammatory,0.00763038474193,-0.00792337688011,0.023184146364,wessels
+RNA and translation,ensemble,bioenergetics,original,-0.000988798905039,-0.0168484172394,0.0148708194293,wessels
+RNA and translation,ensemble,bioenergetics,proteostasis,-0.00881575484686,-0.0283035012677,0.0106719915739,wessels
+RNA and translation,ensemble,bioenergetics,redox_hypoxia,0.00755458986208,-0.0108806618461,0.0259898415702,wessels
+RNA and translation,ensemble,cell_cycle,growth,0.0101338060182,-0.00319743212137,0.0234650441578,wessels
+RNA and translation,ensemble,cell_cycle,inflammatory,0.0199084703115,0.00180230688357,0.0380146337395,wessels
+RNA and translation,ensemble,cell_cycle,original,0.0112892866646,-0.00391361774877,0.0264921910779,wessels
+RNA and translation,ensemble,cell_cycle,proteostasis,0.00346233072273,-0.0182909637462,0.0252156251917,wessels
+RNA and translation,ensemble,cell_cycle,redox_hypoxia,0.0198326754317,0.00142243644036,0.038242914423,wessels
+RNA and translation,ensemble,growth,inflammatory,0.00977466429332,-0.00210711048036,0.021656439067,wessels
+RNA and translation,ensemble,growth,original,0.00115548064635,-0.0149208913421,0.0172318526348,wessels
+RNA and translation,ensemble,growth,proteostasis,-0.00667147529547,-0.022871160547,0.00952820995607,wessels
+RNA and translation,ensemble,growth,redox_hypoxia,0.00969886941347,-0.00620943390228,0.0256071727292,wessels
+RNA and translation,ensemble,inflammatory,original,-0.00861918364696,-0.0240375855184,0.00679921822451,wessels
+RNA and translation,ensemble,inflammatory,proteostasis,-0.0164461395888,-0.0331918552183,0.000299576040741,wessels
+RNA and translation,ensemble,inflammatory,redox_hypoxia,-7.57948798444e-05,-0.0169876081165,0.0168360183568,wessels
+RNA and translation,ensemble,original,proteostasis,-0.00782695594183,-0.0274906560775,0.0118367441938,wessels
+RNA and translation,ensemble,original,redox_hypoxia,0.00854338876712,-0.0107182171862,0.0278049947205,wessels
+RNA and translation,ensemble,proteostasis,redox_hypoxia,0.0163703447089,-0.0034034463636,0.0361441357815,wessels
+Respiration and mitochondria,ridge,bioenergetics,cell_cycle,-0.00127116650829,-0.0135212133169,0.0109788803003,wessels
+Respiration and mitochondria,ridge,bioenergetics,growth,0.00704838624585,-0.00418170771071,0.0182784802024,wessels
+Respiration and mitochondria,ridge,bioenergetics,inflammatory,0.0138717777974,-0.00198395819555,0.0297275137904,wessels
+Respiration and mitochondria,ridge,bioenergetics,original,-0.00124111027964,-0.0167907672503,0.014308546691,wessels
+Respiration and mitochondria,ridge,bioenergetics,proteostasis,0.00672921764475,-0.012503138073,0.0259615733625,wessels
+Respiration and mitochondria,ridge,bioenergetics,redox_hypoxia,0.0184257152648,-0.00110546078854,0.0379568913181,wessels
+Respiration and mitochondria,ridge,cell_cycle,growth,0.00831955275414,-0.00374386103354,0.0203829665418,wessels
+Respiration and mitochondria,ridge,cell_cycle,inflammatory,0.0151429443057,0.000605572475337,0.0296803161361,wessels
+Respiration and mitochondria,ridge,cell_cycle,original,3.00562286465e-05,-0.0127071484403,0.0127672608976,wessels
+Respiration and mitochondria,ridge,cell_cycle,proteostasis,0.00800038415304,-0.0122925082684,0.0282932765745,wessels
+Respiration and mitochondria,ridge,cell_cycle,redox_hypoxia,0.0196968817731,0.000336830426157,0.03905693312,wessels
+Respiration and mitochondria,ridge,growth,inflammatory,0.00682339155158,-0.00576784095715,0.0194146240603,wessels
+Respiration and mitochondria,ridge,growth,original,-0.00828949652549,-0.0233916948917,0.0068127018407,wessels
+Respiration and mitochondria,ridge,growth,proteostasis,-0.000319168601099,-0.0167019335518,0.0160635963496,wessels
+Respiration and mitochondria,ridge,growth,redox_hypoxia,0.0113773290189,-0.00483021237867,0.0275848704165,wessels
+Respiration and mitochondria,ridge,inflammatory,original,-0.0151128880771,-0.0315037505842,0.00127797443006,wessels
+Respiration and mitochondria,ridge,inflammatory,proteostasis,-0.00714256015268,-0.0227499465393,0.00846482623392,wessels
+Respiration and mitochondria,ridge,inflammatory,redox_hypoxia,0.00455393746734,-0.00897329538176,0.0180811703164,wessels
+Respiration and mitochondria,ridge,original,proteostasis,0.00797032792439,-0.0124971785795,0.0284378344283,wessels
+Respiration and mitochondria,ridge,original,redox_hypoxia,0.0196668255444,-0.00172264274526,0.0410562938341,wessels
+Respiration and mitochondria,ridge,proteostasis,redox_hypoxia,0.01169649762,-0.00197515482604,0.0253681500661,wessels
+Respiration and mitochondria,ensemble,bioenergetics,cell_cycle,-0.000802558798691,-0.0130387605883,0.0114336429909,wessels
+Respiration and mitochondria,ensemble,bioenergetics,growth,0.00743034770143,-0.0037239128211,0.018584608224,wessels
+Respiration and mitochondria,ensemble,bioenergetics,inflammatory,0.0141634050801,-0.00166002815138,0.0299868383115,wessels
+Respiration and mitochondria,ensemble,bioenergetics,original,0.000815493832895,-0.0147102704447,0.0163412581105,wessels
+Respiration and mitochondria,ensemble,bioenergetics,proteostasis,0.00730717628381,-0.0119277581152,0.0265421106828,wessels
+Respiration and mitochondria,ensemble,bioenergetics,redox_hypoxia,0.0187527497491,-0.000681114151808,0.03818661365,wessels
+Respiration and mitochondria,ensemble,cell_cycle,growth,0.00823290650012,-0.0038387989397,0.0203046119399,wessels
+Respiration and mitochondria,ensemble,cell_cycle,inflammatory,0.0149659638787,0.000447111064155,0.0294848166933,wessels
+Respiration and mitochondria,ensemble,cell_cycle,original,0.00161805263159,-0.0110051249346,0.0142412301978,wessels
+Respiration and mitochondria,ensemble,cell_cycle,proteostasis,0.0081097350825,-0.0121946383413,0.0284141085063,wessels
+Respiration and mitochondria,ensemble,cell_cycle,redox_hypoxia,0.0195553085478,0.000215966438642,0.038894650657,wessels
+Respiration and mitochondria,ensemble,growth,inflammatory,0.00673305737863,-0.00578585188782,0.0192519666451,wessels
+Respiration and mitochondria,ensemble,growth,original,-0.00661485386853,-0.0217620511257,0.00853234338862,wessels
+Respiration and mitochondria,ensemble,growth,proteostasis,-0.000123171417615,-0.0164044079405,0.0161580651052,wessels
+Respiration and mitochondria,ensemble,growth,redox_hypoxia,0.0113224020477,-0.00475038463802,0.0273951887334,wessels
+Respiration and mitochondria,ensemble,inflammatory,original,-0.0133479112472,-0.0296832158756,0.00298739338133,wessels
+Respiration and mitochondria,ensemble,inflammatory,proteostasis,-0.00685622879624,-0.0222603181223,0.00854786052986,wessels
+Respiration and mitochondria,ensemble,inflammatory,redox_hypoxia,0.00458934466906,-0.00884284097396,0.0180215303121,wessels
+Respiration and mitochondria,ensemble,original,proteostasis,0.00649168245092,-0.0139197979573,0.0269031628591,wessels
+Respiration and mitochondria,ensemble,original,redox_hypoxia,0.0179372559162,-0.00338529528812,0.0392598071205,wessels
+Respiration and mitochondria,ensemble,proteostasis,redox_hypoxia,0.0114455734653,-0.00211286764191,0.0250040145725,wessels
+Stress response,ridge,bioenergetics,cell_cycle,-0.00449874137347,-0.0220375274086,0.0130400446617,wessels
+Stress response,ridge,bioenergetics,growth,0.00647753348133,-0.00777229350356,0.0207273604662,wessels
+Stress response,ridge,bioenergetics,inflammatory,0.00645721745492,-0.0130631394519,0.0259775743617,wessels
+Stress response,ridge,bioenergetics,original,-0.00919115226415,-0.0326842464392,0.0143019419109,wessels
+Stress response,ridge,bioenergetics,proteostasis,0.00240212228684,-0.018875828119,0.0236800726927,wessels
+Stress response,ridge,bioenergetics,redox_hypoxia,0.0104921869625,-0.0100872872716,0.0310716611967,wessels
+Stress response,ridge,cell_cycle,growth,0.0109762748548,-0.00357407473832,0.0255266244479,wessels
+Stress response,ridge,cell_cycle,inflammatory,0.0109559588284,-0.00963456780635,0.0315464854631,wessels
+Stress response,ridge,cell_cycle,original,-0.00469241089068,-0.0247293005102,0.0153444787288,wessels
+Stress response,ridge,cell_cycle,proteostasis,0.00690086366031,-0.0160418944526,0.0298436217732,wessels
+Stress response,ridge,cell_cycle,redox_hypoxia,0.014990928336,-0.00634275065753,0.0363246073296,wessels
+Stress response,ridge,growth,inflammatory,-2.03160264075e-05,-0.0176724046484,0.0176317725955,wessels
+Stress response,ridge,growth,original,-0.0156686857455,-0.0386325866442,0.00729521515325,wessels
+Stress response,ridge,growth,proteostasis,-0.00407541119449,-0.0233871318097,0.0152363094207,wessels
+Stress response,ridge,growth,redox_hypoxia,0.00401465348121,-0.0151296881669,0.0231589951293,wessels
+Stress response,ridge,inflammatory,original,-0.0156483697191,-0.0426916443854,0.0113949049472,wessels
+Stress response,ridge,inflammatory,proteostasis,-0.00405509516808,-0.0217115129761,0.01360132264,wessels
+Stress response,ridge,inflammatory,redox_hypoxia,0.00403496950762,-0.0118008308847,0.0198707698999,wessels
+Stress response,ridge,original,proteostasis,0.011593274551,-0.0170503034198,0.0402368525218,wessels
+Stress response,ridge,original,redox_hypoxia,0.0196833392267,-0.00760304276071,0.0469697212141,wessels
+Stress response,ridge,proteostasis,redox_hypoxia,0.0080900646757,-0.00835112420183,0.0245312535532,wessels
+Stress response,ensemble,bioenergetics,cell_cycle,-0.0025002182912,-0.0197180439548,0.0147176073724,wessels
+Stress response,ensemble,bioenergetics,growth,0.00854597642543,-0.00575243641322,0.0228443892641,wessels
+Stress response,ensemble,bioenergetics,inflammatory,0.00830047789927,-0.0115189387156,0.0281198945141,wessels
+Stress response,ensemble,bioenergetics,original,-0.00990585904891,-0.0334717534329,0.0136600353351,wessels
+Stress response,ensemble,bioenergetics,proteostasis,0.00446039103035,-0.0170963634126,0.0260171454733,wessels
+Stress response,ensemble,bioenergetics,redox_hypoxia,0.0118973763801,-0.0092553297442,0.0330500825043,wessels
+Stress response,ensemble,cell_cycle,growth,0.0110461947166,-0.00313216286745,0.0252245523007,wessels
+Stress response,ensemble,cell_cycle,inflammatory,0.0108006961905,-0.00941219316544,0.0310135855464,wessels
+Stress response,ensemble,cell_cycle,original,-0.0074056407577,-0.027086930837,0.0122756493216,wessels
+Stress response,ensemble,cell_cycle,proteostasis,0.00696060932156,-0.0156708609239,0.0295920795671,wessels
+Stress response,ensemble,cell_cycle,redox_hypoxia,0.0143975946713,-0.00686057763183,0.0356557669744,wessels
+Stress response,ensemble,growth,inflammatory,-0.000245498526162,-0.017700224655,0.0172092276026,wessels
+Stress response,ensemble,growth,original,-0.0184518354743,-0.0414953402863,0.00459166933761,wessels
+Stress response,ensemble,growth,proteostasis,-0.00408558539508,-0.023316240253,0.0151450694629,wessels
+Stress response,ensemble,growth,redox_hypoxia,0.00335139995463,-0.0159847246023,0.0226875245116,wessels
+Stress response,ensemble,inflammatory,original,-0.0182063369482,-0.0454369768015,0.0090243029052,wessels
+Stress response,ensemble,inflammatory,proteostasis,-0.00384008686891,-0.0215750317484,0.0138948580106,wessels
+Stress response,ensemble,inflammatory,redox_hypoxia,0.00359689848079,-0.0120959464768,0.0192897434383,wessels
+Stress response,ensemble,original,proteostasis,0.0143662500793,-0.0146063801671,0.0433388803256,wessels
+Stress response,ensemble,original,redox_hypoxia,0.021803235429,-0.00565683850941,0.0492633093673,wessels
+Stress response,ensemble,proteostasis,redox_hypoxia,0.0074369853497,-0.00901467574914,0.0238886464485,wessels

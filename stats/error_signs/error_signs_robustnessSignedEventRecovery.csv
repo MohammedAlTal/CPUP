@@ -1,0 +1,5 @@
+role,event_direction,n_pair_programs,n_observed,n_predicted,hits,precision,recall
+primary,above,3328,187,23,20,0.869565217391,0.106951871658
+primary,below,3328,170,7,3,0.428571428571,0.0176470588235
+sensitivity,above,728,47,1,0,0,0
+sensitivity,below,728,30,2,2,1,0.0666666666667

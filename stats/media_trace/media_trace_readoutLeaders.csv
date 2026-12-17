@@ -1,0 +1,17 @@
+pair_id,program_id,rule,readout,top_three,top_three_absolute_share,supporting_markers,markers
+MED16+MED24,ribosome_biogenesis_nucleolar,linear,cpm,"NPM1, DDX24, NOP56",0.4192790406425337,38,48
+MED16+MED24,ribosome_biogenesis_nucleolar,linear,log,"BOP1, NOP16, TSR1",0.3823876933230662,38,48
+MED16+MED24,ribosome_biogenesis_nucleolar,log,cpm,"NPM1, DDX24, NHP2",0.398041176141297,38,48
+MED16+MED24,ribosome_biogenesis_nucleolar,log,log,"NOP16, WDR75, BOP1",0.145900221677119,38,48
+MED22+MED24,lysosome_vatpase_tfeb,linear,cpm,"TPP1, NPC2, CTSD",0.3169016591658302,28,28
+MED22+MED24,lysosome_vatpase_tfeb,linear,log,"CLN3, CTSA, CTSD",0.2152763707803999,28,28
+MED22+MED24,lysosome_vatpase_tfeb,log,cpm,"TPP1, CTSD, NPC2",0.4316684400911739,28,28
+MED22+MED24,lysosome_vatpase_tfeb,log,log,"TPP1, CTSD, CTSA",0.236702673051541,28,28
+MED22+MED24,ribosome_biogenesis_nucleolar,linear,cpm,"NPM1, NHP2, DDX21",0.4663658758176298,39,48
+MED22+MED24,ribosome_biogenesis_nucleolar,linear,log,"DDX21, NOP56, LTV1",0.2208487508024465,39,48
+MED22+MED24,ribosome_biogenesis_nucleolar,log,cpm,"NPM1, NHP2, DDX21",0.4186006795872393,39,48
+MED22+MED24,ribosome_biogenesis_nucleolar,log,log,"RRP12, NOC4L, IMP4",0.157343237115172,39,48
+MED22+MED24,spliceosome_core,linear,cpm,"SNRPE, SNRPG, SNRPF",0.3229943393891579,25,35
+MED22+MED24,spliceosome_core,linear,log,"SNRPF, PRPF19, SF3A3",0.5631065008236468,25,35
+MED22+MED24,spliceosome_core,log,cpm,"SNRPG, SNRPE, SNRPF",0.2943958704591662,27,35
+MED22+MED24,spliceosome_core,log,log,"PRPF19, SNRPF, PRPF4",0.2919400474215392,27,35

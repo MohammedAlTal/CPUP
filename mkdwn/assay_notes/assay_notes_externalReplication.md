@@ -1,0 +1,17 @@
+# An independent K562 cohort for single-activation validation
+
+Pacalin et al. provide a second public K562 CRISPR screen, GEO **GSE220974**. I inspected its downloadable metadata and RNA feature axis without reading the external expression outcomes. The metadata contain 24,661 filtered cells, 3,944 non-targeting controls and **17 distinct coding-gene activation-only single-target labels** after excluding enhancer-targeting labels. All 21 current primary markers are present on the feature axis. The nine targets shared with Norman are ARID1A, CEBPB, ETS2, IRF1, JUN, KLF1, LYL1, MAP2K3 and SPI1. This makes the cohort a candidate for external single-target RNA measurement and representation transfer. Nine shared targets provide a small replication series. Freeze symbol mapping, control and batch matching, expression background and target eligibility before measuring it. The original PCA fit needs its loadings and centering exported or reconstructed for transfer. Re-embedding the new cells is sufficient for applying saved scGPT readout coefficients once gene alignment and preprocessing are frozen. [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220974) · [Public metadata and matrix files](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE220nnn/GSE220974/suppl/) · [Study design](https://www.nature.com/articles/s41587-024-02213-3)
+
+For transfer of the readouts, freeze which Norman coefficients or fold ensemble will predict each external target before scoring Pacalin outcomes. Nine shared targets test transfer across experiments. The other eight activation targets also test transfer to targets outside the 105 Norman singles. Confirm the scoring background, batch-matched controls and eligible cell counts first. Coordinate axes matter for PCA, so coefficients alone are insufficient without their fitted projection. For a test that also holds out a shared target from supervised Norman training, apply its target-held-out fold readout. Keep the external estimates descriptive at these sample sizes.
+
+The authors designed 22 double-guide combinations, including 18 bidirectional designs and four unidirectional controls. Metadata also contain co-detected guide pairs. A large independent panel of designed activation–activation doubles has yet to be established from this resource. Audit the designed constructs, matching singles, control availability by capture and eligible cell counts before offering any double-pair result. Mixed activation/repression changes the scientific task. Until a suitably powered same-task cohort is found, v2 forecasts can be presented as development results. [Primary study and design counts](https://www.nature.com/articles/s41587-024-02213-3)
+
+## Reproduce the feasibility review
+
+The external metadata and feature list were accessed on December 7, 2026. The review CLI verifies both SHA-256 digests, reconstructs the Norman S-control counts from GSE133344 and publishes the three audit tables. Run from the repository root in the PCA environment. [External single-target counts](../../stats/scope_check/scope_check_externalActivationTargets.csv) · [External marker mapping](../../stats/scope_check/scope_check_externalMarkerAxis.csv) · [Input and result checksums](../../stats/scope_check/scope_check_feasibilityManifest.json)
+
+```sh
+PYTHONPATH=src python -m cdse_panel.expansion_review_cli
+```
+
+[Build review](../study_notes/study_notes_findings.md) · [Project map](../README.md)

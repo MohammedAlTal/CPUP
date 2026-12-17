@@ -1,0 +1,7 @@
+site,status,n_all_donors,n_all_cells,n_day0_monocyte_donors,n_day0_monocytes,n_donors_with_20
+Cambridge,Covid,36,22969,35,613,12
+Cambridge,Healthy,11,6000,11,383,9
+Ncl,Covid,43,19818,39,4651,37
+Ncl,Healthy,12,5790,12,800,12
+Ncl,LPS,6,2636,0,0,0
+Sanger,Covid,11,5296,11,811,10

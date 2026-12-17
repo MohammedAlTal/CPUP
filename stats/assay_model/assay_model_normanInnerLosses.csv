@@ -1,0 +1,491 @@
+dataset,outer_fold,assay,endpoint_group,model,n_hidden,inner_mae
+norman,1,original,Cell cycle and DNA repair,ridge,7,0.775564445804
+norman,1,original,Cell cycle and DNA repair,ensemble,7,0.758031683558
+norman,1,original,Degradation,ridge,2,0.426736329484
+norman,1,original,Degradation,ensemble,2,0.44770367908
+norman,1,original,Metabolism,ridge,6,0.746159091134
+norman,1,original,Metabolism,ensemble,6,0.732661508981
+norman,1,original,RNA and translation,ridge,7,0.516683999713
+norman,1,original,RNA and translation,ensemble,7,0.515821077459
+norman,1,original,Respiration and mitochondria,ridge,5,0.518354022226
+norman,1,original,Respiration and mitochondria,ensemble,5,0.533767803888
+norman,1,original,Stress response,ridge,3,1.1027373391
+norman,1,original,Stress response,ensemble,3,1.02881803903
+norman,1,original,All hidden programs,ridge,30,0.675871615094
+norman,1,original,All hidden programs,ensemble,30,0.66545462919
+norman,2,original,Cell cycle and DNA repair,ridge,7,0.777449459949
+norman,2,original,Cell cycle and DNA repair,ensemble,7,0.771139390366
+norman,2,original,Degradation,ridge,2,0.433939314685
+norman,2,original,Degradation,ensemble,2,0.43922740945
+norman,2,original,Metabolism,ridge,6,0.699891701705
+norman,2,original,Metabolism,ensemble,6,0.685524911653
+norman,2,original,RNA and translation,ridge,7,0.505900192171
+norman,2,original,RNA and translation,ensemble,7,0.51037909446
+norman,2,original,Respiration and mitochondria,ridge,5,0.510368320615
+norman,2,original,Respiration and mitochondria,ensemble,5,0.517710273633
+norman,2,original,Stress response,ridge,3,0.959128619606
+norman,2,original,Stress response,ensemble,3,0.912680699341
+norman,2,original,All hidden programs,ridge,30,0.649330128878
+norman,2,original,All hidden programs,ensemble,30,0.64296090496
+norman,3,original,Cell cycle and DNA repair,ridge,7,0.843191108549
+norman,3,original,Cell cycle and DNA repair,ensemble,7,0.798569693512
+norman,3,original,Degradation,ridge,2,0.429080813448
+norman,3,original,Degradation,ensemble,2,0.45338809356
+norman,3,original,Metabolism,ridge,6,0.78274082608
+norman,3,original,Metabolism,ensemble,6,0.731945840019
+norman,3,original,RNA and translation,ridge,7,0.535732049226
+norman,3,original,RNA and translation,ensemble,7,0.528662027069
+norman,3,original,Respiration and mitochondria,ridge,5,0.50422958635
+norman,3,original,Respiration and mitochondria,ensemble,5,0.522675409639
+norman,3,original,Stress response,ridge,3,1.22681854079
+norman,3,original,Stress response,ensemble,3,1.06177804938
+norman,3,original,All hidden programs,ridge,30,0.713622408064
+norman,3,original,All hidden programs,ensemble,30,0.679592815587
+norman,4,original,Cell cycle and DNA repair,ridge,7,0.891301701131
+norman,4,original,Cell cycle and DNA repair,ensemble,7,0.84889287996
+norman,4,original,Degradation,ridge,2,0.420209324735
+norman,4,original,Degradation,ensemble,2,0.436974163869
+norman,4,original,Metabolism,ridge,6,0.784244240995
+norman,4,original,Metabolism,ensemble,6,0.753794885962
+norman,4,original,RNA and translation,ridge,7,0.547597739066
+norman,4,original,RNA and translation,ensemble,7,0.537088737774
+norman,4,original,Respiration and mitochondria,ridge,5,0.545995985359
+norman,4,original,Respiration and mitochondria,ensemble,5,0.546142365926
+norman,4,original,Stress response,ridge,3,1.20727575752
+norman,4,original,Stress response,ensemble,3,1.08938784199
+norman,4,original,All hidden programs,ridge,30,0.732332912539
+norman,4,original,All hidden programs,ensemble,30,0.703248810774
+norman,5,original,Cell cycle and DNA repair,ridge,7,0.823267103218
+norman,5,original,Cell cycle and DNA repair,ensemble,7,0.812935039047
+norman,5,original,Degradation,ridge,2,0.420631200334
+norman,5,original,Degradation,ensemble,2,0.444951621727
+norman,5,original,Metabolism,ridge,6,0.770925166233
+norman,5,original,Metabolism,ensemble,6,0.744184935102
+norman,5,original,RNA and translation,ridge,7,0.54771359886
+norman,5,original,RNA and translation,ensemble,7,0.547458870472
+norman,5,original,Respiration and mitochondria,ridge,5,0.52203074943
+norman,5,original,Respiration and mitochondria,ensemble,5,0.532161797187
+norman,5,original,Stress response,ridge,3,1.18668402724
+norman,5,original,Stress response,ensemble,3,1.10996571922
+norman,5,original,All hidden programs,ridge,30,0.707796138049
+norman,5,original,All hidden programs,ensemble,30,0.69561587881
+norman,1,cell_cycle,Cell cycle and DNA repair,ridge,7,0.758293963503
+norman,1,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.754391876925
+norman,1,cell_cycle,Degradation,ridge,2,0.411469916305
+norman,1,cell_cycle,Degradation,ensemble,2,0.427726495973
+norman,1,cell_cycle,Metabolism,ridge,6,0.754794131806
+norman,1,cell_cycle,Metabolism,ensemble,6,0.740829170153
+norman,1,cell_cycle,RNA and translation,ridge,7,0.525075011094
+norman,1,cell_cycle,RNA and translation,ensemble,7,0.520175557636
+norman,1,cell_cycle,Respiration and mitochondria,ridge,5,0.52788322393
+norman,1,cell_cycle,Respiration and mitochondria,ensemble,5,0.53790676068
+norman,1,cell_cycle,Stress response,ridge,3,1.09143067184
+norman,1,cell_cycle,Stress response,ensemble,3,1.01663905407
+norman,1,cell_cycle,All hidden programs,ridge,30,0.67496651936
+norman,1,cell_cycle,All hidden programs,ensemble,30,0.665395034014
+norman,2,cell_cycle,Cell cycle and DNA repair,ridge,7,0.788168601236
+norman,2,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.779266742659
+norman,2,cell_cycle,Degradation,ridge,2,0.42290063245
+norman,2,cell_cycle,Degradation,ensemble,2,0.432034390472
+norman,2,cell_cycle,Metabolism,ridge,6,0.698430522254
+norman,2,cell_cycle,Metabolism,ensemble,6,0.690891737725
+norman,2,cell_cycle,RNA and translation,ridge,7,0.519772319335
+norman,2,cell_cycle,RNA and translation,ensemble,7,0.517106120813
+norman,2,cell_cycle,Respiration and mitochondria,ridge,5,0.537825898672
+norman,2,cell_cycle,Respiration and mitochondria,ensemble,5,0.539689942927
+norman,2,cell_cycle,Stress response,ridge,3,0.948793638788
+norman,2,cell_cycle,Stress response,ensemble,3,0.907746111169
+norman,2,cell_cycle,All hidden programs,ridge,30,0.657582708405
+norman,2,cell_cycle,All hidden programs,ensemble,30,0.650190576658
+norman,3,cell_cycle,Cell cycle and DNA repair,ridge,7,0.861641052798
+norman,3,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.809609110511
+norman,3,cell_cycle,Degradation,ridge,2,0.419601620935
+norman,3,cell_cycle,Degradation,ensemble,2,0.442164971211
+norman,3,cell_cycle,Metabolism,ridge,6,0.801850852524
+norman,3,cell_cycle,Metabolism,ensemble,6,0.738824745856
+norman,3,cell_cycle,RNA and translation,ridge,7,0.537240147439
+norman,3,cell_cycle,RNA and translation,ensemble,7,0.52421618279
+norman,3,cell_cycle,Respiration and mitochondria,ridge,5,0.521421133432
+norman,3,cell_cycle,Respiration and mitochondria,ensemble,5,0.529166293917
+norman,3,cell_cycle,Stress response,ridge,3,1.18225406987
+norman,3,cell_cycle,Stress response,ensemble,3,1.04034729248
+norman,3,cell_cycle,All hidden programs,ridge,30,0.719878154515
+norman,3,cell_cycle,All hidden programs,ensemble,30,0.680697627256
+norman,4,cell_cycle,Cell cycle and DNA repair,ridge,7,0.906130470232
+norman,4,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.858215813448
+norman,4,cell_cycle,Degradation,ridge,2,0.413013861872
+norman,4,cell_cycle,Degradation,ensemble,2,0.427487794579
+norman,4,cell_cycle,Metabolism,ridge,6,0.787280080583
+norman,4,cell_cycle,Metabolism,ensemble,6,0.7571708313
+norman,4,cell_cycle,RNA and translation,ridge,7,0.541368456317
+norman,4,cell_cycle,RNA and translation,ensemble,7,0.529775160726
+norman,4,cell_cycle,Respiration and mitochondria,ridge,5,0.561988950813
+norman,4,cell_cycle,Respiration and mitochondria,ensemble,5,0.555401858794
+norman,4,cell_cycle,Stress response,ridge,3,1.18521887362
+norman,4,cell_cycle,Stress response,ensemble,3,1.06168894122
+norman,4,cell_cycle,All hidden programs,ridge,30,0.7349267356
+norman,4,cell_cycle,All hidden programs,ensemble,30,0.702533783793
+norman,5,cell_cycle,Cell cycle and DNA repair,ridge,7,0.823015171828
+norman,5,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.824455782277
+norman,5,cell_cycle,Degradation,ridge,2,0.403676644016
+norman,5,cell_cycle,Degradation,ensemble,2,0.427868288686
+norman,5,cell_cycle,Metabolism,ridge,6,0.773068699364
+norman,5,cell_cycle,Metabolism,ensemble,6,0.750072008499
+norman,5,cell_cycle,RNA and translation,ridge,7,0.551210428132
+norman,5,cell_cycle,RNA and translation,ensemble,7,0.54847325446
+norman,5,cell_cycle,Respiration and mitochondria,ridge,5,0.534127530456
+norman,5,cell_cycle,Respiration and mitochondria,ensemble,5,0.540080623953
+norman,5,cell_cycle,Stress response,ridge,3,1.14971744716
+norman,5,cell_cycle,Stress response,ensemble,3,1.07898125925
+norman,5,cell_cycle,All hidden programs,ridge,30,0.706171155923
+norman,5,cell_cycle,All hidden programs,ensemble,30,0.696800626101
+norman,1,bioenergetics,Cell cycle and DNA repair,ridge,7,0.830400552846
+norman,1,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.81446698045
+norman,1,bioenergetics,Degradation,ridge,2,0.443407295878
+norman,1,bioenergetics,Degradation,ensemble,2,0.464987883193
+norman,1,bioenergetics,Metabolism,ridge,6,0.763805128682
+norman,1,bioenergetics,Metabolism,ensemble,6,0.749623510614
+norman,1,bioenergetics,RNA and translation,ridge,7,0.530787529429
+norman,1,bioenergetics,RNA and translation,ensemble,7,0.528184294949
+norman,1,bioenergetics,Respiration and mitochondria,ridge,5,0.548064877859
+norman,1,bioenergetics,Respiration and mitochondria,ensemble,5,0.55148314815
+norman,1,bioenergetics,Stress response,ridge,3,1.10356633778
+norman,1,bioenergetics,Stress response,ensemble,3,1.03075108303
+norman,1,bioenergetics,All hidden programs,ridge,30,0.701632844746
+norman,1,bioenergetics,All hidden programs,ensemble,30,0.689198158256
+norman,2,bioenergetics,Cell cycle and DNA repair,ridge,7,0.784434996031
+norman,2,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.777314975316
+norman,2,bioenergetics,Degradation,ridge,2,0.429840777572
+norman,2,bioenergetics,Degradation,ensemble,2,0.443054896696
+norman,2,bioenergetics,Metabolism,ridge,6,0.708377555276
+norman,2,bioenergetics,Metabolism,ensemble,6,0.699316355154
+norman,2,bioenergetics,RNA and translation,ridge,7,0.533703517862
+norman,2,bioenergetics,RNA and translation,ensemble,7,0.535222155208
+norman,2,bioenergetics,Respiration and mitochondria,ridge,5,0.552367894713
+norman,2,bioenergetics,Respiration and mitochondria,ensemble,5,0.5526200049
+norman,2,bioenergetics,Stress response,ridge,3,0.949733892548
+norman,2,bioenergetics,Stress response,ensemble,3,0.909159652313
+norman,2,bioenergetics,All hidden programs,ridge,30,0.664931921175
+norman,2,bioenergetics,All hidden programs,ensemble,30,0.658678227314
+norman,3,bioenergetics,Cell cycle and DNA repair,ridge,7,0.863180033944
+norman,3,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.817609899674
+norman,3,bioenergetics,Degradation,ridge,2,0.424380723244
+norman,3,bioenergetics,Degradation,ensemble,2,0.453930400854
+norman,3,bioenergetics,Metabolism,ridge,6,0.791925924937
+norman,3,bioenergetics,Metabolism,ensemble,6,0.745814941996
+norman,3,bioenergetics,RNA and translation,ridge,7,0.545872428496
+norman,3,bioenergetics,RNA and translation,ensemble,7,0.530517466547
+norman,3,bioenergetics,Respiration and mitochondria,ridge,5,0.529723338871
+norman,3,bioenergetics,Respiration and mitochondria,ensemble,5,0.537647504239
+norman,3,bioenergetics,Stress response,ridge,3,1.19179373681
+norman,3,bioenergetics,Stress response,ensemble,3,1.04462835011
+norman,3,bioenergetics,All hidden programs,ridge,30,0.722922737932
+norman,3,bioenergetics,All hidden programs,ensemble,30,0.688058819625
+norman,4,bioenergetics,Cell cycle and DNA repair,ridge,7,0.940542936546
+norman,4,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.880320650348
+norman,4,bioenergetics,Degradation,ridge,2,0.436368239632
+norman,4,bioenergetics,Degradation,ensemble,2,0.458715781912
+norman,4,bioenergetics,Metabolism,ridge,6,0.798231305711
+norman,4,bioenergetics,Metabolism,ensemble,6,0.76892864176
+norman,4,bioenergetics,RNA and translation,ridge,7,0.572952525847
+norman,4,bioenergetics,RNA and translation,ensemble,7,0.549413449321
+norman,4,bioenergetics,Respiration and mitochondria,ridge,5,0.58277176781
+norman,4,bioenergetics,Respiration and mitochondria,ensemble,5,0.573209616378
+norman,4,bioenergetics,Stress response,ridge,3,1.1942567413
+norman,4,bioenergetics,Stress response,ensemble,3,1.08991377452
+norman,4,bioenergetics,All hidden programs,ridge,30,0.758440720441
+norman,4,bioenergetics,All hidden programs,ensemble,30,0.722497717251
+norman,5,bioenergetics,Cell cycle and DNA repair,ridge,7,0.849318512844
+norman,5,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.836087233162
+norman,5,bioenergetics,Degradation,ridge,2,0.4244331228
+norman,5,bioenergetics,Degradation,ensemble,2,0.449289442409
+norman,5,bioenergetics,Metabolism,ridge,6,0.783233366572
+norman,5,bioenergetics,Metabolism,ensemble,6,0.76459673597
+norman,5,bioenergetics,RNA and translation,ridge,7,0.564921561723
+norman,5,bioenergetics,RNA and translation,ensemble,7,0.5624254211
+norman,5,bioenergetics,Respiration and mitochondria,ridge,5,0.554481774089
+norman,5,bioenergetics,Respiration and mitochondria,ensemble,5,0.555321028218
+norman,5,bioenergetics,Stress response,ridge,3,1.15940316178
+norman,5,bioenergetics,Stress response,ensemble,3,1.10163242506
+norman,5,bioenergetics,All hidden programs,ridge,30,0.723285510759
+norman,5,bioenergetics,All hidden programs,ensemble,30,0.711908343225
+norman,1,growth,Cell cycle and DNA repair,ridge,7,0.830892745877
+norman,1,growth,Cell cycle and DNA repair,ensemble,7,0.811140609038
+norman,1,growth,Degradation,ridge,2,0.412583701981
+norman,1,growth,Degradation,ensemble,2,0.433857266033
+norman,1,growth,Metabolism,ridge,6,0.761062503912
+norman,1,growth,Metabolism,ensemble,6,0.742649001181
+norman,1,growth,RNA and translation,ridge,7,0.514822307994
+norman,1,growth,RNA and translation,ensemble,7,0.516398253472
+norman,1,growth,Respiration and mitochondria,ridge,5,0.525338618455
+norman,1,growth,Respiration and mitochondria,ensemble,5,0.533827692867
+norman,1,growth,Stress response,ridge,3,1.10279108518
+norman,1,growth,Stress response,ensemble,3,1.01748664693
+norman,1,growth,All hidden programs,ridge,30,0.691553805078
+norman,1,growth,All hidden programs,ensemble,30,0.677932632728
+norman,2,growth,Cell cycle and DNA repair,ridge,7,0.786616213171
+norman,2,growth,Cell cycle and DNA repair,ensemble,7,0.768965676568
+norman,2,growth,Degradation,ridge,2,0.418124607386
+norman,2,growth,Degradation,ensemble,2,0.427017963781
+norman,2,growth,Metabolism,ridge,6,0.694957762971
+norman,2,growth,Metabolism,ensemble,6,0.680767112369
+norman,2,growth,RNA and translation,ridge,7,0.5110377262
+norman,2,growth,RNA and translation,ensemble,7,0.510661554123
+norman,2,growth,Respiration and mitochondria,ridge,5,0.540663065839
+norman,2,growth,Respiration and mitochondria,ensemble,5,0.544614249115
+norman,2,growth,Stress response,ridge,3,0.949891361033
+norman,2,growth,Stress response,ensemble,3,0.901783652933
+norman,2,growth,All hidden programs,ridge,30,0.654752092683
+norman,2,growth,All hidden programs,ensemble,30,0.644148380699
+norman,3,growth,Cell cycle and DNA repair,ridge,7,0.87677857253
+norman,3,growth,Cell cycle and DNA repair,ensemble,7,0.818885353112
+norman,3,growth,Degradation,ridge,2,0.410312964863
+norman,3,growth,Degradation,ensemble,2,0.438099642898
+norman,3,growth,Metabolism,ridge,6,0.78159641213
+norman,3,growth,Metabolism,ensemble,6,0.732357066398
+norman,3,growth,RNA and translation,ridge,7,0.531733742782
+norman,3,growth,RNA and translation,ensemble,7,0.519985853974
+norman,3,growth,Respiration and mitochondria,ridge,5,0.511955455251
+norman,3,growth,Respiration and mitochondria,ensemble,5,0.5275980472
+norman,3,growth,Stress response,ridge,3,1.2023850295
+norman,3,growth,Stress response,ensemble,3,1.04338067189
+norman,3,growth,All hidden programs,ridge,30,0.717890765815
+norman,3,growth,All hidden programs,ensemble,30,0.680352412849
+norman,4,growth,Cell cycle and DNA repair,ridge,7,0.923130708056
+norman,4,growth,Cell cycle and DNA repair,ensemble,7,0.870067683086
+norman,4,growth,Degradation,ridge,2,0.412504390034
+norman,4,growth,Degradation,ensemble,2,0.429199925673
+norman,4,growth,Metabolism,ridge,6,0.789827753249
+norman,4,growth,Metabolism,ensemble,6,0.753005468555
+norman,4,growth,RNA and translation,ridge,7,0.535039180362
+norman,4,growth,RNA and translation,ensemble,7,0.522249577673
+norman,4,growth,Respiration and mitochondria,ridge,5,0.555344548612
+norman,4,growth,Respiration and mitochondria,ensemble,5,0.549495855648
+norman,4,growth,Stress response,ridge,3,1.1957935779
+norman,4,growth,Stress response,ensemble,3,1.06858354265
+norman,4,growth,All hidden programs,ridge,30,0.737842266508
+norman,4,growth,All hidden programs,ensemble,30,0.702529446473
+norman,5,growth,Cell cycle and DNA repair,ridge,7,0.836545485346
+norman,5,growth,Cell cycle and DNA repair,ensemble,7,0.812968336598
+norman,5,growth,Degradation,ridge,2,0.389592218289
+norman,5,growth,Degradation,ensemble,2,0.415612799199
+norman,5,growth,Metabolism,ridge,6,0.763717008066
+norman,5,growth,Metabolism,ensemble,6,0.739709034484
+norman,5,growth,RNA and translation,ridge,7,0.539235734769
+norman,5,growth,RNA and translation,ensemble,7,0.538344372973
+norman,5,growth,Respiration and mitochondria,ridge,5,0.535076475776
+norman,5,growth,Respiration and mitochondria,ensemble,5,0.539506669131
+norman,5,growth,Stress response,ridge,3,1.15814996872
+norman,5,growth,Stress response,ensemble,3,1.08265349589
+norman,5,growth,All hidden programs,ridge,30,0.704726243694
+norman,5,growth,All hidden programs,ensemble,30,0.689138753521
+norman,1,proteostasis,Cell cycle and DNA repair,ridge,7,0.820998859667
+norman,1,proteostasis,Cell cycle and DNA repair,ensemble,7,0.811503826304
+norman,1,proteostasis,Degradation,ridge,2,0.442244256158
+norman,1,proteostasis,Degradation,ensemble,2,0.455768788611
+norman,1,proteostasis,Metabolism,ridge,6,0.778633794717
+norman,1,proteostasis,Metabolism,ensemble,6,0.758537079769
+norman,1,proteostasis,RNA and translation,ridge,7,0.555267300921
+norman,1,proteostasis,RNA and translation,ensemble,7,0.547086839282
+norman,1,proteostasis,Respiration and mitochondria,ridge,5,0.549857466369
+norman,1,proteostasis,Respiration and mitochondria,ensemble,5,0.560882976035
+norman,1,proteostasis,Stress response,ridge,3,1.10796552124
+norman,1,proteostasis,Stress response,ensemble,3,1.01809735852
+norman,1,proteostasis,All hidden programs,ridge,30,0.708777943343
+norman,1,proteostasis,All hidden programs,ensemble,30,0.694386722355
+norman,2,proteostasis,Cell cycle and DNA repair,ridge,7,0.790410760936
+norman,2,proteostasis,Cell cycle and DNA repair,ensemble,7,0.774620580641
+norman,2,proteostasis,Degradation,ridge,2,0.422140413601
+norman,2,proteostasis,Degradation,ensemble,2,0.428500967141
+norman,2,proteostasis,Metabolism,ridge,6,0.712726701982
+norman,2,proteostasis,Metabolism,ensemble,6,0.694040222884
+norman,2,proteostasis,RNA and translation,ridge,7,0.535016821924
+norman,2,proteostasis,RNA and translation,ensemble,7,0.533779754123
+norman,2,proteostasis,Respiration and mitochondria,ridge,5,0.536326168068
+norman,2,proteostasis,Respiration and mitochondria,ensemble,5,0.534061349357
+norman,2,proteostasis,Stress response,ridge,3,0.962188449359
+norman,2,proteostasis,Stress response,ensemble,3,0.922840170645
+norman,2,proteostasis,All hidden programs,ridge,30,0.665561010251
+norman,2,proteostasis,All hidden programs,ensemble,30,0.653962429122
+norman,3,proteostasis,Cell cycle and DNA repair,ridge,7,0.860667394953
+norman,3,proteostasis,Cell cycle and DNA repair,ensemble,7,0.815237981343
+norman,3,proteostasis,Degradation,ridge,2,0.437499061908
+norman,3,proteostasis,Degradation,ensemble,2,0.450060957105
+norman,3,proteostasis,Metabolism,ridge,6,0.810985337601
+norman,3,proteostasis,Metabolism,ensemble,6,0.745253659884
+norman,3,proteostasis,RNA and translation,ridge,7,0.562768755701
+norman,3,proteostasis,RNA and translation,ensemble,7,0.534671655288
+norman,3,proteostasis,Respiration and mitochondria,ridge,5,0.538191791249
+norman,3,proteostasis,Respiration and mitochondria,ensemble,5,0.540893724336
+norman,3,proteostasis,Stress response,ridge,3,1.20077794571
+norman,3,proteostasis,Stress response,ensemble,3,1.04436294002
+norman,3,proteostasis,All hidden programs,ridge,30,0.733275199913
+norman,3,proteostasis,All hidden programs,ensemble,30,0.688618959056
+norman,4,proteostasis,Cell cycle and DNA repair,ridge,7,0.919698552017
+norman,4,proteostasis,Cell cycle and DNA repair,ensemble,7,0.870132196543
+norman,4,proteostasis,Degradation,ridge,2,0.431823803272
+norman,4,proteostasis,Degradation,ensemble,2,0.447242711375
+norman,4,proteostasis,Metabolism,ridge,6,0.818282290053
+norman,4,proteostasis,Metabolism,ensemble,6,0.772543185107
+norman,4,proteostasis,RNA and translation,ridge,7,0.582760061274
+norman,4,proteostasis,RNA and translation,ensemble,7,0.55310582108
+norman,4,proteostasis,Respiration and mitochondria,ridge,5,0.582681312608
+norman,4,proteostasis,Respiration and mitochondria,ensemble,5,0.568670024971
+norman,4,proteostasis,Stress response,ridge,3,1.2254015632
+norman,4,proteostasis,Stress response,ensemble,3,1.09107876746
+norman,4,proteostasis,All hidden programs,ridge,30,0.762672096418
+norman,4,proteostasis,All hidden programs,ensemble,30,0.720299902799
+norman,5,proteostasis,Cell cycle and DNA repair,ridge,7,0.848586562206
+norman,5,proteostasis,Cell cycle and DNA repair,ensemble,7,0.829727401992
+norman,5,proteostasis,Degradation,ridge,2,0.429335658417
+norman,5,proteostasis,Degradation,ensemble,2,0.442577849025
+norman,5,proteostasis,Metabolism,ridge,6,0.806156956305
+norman,5,proteostasis,Metabolism,ensemble,6,0.766079497646
+norman,5,proteostasis,RNA and translation,ridge,7,0.586005815783
+norman,5,proteostasis,RNA and translation,ensemble,7,0.571016370391
+norman,5,proteostasis,Respiration and mitochondria,ridge,5,0.554767290069
+norman,5,proteostasis,Respiration and mitochondria,ensemble,5,0.55258346671
+norman,5,proteostasis,Stress response,ridge,3,1.18788486341
+norman,5,proteostasis,Stress response,ensemble,3,1.10870062287
+norman,5,proteostasis,All hidden programs,ridge,30,0.735841691372
+norman,5,proteostasis,All hidden programs,ensemble,30,0.712528609758
+norman,1,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.853744194091
+norman,1,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.826111704799
+norman,1,redox_hypoxia,Degradation,ridge,2,0.453987199508
+norman,1,redox_hypoxia,Degradation,ensemble,2,0.466925195573
+norman,1,redox_hypoxia,Metabolism,ridge,6,0.779713283508
+norman,1,redox_hypoxia,Metabolism,ensemble,6,0.757891492156
+norman,1,redox_hypoxia,RNA and translation,ridge,7,0.555922528684
+norman,1,redox_hypoxia,RNA and translation,ensemble,7,0.547718054697
+norman,1,redox_hypoxia,Respiration and mitochondria,ridge,5,0.550111865339
+norman,1,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.549433366862
+norman,1,redox_hypoxia,Stress response,ridge,3,1.088987224
+norman,1,redox_hypoxia,Stress response,ensemble,3,1.02751755062
+norman,1,redox_hypoxia,All hidden programs,ridge,30,0.715714738606
+norman,1,redox_hypoxia,All hidden programs,ensemble,30,0.69759090489
+norman,2,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.802464424181
+norman,2,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.781602210603
+norman,2,redox_hypoxia,Degradation,ridge,2,0.45776896853
+norman,2,redox_hypoxia,Degradation,ensemble,2,0.458437092712
+norman,2,redox_hypoxia,Metabolism,ridge,6,0.725181055465
+norman,2,redox_hypoxia,Metabolism,ensemble,6,0.702822590339
+norman,2,redox_hypoxia,RNA and translation,ridge,7,0.551314138184
+norman,2,redox_hypoxia,RNA and translation,ensemble,7,0.544851819027
+norman,2,redox_hypoxia,Respiration and mitochondria,ridge,5,0.559919180941
+norman,2,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.555306758242
+norman,2,redox_hypoxia,Stress response,ridge,3,0.930738592782
+norman,2,redox_hypoxia,Stress response,ensemble,3,0.898776142477
+norman,2,redox_hypoxia,All hidden programs,ridge,30,0.677829529649
+norman,2,redox_hypoxia,All hidden programs,ensemble,30,0.663061671784
+norman,3,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.872866051816
+norman,3,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.821027175652
+norman,3,redox_hypoxia,Degradation,ridge,2,0.446066947676
+norman,3,redox_hypoxia,Degradation,ensemble,2,0.45846140869
+norman,3,redox_hypoxia,Metabolism,ridge,6,0.800622873971
+norman,3,redox_hypoxia,Metabolism,ensemble,6,0.748830684277
+norman,3,redox_hypoxia,RNA and translation,ridge,7,0.576755784629
+norman,3,redox_hypoxia,RNA and translation,ensemble,7,0.548223338753
+norman,3,redox_hypoxia,Respiration and mitochondria,ridge,5,0.523402776907
+norman,3,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.534092831811
+norman,3,redox_hypoxia,Stress response,ridge,3,1.17906263804
+norman,3,redox_hypoxia,Stress response,ensemble,3,1.05507510598
+norman,3,redox_hypoxia,All hidden programs,ridge,30,0.733247526432
+norman,3,redox_hypoxia,All hidden programs,ensemble,30,0.694345000029
+norman,4,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.934339372193
+norman,4,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.8723826545
+norman,4,redox_hypoxia,Degradation,ridge,2,0.449498226362
+norman,4,redox_hypoxia,Degradation,ensemble,2,0.461116626434
+norman,4,redox_hypoxia,Metabolism,ridge,6,0.81505674815
+norman,4,redox_hypoxia,Metabolism,ensemble,6,0.771774935027
+norman,4,redox_hypoxia,RNA and translation,ridge,7,0.593062503738
+norman,4,redox_hypoxia,RNA and translation,ensemble,7,0.562884430495
+norman,4,redox_hypoxia,Respiration and mitochondria,ridge,5,0.579502712958
+norman,4,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.570506735688
+norman,4,redox_hypoxia,Stress response,ridge,3,1.18082145965
+norman,4,redox_hypoxia,Stress response,ensemble,3,1.07633039393
+norman,4,redox_hypoxia,All hidden programs,ridge,30,0.764037600563
+norman,4,redox_hypoxia,All hidden programs,ensemble,30,0.722709243941
+norman,5,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.86852075799
+norman,5,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.839026731254
+norman,5,redox_hypoxia,Degradation,ridge,2,0.448977104921
+norman,5,redox_hypoxia,Degradation,ensemble,2,0.458246385865
+norman,5,redox_hypoxia,Metabolism,ridge,6,0.793637350245
+norman,5,redox_hypoxia,Metabolism,ensemble,6,0.765110973631
+norman,5,redox_hypoxia,RNA and translation,ridge,7,0.585370510201
+norman,5,redox_hypoxia,RNA and translation,ensemble,7,0.573614176267
+norman,5,redox_hypoxia,Respiration and mitochondria,ridge,5,0.559377608265
+norman,5,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.556046840581
+norman,5,redox_hypoxia,Stress response,ridge,3,1.16698261259
+norman,5,redox_hypoxia,Stress response,ensemble,3,1.09547986877
+norman,5,redox_hypoxia,All hidden programs,ridge,30,0.737828435591
+norman,5,redox_hypoxia,All hidden programs,ensemble,30,0.715410625846
+norman,1,inflammatory,Cell cycle and DNA repair,ridge,7,0.820734676811
+norman,1,inflammatory,Cell cycle and DNA repair,ensemble,7,0.813618904625
+norman,1,inflammatory,Degradation,ridge,2,0.405811366563
+norman,1,inflammatory,Degradation,ensemble,2,0.420372778922
+norman,1,inflammatory,Metabolism,ridge,6,0.755342842109
+norman,1,inflammatory,Metabolism,ensemble,6,0.741020788164
+norman,1,inflammatory,RNA and translation,ridge,7,0.532632323216
+norman,1,inflammatory,RNA and translation,ensemble,7,0.528198363167
+norman,1,inflammatory,Respiration and mitochondria,ridge,5,0.536808554181
+norman,1,inflammatory,Respiration and mitochondria,ensemble,5,0.549040079563
+norman,1,inflammatory,Stress response,ridge,3,1.12762383972
+norman,1,inflammatory,Stress response,ensemble,3,1.03684998753
+norman,1,inflammatory,All hidden programs,ridge,30,0.696138769201
+norman,1,inflammatory,All hidden programs,ensemble,30,0.68451138406
+norman,2,inflammatory,Cell cycle and DNA repair,ridge,7,0.76927556754
+norman,2,inflammatory,Cell cycle and DNA repair,ensemble,7,0.765301725057
+norman,2,inflammatory,Degradation,ridge,2,0.428442019916
+norman,2,inflammatory,Degradation,ensemble,2,0.43444620766
+norman,2,inflammatory,Metabolism,ridge,6,0.719370665779
+norman,2,inflammatory,Metabolism,ensemble,6,0.702693307631
+norman,2,inflammatory,RNA and translation,ridge,7,0.532197718116
+norman,2,inflammatory,RNA and translation,ensemble,7,0.534275182149
+norman,2,inflammatory,Respiration and mitochondria,ridge,5,0.561503732482
+norman,2,inflammatory,Respiration and mitochondria,ensemble,5,0.560441662947
+norman,2,inflammatory,Stress response,ridge,3,0.956537979605
+norman,2,inflammatory,Stress response,ensemble,3,0.913368227676
+norman,2,inflammatory,All hidden programs,ridge,30,0.665351787844
+norman,2,inflammatory,All hidden programs,ensemble,30,0.65748012031
+norman,3,inflammatory,Cell cycle and DNA repair,ridge,7,0.850856712232
+norman,3,inflammatory,Cell cycle and DNA repair,ensemble,7,0.813097386113
+norman,3,inflammatory,Degradation,ridge,2,0.411995016138
+norman,3,inflammatory,Degradation,ensemble,2,0.434189364812
+norman,3,inflammatory,Metabolism,ridge,6,0.78882381763
+norman,3,inflammatory,Metabolism,ensemble,6,0.739362297942
+norman,3,inflammatory,RNA and translation,ridge,7,0.548072998364
+norman,3,inflammatory,RNA and translation,ensemble,7,0.531850805595
+norman,3,inflammatory,Respiration and mitochondria,ridge,5,0.552524363608
+norman,3,inflammatory,Respiration and mitochondria,ensemble,5,0.548583334087
+norman,3,inflammatory,Stress response,ridge,3,1.20908260411
+norman,3,inflammatory,Stress response,ensemble,3,1.05595560867
+norman,3,inflammatory,All hidden programs,ridge,30,0.724643684753
+norman,3,inflammatory,All hidden programs,ensemble,30,0.687665778523
+norman,4,inflammatory,Cell cycle and DNA repair,ridge,7,0.912826740715
+norman,4,inflammatory,Cell cycle and DNA repair,ensemble,7,0.863955412507
+norman,4,inflammatory,Degradation,ridge,2,0.408088888612
+norman,4,inflammatory,Degradation,ensemble,2,0.425514617627
+norman,4,inflammatory,Metabolism,ridge,6,0.784908715318
+norman,4,inflammatory,Metabolism,ensemble,6,0.761173127794
+norman,4,inflammatory,RNA and translation,ridge,7,0.553290337634
+norman,4,inflammatory,RNA and translation,ensemble,7,0.536220023995
+norman,4,inflammatory,Respiration and mitochondria,ridge,5,0.589033386111
+norman,4,inflammatory,Respiration and mitochondria,ensemble,5,0.568352848222
+norman,4,inflammatory,Stress response,ridge,3,1.21673495154
+norman,4,inflammatory,Stress response,ensemble,3,1.09124892813
+norman,4,inflammatory,All hidden programs,ridge,30,0.746127380092
+norman,4,inflammatory,All hidden programs,ensemble,30,0.711160236101
+norman,5,inflammatory,Cell cycle and DNA repair,ridge,7,0.820426216558
+norman,5,inflammatory,Cell cycle and DNA repair,ensemble,7,0.813261655949
+norman,5,inflammatory,Degradation,ridge,2,0.404618895804
+norman,5,inflammatory,Degradation,ensemble,2,0.427864976926
+norman,5,inflammatory,Metabolism,ridge,6,0.776109554885
+norman,5,inflammatory,Metabolism,ensemble,6,0.743599497171
+norman,5,inflammatory,RNA and translation,ridge,7,0.56590098028
+norman,5,inflammatory,RNA and translation,ensemble,7,0.55703516877
+norman,5,inflammatory,Respiration and mitochondria,ridge,5,0.547672022162
+norman,5,inflammatory,Respiration and mitochondria,ensemble,5,0.552220351184
+norman,5,inflammatory,Stress response,ridge,3,1.20101941754
+norman,5,inflammatory,Stress response,ensemble,3,1.11362786427
+norman,5,inflammatory,All hidden programs,ridge,30,0.717053462074
+norman,5,inflammatory,All hidden programs,ensemble,30,0.700379668621

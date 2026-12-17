@@ -1,0 +1,112 @@
+{
+  "registry_sha256": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+  "cohorts": {
+    "norman": {
+      "singlets": 91168,
+      "controls_by_construct": {
+        "NegCtrl10_NegCtrl0": 2885,
+        "NegCtrl1_NegCtrl0": 2427,
+        "NegCtrl11_NegCtrl0": 2352,
+        "NegCtrl0_NegCtrl0": 2038
+      },
+      "control_pool_barcode_hashes_match": true,
+      "control_pools": {
+        "D": 2425,
+        "S": 2425,
+        "T": 2425
+      },
+      "single_counts_and_pair_inventory_match": true,
+      "geo_barcodes_outside_h5ad_by_count": 223,
+      "sha256": "32cc993abad41336eb0f3635f97e802e13fe5721dd9277c1c55e7c13853782e0",
+      "file": "norman_2019_raw.h5ad",
+      "count_matrix": "X",
+      "count_sum": 1635387239,
+      "registry_unique_symbols": 4415,
+      "registry_missing_symbols": [],
+      "registry_ambiguous_symbols": [
+        "BLOC1S5",
+        "PIK3R3"
+      ]
+    },
+    "wessels": {
+      "features_before_engineered_block": 20631,
+      "features_in_or_after_engineered_block": 421,
+      "counts_before_engineered_block": 321216387,
+      "obs_ncounts_sum": 321353562,
+      "obs_ncounts_mismatches": 30707,
+      "var_ncounts_mismatches": 0,
+      "controls_by_lane": {
+        "L1": 51,
+        "L2": 118,
+        "L3": 103,
+        "L4": 152
+      },
+      "minimum_lanes_per_condition": 4,
+      "pairs_by_array_count": {
+        "1": 17,
+        "2": 141
+      },
+      "single_only": [
+        "ATXN7L3",
+        "CD14"
+      ],
+      "singles_below_30": {
+        "MED13L": 27,
+        "MYB": 15
+      },
+      "geo_metadata": {
+        "sha256": "878b3ad4a86f65e20494baf1761753ce72f28f708186c7ea96b710952e1f0c79",
+        "matched_barcodes": 30707,
+        "matched_fields": {
+          "nCount_RNA": "ncounts",
+          "nFeature_RNA": "ngenes",
+          "Guide.Class": "Guide.Class",
+          "GenePair": "perturbation",
+          "TenX.Lane": "10X_lane",
+          "CRISPR.Array": "CRISPRcas13_Array"
+        }
+      },
+      "sha256": "5da0485aed81b23bda57b4a7b4510a394682d54911416db89b4846ff6dd34732",
+      "file": "WesselsSatija2023.h5ad",
+      "count_matrix": "X",
+      "count_sum": 322931271,
+      "registry_unique_symbols": 4654,
+      "registry_missing_symbols": [],
+      "registry_ambiguous_symbols": [],
+      "panels_with_technical_features": [
+        {
+          "family": "E_coresponse",
+          "program": "COR1",
+          "usable": false
+        },
+        {
+          "family": "E_coresponse",
+          "program": "COR7",
+          "usable": false
+        }
+      ]
+    },
+    "combosciplex": {
+      "obs_total_counts_mismatches": 0,
+      "obs_n_umi_mismatches": 41415,
+      "wells": 96,
+      "wells_per_condition": [
+        3
+      ],
+      "max_conditions_per_well": 1,
+      "single_only": [],
+      "singles_below_30": {},
+      "sha256": "56943cf1c66c0e7d6f67dcc2d9d4cb6b6f13ac01417ad8be1e58be2d1215234d",
+      "file": "combosciplex.h5ad",
+      "count_matrix": "layers/counts",
+      "count_sum": 196025502,
+      "registry_unique_symbols": 3820,
+      "registry_missing_symbols": [],
+      "registry_ambiguous_symbols": []
+    }
+  },
+  "output_sha256": {
+    "external-pair-support.csv": "cbf1d771488791b0ec471cf8d0d6254d70f5d801d7bbc395284d2455ea6aef76",
+    "summary.csv": "5a528588961fccbdfd858e5622839b1abcd870b3a68317933d4592fc58020107"
+  }
+}

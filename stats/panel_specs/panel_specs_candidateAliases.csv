@@ -1,0 +1,19 @@
+program_id,norman_symbol,wessels_symbol,ensembl_id,evidence,status
+cellcycle_G2M,HN1,JPT1,ENSG00000189159,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+kinetochore_spindle_checkpoint,CASC5,KNL1,ENSG00000137812,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+mitochondrial_biogenesis,C10orf2,TWNK,ENSG00000107815,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5A1,ATP5F1A,ENSG00000152234,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5B,ATP5F1B,ENSG00000110955,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5C1,ATP5F1C,ENSG00000165629,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5D,ATP5F1D,ENSG00000099624,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5E,ATP5F1E,ENSG00000124172,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5F1,ATP5PB,ENSG00000116459,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5G1,ATP5MC1,ENSG00000159199,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5G2,ATP5MC2,ENSG00000135390,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5G3,ATP5MC3,ENSG00000154518,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5H,ATP5PD,ENSG00000167863,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5I,ATP5ME,ENSG00000169020,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5J,ATP5PF,ENSG00000154723,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5J2,ATP5MF,ENSG00000241468,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5L,ATP5MG,ENSG00000167283,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score
+oxphos_complex_III_IV_V,ATP5O,ATP5PO,ENSG00000241837,exact unique ID in both source feature axes,candidate for future redefinition; excluded from this score

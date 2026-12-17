@@ -1,0 +1,491 @@
+dataset,outer_fold,assay,endpoint_group,model,n_hidden,inner_mae
+wessels,1,original,Cell cycle and DNA repair,ridge,7,0.467621051991
+wessels,1,original,Cell cycle and DNA repair,ensemble,7,0.470293873683
+wessels,1,original,Degradation,ridge,2,0.328815395183
+wessels,1,original,Degradation,ensemble,2,0.330124598481
+wessels,1,original,Metabolism,ridge,6,0.493033961276
+wessels,1,original,Metabolism,ensemble,6,0.49250177222
+wessels,1,original,RNA and translation,ridge,7,0.457965399764
+wessels,1,original,RNA and translation,ensemble,7,0.457861350856
+wessels,1,original,Respiration and mitochondria,ridge,5,0.456056230625
+wessels,1,original,Respiration and mitochondria,ensemble,5,0.459769273987
+wessels,1,original,Stress response,ridge,3,0.588921349324
+wessels,1,original,Stress response,ensemble,3,0.59076263244
+wessels,1,original,All hidden programs,ridge,30,0.47139949738
+wessels,1,original,All hidden programs,ensemble,30,0.472782688977
+wessels,2,original,Cell cycle and DNA repair,ridge,7,0.454620939154
+wessels,2,original,Cell cycle and DNA repair,ensemble,7,0.456825458068
+wessels,2,original,Degradation,ridge,2,0.352189865761
+wessels,2,original,Degradation,ensemble,2,0.352100675379
+wessels,2,original,Metabolism,ridge,6,0.512363332447
+wessels,2,original,Metabolism,ensemble,6,0.513914869562
+wessels,2,original,RNA and translation,ridge,7,0.450736492948
+wessels,2,original,RNA and translation,ensemble,7,0.450389505501
+wessels,2,original,Respiration and mitochondria,ridge,5,0.461112098887
+wessels,2,original,Respiration and mitochondria,ensemble,5,0.464190228274
+wessels,2,original,Stress response,ridge,3,0.569608663221
+wessels,2,original,Stress response,ensemble,3,0.573601474917
+wessels,2,original,All hidden programs,ridge,30,0.471014941167
+wessels,2,original,All hidden programs,ensemble,30,0.472665029308
+wessels,3,original,Cell cycle and DNA repair,ridge,7,0.485599895063
+wessels,3,original,Cell cycle and DNA repair,ensemble,7,0.485358918654
+wessels,3,original,Degradation,ridge,2,0.329594717579
+wessels,3,original,Degradation,ensemble,2,0.329278494561
+wessels,3,original,Metabolism,ridge,6,0.510606569836
+wessels,3,original,Metabolism,ensemble,6,0.511740562486
+wessels,3,original,RNA and translation,ridge,7,0.454752314222
+wessels,3,original,RNA and translation,ensemble,7,0.455005251536
+wessels,3,original,Respiration and mitochondria,ridge,5,0.477815560635
+wessels,3,original,Respiration and mitochondria,ensemble,5,0.483153479054
+wessels,3,original,Stress response,ridge,3,0.566110533012
+wessels,3,original,Stress response,ensemble,3,0.571223117952
+wessels,3,original,All hidden programs,ridge,30,0.479756790713
+wessels,3,original,All hidden programs,ensemble,30,0.48136621015
+wessels,4,original,Cell cycle and DNA repair,ridge,7,0.484063169461
+wessels,4,original,Cell cycle and DNA repair,ensemble,7,0.485879106262
+wessels,4,original,Degradation,ridge,2,0.339833425931
+wessels,4,original,Degradation,ensemble,2,0.339568844498
+wessels,4,original,Metabolism,ridge,6,0.50376051978
+wessels,4,original,Metabolism,ensemble,6,0.505979946849
+wessels,4,original,RNA and translation,ridge,7,0.465396697349
+wessels,4,original,RNA and translation,ensemble,7,0.467052583065
+wessels,4,original,Respiration and mitochondria,ridge,5,0.47947924265
+wessels,4,original,Respiration and mitochondria,ensemble,5,0.483382222654
+wessels,4,original,Stress response,ridge,3,0.57781611344
+wessels,4,original,Stress response,ensemble,3,0.59263013926
+wessels,4,original,All hidden programs,ridge,30,0.482643119726
+wessels,4,original,All hidden programs,ensemble,30,0.486011357548
+wessels,5,original,Cell cycle and DNA repair,ridge,7,0.458920604127
+wessels,5,original,Cell cycle and DNA repair,ensemble,7,0.460272717259
+wessels,5,original,Degradation,ridge,2,0.325920919333
+wessels,5,original,Degradation,ensemble,2,0.325980464696
+wessels,5,original,Metabolism,ridge,6,0.51092418152
+wessels,5,original,Metabolism,ensemble,6,0.510422079171
+wessels,5,original,RNA and translation,ridge,7,0.445849097561
+wessels,5,original,RNA and translation,ensemble,7,0.445998994391
+wessels,5,original,Respiration and mitochondria,ridge,5,0.46966977524
+wessels,5,original,Respiration and mitochondria,ensemble,5,0.47046810322
+wessels,5,original,Stress response,ridge,3,0.562960498918
+wessels,5,original,Stress response,ensemble,3,0.569993480351
+wessels,5,original,All hidden programs,ridge,30,0.469600173752
+wessels,5,original,All hidden programs,ensemble,30,0.470690544771
+wessels,1,cell_cycle,Cell cycle and DNA repair,ridge,7,0.45391360785
+wessels,1,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.457528463737
+wessels,1,cell_cycle,Degradation,ridge,2,0.33365501489
+wessels,1,cell_cycle,Degradation,ensemble,2,0.334221257325
+wessels,1,cell_cycle,Metabolism,ridge,6,0.485423282021
+wessels,1,cell_cycle,Metabolism,ensemble,6,0.485525135537
+wessels,1,cell_cycle,RNA and translation,ridge,7,0.44325554867
+wessels,1,cell_cycle,RNA and translation,ensemble,7,0.442325800294
+wessels,1,cell_cycle,Respiration and mitochondria,ridge,5,0.455146913144
+wessels,1,cell_cycle,Respiration and mitochondria,ensemble,5,0.457753133647
+wessels,1,cell_cycle,Stress response,ridge,3,0.597499824217
+wessels,1,cell_cycle,Stress response,ensemble,3,0.60315532839
+wessels,1,cell_cycle,All hidden programs,ridge,30,0.464275595197
+wessels,1,cell_cycle,All hidden programs,ensemble,30,0.465960160983
+wessels,2,cell_cycle,Cell cycle and DNA repair,ridge,7,0.436372843625
+wessels,2,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.436982680622
+wessels,2,cell_cycle,Degradation,ridge,2,0.348322144344
+wessels,2,cell_cycle,Degradation,ensemble,2,0.348296402068
+wessels,2,cell_cycle,Metabolism,ridge,6,0.502317261523
+wessels,2,cell_cycle,Metabolism,ensemble,6,0.504047207217
+wessels,2,cell_cycle,RNA and translation,ridge,7,0.439429379048
+wessels,2,cell_cycle,RNA and translation,ensemble,7,0.440254222188
+wessels,2,cell_cycle,Respiration and mitochondria,ridge,5,0.45835710827
+wessels,2,cell_cycle,Respiration and mitochondria,ensemble,5,0.460152235473
+wessels,2,cell_cycle,Stress response,ridge,3,0.568952975612
+wessels,2,cell_cycle,Stress response,ensemble,3,0.575417358064
+wessels,2,cell_cycle,All hidden programs,ridge,30,0.461326929491
+wessels,2,cell_cycle,All hidden programs,ensemble,30,0.462951587289
+wessels,3,cell_cycle,Cell cycle and DNA repair,ridge,7,0.463353955755
+wessels,3,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.464061348431
+wessels,3,cell_cycle,Degradation,ridge,2,0.335933882552
+wessels,3,cell_cycle,Degradation,ensemble,2,0.335663283176
+wessels,3,cell_cycle,Metabolism,ridge,6,0.485650271903
+wessels,3,cell_cycle,Metabolism,ensemble,6,0.486584188794
+wessels,3,cell_cycle,RNA and translation,ridge,7,0.442638061321
+wessels,3,cell_cycle,RNA and translation,ensemble,7,0.443285860676
+wessels,3,cell_cycle,Respiration and mitochondria,ridge,5,0.477440854298
+wessels,3,cell_cycle,Respiration and mitochondria,ensemble,5,0.481155553469
+wessels,3,cell_cycle,Stress response,ridge,3,0.56774686872
+wessels,3,cell_cycle,Stress response,ensemble,3,0.574881051278
+wessels,3,cell_cycle,All hidden programs,ridge,30,0.467271946457
+wessels,3,cell_cycle,All hidden programs,ensemble,30,0.469089436135
+wessels,4,cell_cycle,Cell cycle and DNA repair,ridge,7,0.478801221368
+wessels,4,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.481370966056
+wessels,4,cell_cycle,Degradation,ridge,2,0.341527349046
+wessels,4,cell_cycle,Degradation,ensemble,2,0.341666757833
+wessels,4,cell_cycle,Metabolism,ridge,6,0.499876786531
+wessels,4,cell_cycle,Metabolism,ensemble,6,0.500919170957
+wessels,4,cell_cycle,RNA and translation,ridge,7,0.448840153125
+wessels,4,cell_cycle,RNA and translation,ensemble,7,0.449233994492
+wessels,4,cell_cycle,Respiration and mitochondria,ridge,5,0.48079644129
+wessels,4,cell_cycle,Respiration and mitochondria,ensemble,5,0.48239568051
+wessels,4,cell_cycle,Stress response,ridge,3,0.579512011784
+wessels,4,cell_cycle,Stress response,ensemble,3,0.596493893926
+wessels,4,cell_cycle,All hidden programs,ridge,30,0.477277442684
+wessels,4,cell_cycle,All hidden programs,ensemble,30,0.480151444986
+wessels,5,cell_cycle,Cell cycle and DNA repair,ridge,7,0.444659229666
+wessels,5,cell_cycle,Cell cycle and DNA repair,ensemble,7,0.447080972896
+wessels,5,cell_cycle,Degradation,ridge,2,0.32895217631
+wessels,5,cell_cycle,Degradation,ensemble,2,0.328832887203
+wessels,5,cell_cycle,Metabolism,ridge,6,0.49602147938
+wessels,5,cell_cycle,Metabolism,ensemble,6,0.497773082346
+wessels,5,cell_cycle,RNA and translation,ridge,7,0.444199927504
+wessels,5,cell_cycle,RNA and translation,ensemble,7,0.445193766937
+wessels,5,cell_cycle,Respiration and mitochondria,ridge,5,0.466771072064
+wessels,5,cell_cycle,Respiration and mitochondria,ensemble,5,0.466948001125
+wessels,5,cell_cycle,Stress response,ridge,3,0.579891604734
+wessels,5,cell_cycle,Stress response,ensemble,3,0.588431983057
+wessels,5,cell_cycle,All hidden programs,ridge,30,0.46431925012
+wessels,5,cell_cycle,All hidden programs,ensemble,30,0.466342113404
+wessels,1,bioenergetics,Cell cycle and DNA repair,ridge,7,0.489069994838
+wessels,1,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.49466698625
+wessels,1,bioenergetics,Degradation,ridge,2,0.346776710504
+wessels,1,bioenergetics,Degradation,ensemble,2,0.346653650678
+wessels,1,bioenergetics,Metabolism,ridge,6,0.512894282373
+wessels,1,bioenergetics,Metabolism,ensemble,6,0.513557081882
+wessels,1,bioenergetics,RNA and translation,ridge,7,0.45840584924
+wessels,1,bioenergetics,RNA and translation,ensemble,7,0.45850428709
+wessels,1,bioenergetics,Respiration and mitochondria,ridge,5,0.456853985248
+wessels,1,bioenergetics,Respiration and mitochondria,ensemble,5,0.458339732072
+wessels,1,bioenergetics,Stress response,ridge,3,0.611765029786
+wessels,1,bioenergetics,Stress response,ensemble,3,0.615984225342
+wessels,1,bioenergetics,All hidden programs,ridge,30,0.484093834646
+wessels,1,bioenergetics,All hidden programs,ensemble,30,0.48621666808
+wessels,2,bioenergetics,Cell cycle and DNA repair,ridge,7,0.467019165824
+wessels,2,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.467374830517
+wessels,2,bioenergetics,Degradation,ridge,2,0.363719557288
+wessels,2,bioenergetics,Degradation,ensemble,2,0.363730569524
+wessels,2,bioenergetics,Metabolism,ridge,6,0.519850626334
+wessels,2,bioenergetics,Metabolism,ensemble,6,0.522394087746
+wessels,2,bioenergetics,RNA and translation,ridge,7,0.45047620731
+wessels,2,bioenergetics,RNA and translation,ensemble,7,0.450318928332
+wessels,2,bioenergetics,Respiration and mitochondria,ridge,5,0.462237512289
+wessels,2,bioenergetics,Respiration and mitochondria,ensemble,5,0.463237141574
+wessels,2,bioenergetics,Stress response,ridge,3,0.571760617072
+wessels,2,bioenergetics,Stress response,ensemble,3,0.577314695475
+wessels,2,bioenergetics,All hidden programs,ridge,30,0.476515996572
+wessels,2,bioenergetics,All hidden programs,ensemble,30,0.477793725725
+wessels,3,bioenergetics,Cell cycle and DNA repair,ridge,7,0.480267914203
+wessels,3,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.481668445334
+wessels,3,bioenergetics,Degradation,ridge,2,0.34088641872
+wessels,3,bioenergetics,Degradation,ensemble,2,0.340387348424
+wessels,3,bioenergetics,Metabolism,ridge,6,0.506809393655
+wessels,3,bioenergetics,Metabolism,ensemble,6,0.5066955923
+wessels,3,bioenergetics,RNA and translation,ridge,7,0.456319208577
+wessels,3,bioenergetics,RNA and translation,ensemble,7,0.457193584639
+wessels,3,bioenergetics,Respiration and mitochondria,ridge,5,0.476922901194
+wessels,3,bioenergetics,Respiration and mitochondria,ensemble,5,0.478864855235
+wessels,3,bioenergetics,Stress response,ridge,3,0.563998048761
+wessels,3,bioenergetics,Stress response,ensemble,3,0.569739676377
+wessels,3,bioenergetics,All hidden programs,ridge,30,0.47851159037
+wessels,3,bioenergetics,All hidden programs,ensemble,30,0.479884192192
+wessels,4,bioenergetics,Cell cycle and DNA repair,ridge,7,0.507122051658
+wessels,4,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.511378701379
+wessels,4,bioenergetics,Degradation,ridge,2,0.348218502057
+wessels,4,bioenergetics,Degradation,ensemble,2,0.348031926352
+wessels,4,bioenergetics,Metabolism,ridge,6,0.52044017132
+wessels,4,bioenergetics,Metabolism,ensemble,6,0.522523236683
+wessels,4,bioenergetics,RNA and translation,ridge,7,0.463233225226
+wessels,4,bioenergetics,RNA and translation,ensemble,7,0.464006981081
+wessels,4,bioenergetics,Respiration and mitochondria,ridge,5,0.484359629272
+wessels,4,bioenergetics,Respiration and mitochondria,ensemble,5,0.48517789542
+wessels,4,bioenergetics,Stress response,ridge,3,0.586791751919
+wessels,4,bioenergetics,Stress response,ensemble,3,0.603107348278
+wessels,4,bioenergetics,All hidden programs,ridge,30,0.493124612411
+wessels,4,bioenergetics,All hidden programs,ensemble,30,0.496470485732
+wessels,5,bioenergetics,Cell cycle and DNA repair,ridge,7,0.483539888143
+wessels,5,bioenergetics,Cell cycle and DNA repair,ensemble,7,0.485297474094
+wessels,5,bioenergetics,Degradation,ridge,2,0.342219681952
+wessels,5,bioenergetics,Degradation,ensemble,2,0.341634110246
+wessels,5,bioenergetics,Metabolism,ridge,6,0.520367876657
+wessels,5,bioenergetics,Metabolism,ensemble,6,0.523320611848
+wessels,5,bioenergetics,RNA and translation,ridge,7,0.453570530817
+wessels,5,bioenergetics,RNA and translation,ensemble,7,0.454529106353
+wessels,5,bioenergetics,Respiration and mitochondria,ridge,5,0.469832360689
+wessels,5,bioenergetics,Respiration and mitochondria,ensemble,5,0.46993241343
+wessels,5,bioenergetics,Stress response,ridge,3,0.574431393484
+wessels,5,bioenergetics,Stress response,ensemble,3,0.583563606795
+wessels,5,bioenergetics,All hidden programs,ridge,30,0.481295851349
+wessels,5,bioenergetics,All hidden programs,ensemble,30,0.483411028075
+wessels,1,growth,Cell cycle and DNA repair,ridge,7,0.476708887888
+wessels,1,growth,Cell cycle and DNA repair,ensemble,7,0.482245017709
+wessels,1,growth,Degradation,ridge,2,0.354226702688
+wessels,1,growth,Degradation,ensemble,2,0.353832050116
+wessels,1,growth,Metabolism,ridge,6,0.490424743693
+wessels,1,growth,Metabolism,ensemble,6,0.490892250637
+wessels,1,growth,RNA and translation,ridge,7,0.449897089949
+wessels,1,growth,RNA and translation,ensemble,7,0.449935921124
+wessels,1,growth,Respiration and mitochondria,ridge,5,0.465966727423
+wessels,1,growth,Respiration and mitochondria,ensemble,5,0.468969844749
+wessels,1,growth,Stress response,ridge,3,0.613112903554
+wessels,1,growth,Stress response,ensemble,3,0.61953234479
+wessels,1,growth,All hidden programs,ridge,30,0.476880535339
+wessels,1,growth,All hidden programs,ensemble,30,0.479391014467
+wessels,2,growth,Cell cycle and DNA repair,ridge,7,0.443363129482
+wessels,2,growth,Cell cycle and DNA repair,ensemble,7,0.444112799397
+wessels,2,growth,Degradation,ridge,2,0.361915545044
+wessels,2,growth,Degradation,ensemble,2,0.362058324009
+wessels,2,growth,Metabolism,ridge,6,0.499843383935
+wessels,2,growth,Metabolism,ensemble,6,0.500682029756
+wessels,2,growth,RNA and translation,ridge,7,0.451476408064
+wessels,2,growth,RNA and translation,ensemble,7,0.451703216032
+wessels,2,growth,Respiration and mitochondria,ridge,5,0.470288368853
+wessels,2,growth,Respiration and mitochondria,ensemble,5,0.472178821336
+wessels,2,growth,Stress response,ridge,3,0.578794256565
+wessels,2,growth,Stress response,ensemble,3,0.586253380282
+wessels,2,growth,All hidden programs,ridge,30,0.469153092349
+wessels,2,growth,All hidden programs,ensemble,30,0.470619172736
+wessels,3,growth,Cell cycle and DNA repair,ridge,7,0.473972708315
+wessels,3,growth,Cell cycle and DNA repair,ensemble,7,0.476535512491
+wessels,3,growth,Degradation,ridge,2,0.335311740997
+wessels,3,growth,Degradation,ensemble,2,0.33523680782
+wessels,3,growth,Metabolism,ridge,6,0.488328807953
+wessels,3,growth,Metabolism,ensemble,6,0.489090877157
+wessels,3,growth,RNA and translation,ridge,7,0.451131104756
+wessels,3,growth,RNA and translation,ensemble,7,0.451749907457
+wessels,3,growth,Respiration and mitochondria,ridge,5,0.483937561819
+wessels,3,growth,Respiration and mitochondria,ensemble,5,0.48674726023
+wessels,3,growth,Stress response,ridge,3,0.576201031781
+wessels,3,growth,Stress response,ensemble,3,0.584889171515
+wessels,3,growth,All hidden programs,ridge,30,0.474153797522
+wessels,3,growth,All hidden programs,ensemble,30,0.476380687797
+wessels,4,growth,Cell cycle and DNA repair,ridge,7,0.500402515693
+wessels,4,growth,Cell cycle and DNA repair,ensemble,7,0.503966167923
+wessels,4,growth,Degradation,ridge,2,0.351463418158
+wessels,4,growth,Degradation,ensemble,2,0.352038808774
+wessels,4,growth,Metabolism,ridge,6,0.500767329187
+wessels,4,growth,Metabolism,ensemble,6,0.502208547101
+wessels,4,growth,RNA and translation,ridge,7,0.4611656442
+wessels,4,growth,RNA and translation,ensemble,7,0.462041758632
+wessels,4,growth,Respiration and mitochondria,ridge,5,0.495549907032
+wessels,4,growth,Respiration and mitochondria,ensemble,5,0.496341101308
+wessels,4,growth,Stress response,ridge,3,0.589293219656
+wessels,4,growth,Stress response,ensemble,3,0.606156524638
+wessels,4,growth,All hidden programs,ridge,30,0.489471237494
+wessels,4,growth,All hidden programs,ensemble,30,0.492651982217
+wessels,5,growth,Cell cycle and DNA repair,ridge,7,0.47535553785
+wessels,5,growth,Cell cycle and DNA repair,ensemble,7,0.478129435683
+wessels,5,growth,Degradation,ridge,2,0.343424718051
+wessels,5,growth,Degradation,ensemble,2,0.343354024483
+wessels,5,growth,Metabolism,ridge,6,0.498946807221
+wessels,5,growth,Metabolism,ensemble,6,0.500178866412
+wessels,5,growth,RNA and translation,ridge,7,0.453220110329
+wessels,5,growth,RNA and translation,ensemble,7,0.454006111151
+wessels,5,growth,Respiration and mitochondria,ridge,5,0.472697018958
+wessels,5,growth,Respiration and mitochondria,ensemble,5,0.472904433125
+wessels,5,growth,Stress response,ridge,3,0.590692481713
+wessels,5,growth,Stress response,ensemble,3,0.601396443183
+wessels,5,growth,All hidden programs,ridge,30,0.477204078554
+wessels,5,growth,All hidden programs,ensemble,30,0.479381385682
+wessels,1,proteostasis,Cell cycle and DNA repair,ridge,7,0.503961859442
+wessels,1,proteostasis,Cell cycle and DNA repair,ensemble,7,0.507955637887
+wessels,1,proteostasis,Degradation,ridge,2,0.355657349747
+wessels,1,proteostasis,Degradation,ensemble,2,0.358789853879
+wessels,1,proteostasis,Metabolism,ridge,6,0.536726351855
+wessels,1,proteostasis,Metabolism,ensemble,6,0.535891674344
+wessels,1,proteostasis,RNA and translation,ridge,7,0.441095946253
+wessels,1,proteostasis,RNA and translation,ensemble,7,0.441734762449
+wessels,1,proteostasis,Respiration and mitochondria,ridge,5,0.461146701398
+wessels,1,proteostasis,Respiration and mitochondria,ensemble,5,0.464824852656
+wessels,1,proteostasis,Stress response,ridge,3,0.606766163824
+wessels,1,proteostasis,Stress response,ensemble,3,0.613376805429
+wessels,1,proteostasis,All hidden programs,ridge,30,0.489103648298
+wessels,1,proteostasis,All hidden programs,ensemble,30,0.491500574525
+wessels,2,proteostasis,Cell cycle and DNA repair,ridge,7,0.478748455275
+wessels,2,proteostasis,Cell cycle and DNA repair,ensemble,7,0.478950276001
+wessels,2,proteostasis,Degradation,ridge,2,0.363305553128
+wessels,2,proteostasis,Degradation,ensemble,2,0.363292384531
+wessels,2,proteostasis,Metabolism,ridge,6,0.537321526059
+wessels,2,proteostasis,Metabolism,ensemble,6,0.537320502377
+wessels,2,proteostasis,RNA and translation,ridge,7,0.445146114062
+wessels,2,proteostasis,RNA and translation,ensemble,7,0.445372010491
+wessels,2,proteostasis,Respiration and mitochondria,ridge,5,0.469317707201
+wessels,2,proteostasis,Respiration and mitochondria,ensemble,5,0.470756433553
+wessels,2,proteostasis,Stress response,ridge,3,0.580530790459
+wessels,2,proteostasis,Stress response,ensemble,3,0.588022796085
+wessels,2,proteostasis,All hidden programs,ridge,30,0.483532771845
+wessels,2,proteostasis,All hidden programs,ensemble,30,0.48462047816
+wessels,3,proteostasis,Cell cycle and DNA repair,ridge,7,0.49482296857
+wessels,3,proteostasis,Cell cycle and DNA repair,ensemble,7,0.495444811981
+wessels,3,proteostasis,Degradation,ridge,2,0.342366567858
+wessels,3,proteostasis,Degradation,ensemble,2,0.343568512951
+wessels,3,proteostasis,Metabolism,ridge,6,0.526204774937
+wessels,3,proteostasis,Metabolism,ensemble,6,0.52510278394
+wessels,3,proteostasis,RNA and translation,ridge,7,0.442204044575
+wessels,3,proteostasis,RNA and translation,ensemble,7,0.442754288372
+wessels,3,proteostasis,Respiration and mitochondria,ridge,5,0.481952868665
+wessels,3,proteostasis,Respiration and mitochondria,ensemble,5,0.485647538014
+wessels,3,proteostasis,Stress response,ridge,3,0.575356773675
+wessels,3,proteostasis,Stress response,ensemble,3,0.582832969346
+wessels,3,proteostasis,All hidden programs,ridge,30,0.484566184723
+wessels,3,proteostasis,All hidden programs,ensemble,30,0.486062801004
+wessels,4,proteostasis,Cell cycle and DNA repair,ridge,7,0.53008505265
+wessels,4,proteostasis,Cell cycle and DNA repair,ensemble,7,0.530721324608
+wessels,4,proteostasis,Degradation,ridge,2,0.35616280734
+wessels,4,proteostasis,Degradation,ensemble,2,0.356051819725
+wessels,4,proteostasis,Metabolism,ridge,6,0.541313269287
+wessels,4,proteostasis,Metabolism,ensemble,6,0.541195102429
+wessels,4,proteostasis,RNA and translation,ridge,7,0.461409056706
+wessels,4,proteostasis,RNA and translation,ensemble,7,0.462838025628
+wessels,4,proteostasis,Respiration and mitochondria,ridge,5,0.494639123666
+wessels,4,proteostasis,Respiration and mitochondria,ensemble,5,0.4970893387
+wessels,4,proteostasis,Stress response,ridge,3,0.585314740894
+wessels,4,proteostasis,Stress response,ensemble,3,0.601104407001
+wessels,4,proteostasis,All hidden programs,ridge,30,0.504326794564
+wessels,4,proteostasis,All hidden programs,ensemble,30,0.506764987339
+wessels,5,proteostasis,Cell cycle and DNA repair,ridge,7,0.495791759027
+wessels,5,proteostasis,Cell cycle and DNA repair,ensemble,7,0.498080954598
+wessels,5,proteostasis,Degradation,ridge,2,0.341848589537
+wessels,5,proteostasis,Degradation,ensemble,2,0.341690205334
+wessels,5,proteostasis,Metabolism,ridge,6,0.526824360497
+wessels,5,proteostasis,Metabolism,ensemble,6,0.526800853981
+wessels,5,proteostasis,RNA and translation,ridge,7,0.447064210241
+wessels,5,proteostasis,RNA and translation,ensemble,7,0.448110066337
+wessels,5,proteostasis,Respiration and mitochondria,ridge,5,0.478033783081
+wessels,5,proteostasis,Respiration and mitochondria,ensemble,5,0.478017967221
+wessels,5,proteostasis,Stress response,ridge,3,0.581996315514
+wessels,5,proteostasis,Stress response,ensemble,3,0.592282112166
+wessels,5,proteostasis,All hidden programs,ridge,30,0.486026432962
+wessels,5,proteostasis,All hidden programs,ensemble,30,0.487815295124
+wessels,1,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.502731873776
+wessels,1,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.509075893942
+wessels,1,redox_hypoxia,Degradation,ridge,2,0.367996755327
+wessels,1,redox_hypoxia,Degradation,ensemble,2,0.371477194753
+wessels,1,redox_hypoxia,Metabolism,ridge,6,0.523090655831
+wessels,1,redox_hypoxia,Metabolism,ensemble,6,0.525486079207
+wessels,1,redox_hypoxia,RNA and translation,ridge,7,0.460562043191
+wessels,1,redox_hypoxia,RNA and translation,ensemble,7,0.461102233267
+wessels,1,redox_hypoxia,Respiration and mitochondria,ridge,5,0.479055480767
+wessels,1,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.48324150407
+wessels,1,redox_hypoxia,Stress response,ridge,3,0.609535703486
+wessels,1,redox_hypoxia,Stress response,ensemble,3,0.615343290469
+wessels,1,redox_hypoxia,All hidden programs,ridge,30,0.49471597929
+wessels,1,redox_hypoxia,All hidden programs,ensemble,30,0.498311838232
+wessels,2,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.465892122084
+wessels,2,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.466326050435
+wessels,2,redox_hypoxia,Degradation,ridge,2,0.379405435296
+wessels,2,redox_hypoxia,Degradation,ensemble,2,0.378974990917
+wessels,2,redox_hypoxia,Metabolism,ridge,6,0.533849247472
+wessels,2,redox_hypoxia,Metabolism,ensemble,6,0.534714080086
+wessels,2,redox_hypoxia,RNA and translation,ridge,7,0.460571371235
+wessels,2,redox_hypoxia,RNA and translation,ensemble,7,0.461896597525
+wessels,2,redox_hypoxia,Respiration and mitochondria,ridge,5,0.477460454346
+wessels,2,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.478017081012
+wessels,2,redox_hypoxia,Stress response,ridge,3,0.588092287331
+wessels,2,redox_hypoxia,Stress response,ensemble,3,0.597042245468
+wessels,2,redox_hypoxia,All hidden programs,ridge,30,0.486624331412
+wessels,2,redox_hypoxia,All hidden programs,ensemble,30,0.488166837985
+wessels,3,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.508156624426
+wessels,3,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.508595243463
+wessels,3,redox_hypoxia,Degradation,ridge,2,0.353143481254
+wessels,3,redox_hypoxia,Degradation,ensemble,2,0.352826152049
+wessels,3,redox_hypoxia,Metabolism,ridge,6,0.526529334975
+wessels,3,redox_hypoxia,Metabolism,ensemble,6,0.527764562446
+wessels,3,redox_hypoxia,RNA and translation,ridge,7,0.458938309948
+wessels,3,redox_hypoxia,RNA and translation,ensemble,7,0.460058410092
+wessels,3,redox_hypoxia,Respiration and mitochondria,ridge,5,0.501556099939
+wessels,3,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.50304273935
+wessels,3,redox_hypoxia,Stress response,ridge,3,0.591470000859
+wessels,3,redox_hypoxia,Stress response,ensemble,3,0.597679741877
+wessels,3,redox_hypoxia,All hidden programs,ridge,30,0.497243933841
+wessels,3,redox_hypoxia,All hidden programs,ensemble,30,0.498702272535
+wessels,4,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.506185371266
+wessels,4,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.508534148948
+wessels,4,redox_hypoxia,Degradation,ridge,2,0.369168637805
+wessels,4,redox_hypoxia,Degradation,ensemble,2,0.369944454257
+wessels,4,redox_hypoxia,Metabolism,ridge,6,0.535280244355
+wessels,4,redox_hypoxia,Metabolism,ensemble,6,0.536505100077
+wessels,4,redox_hypoxia,RNA and translation,ridge,7,0.4703215125
+wessels,4,redox_hypoxia,RNA and translation,ensemble,7,0.471914479122
+wessels,4,redox_hypoxia,Respiration and mitochondria,ridge,5,0.505294784728
+wessels,4,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.506074238724
+wessels,4,redox_hypoxia,Stress response,ridge,3,0.594619658247
+wessels,4,redox_hypoxia,Stress response,ensemble,3,0.61453718619
+wessels,4,redox_hypoxia,All hidden programs,ridge,30,0.503196660883
+wessels,4,redox_hypoxia,All hidden programs,ensemble,30,0.506534755255
+wessels,5,redox_hypoxia,Cell cycle and DNA repair,ridge,7,0.490173044421
+wessels,5,redox_hypoxia,Cell cycle and DNA repair,ensemble,7,0.492501413006
+wessels,5,redox_hypoxia,Degradation,ridge,2,0.358668183651
+wessels,5,redox_hypoxia,Degradation,ensemble,2,0.357553500895
+wessels,5,redox_hypoxia,Metabolism,ridge,6,0.53124833873
+wessels,5,redox_hypoxia,Metabolism,ensemble,6,0.533159058498
+wessels,5,redox_hypoxia,RNA and translation,ridge,7,0.464775658419
+wessels,5,redox_hypoxia,RNA and translation,ensemble,7,0.466093922567
+wessels,5,redox_hypoxia,Respiration and mitochondria,ridge,5,0.478644465673
+wessels,5,redox_hypoxia,Respiration and mitochondria,ensemble,5,0.479681114653
+wessels,5,redox_hypoxia,Stress response,ridge,3,0.597471777987
+wessels,5,redox_hypoxia,Stress response,ensemble,3,0.604616961337
+wessels,5,redox_hypoxia,All hidden programs,ridge,30,0.492503499396
+wessels,5,redox_hypoxia,All hidden programs,ensemble,30,0.494549505302
+wessels,1,inflammatory,Cell cycle and DNA repair,ridge,7,0.503088716243
+wessels,1,inflammatory,Cell cycle and DNA repair,ensemble,7,0.508985821831
+wessels,1,inflammatory,Degradation,ridge,2,0.350609764254
+wessels,1,inflammatory,Degradation,ensemble,2,0.352651833327
+wessels,1,inflammatory,Metabolism,ridge,6,0.51199367597
+wessels,1,inflammatory,Metabolism,ensemble,6,0.512502823251
+wessels,1,inflammatory,RNA and translation,ridge,7,0.462098132746
+wessels,1,inflammatory,RNA and translation,ensemble,7,0.463973763389
+wessels,1,inflammatory,Respiration and mitochondria,ridge,5,0.475024836636
+wessels,1,inflammatory,Respiration and mitochondria,ensemble,5,0.480727225676
+wessels,1,inflammatory,Stress response,ridge,3,0.612968501488
+wessels,1,inflammatory,Stress response,ensemble,3,0.619001852275
+wessels,1,inflammatory,All hidden programs,ridge,30,0.491450640496
+wessels,1,inflammatory,All hidden programs,ensemble,30,0.495055979597
+wessels,2,inflammatory,Cell cycle and DNA repair,ridge,7,0.468522458795
+wessels,2,inflammatory,Cell cycle and DNA repair,ensemble,7,0.468097000327
+wessels,2,inflammatory,Degradation,ridge,2,0.353015668097
+wessels,2,inflammatory,Degradation,ensemble,2,0.353031910352
+wessels,2,inflammatory,Metabolism,ridge,6,0.522851519977
+wessels,2,inflammatory,Metabolism,ensemble,6,0.523634533085
+wessels,2,inflammatory,RNA and translation,ridge,7,0.456545126052
+wessels,2,inflammatory,RNA and translation,ensemble,7,0.457030572616
+wessels,2,inflammatory,Respiration and mitochondria,ridge,5,0.471961503551
+wessels,2,inflammatory,Respiration and mitochondria,ensemble,5,0.473173828
+wessels,2,inflammatory,Stress response,ridge,3,0.585516367251
+wessels,2,inflammatory,Stress response,ensemble,3,0.593254092135
+wessels,2,inflammatory,All hidden programs,ridge,30,0.481165672317
+wessels,2,inflammatory,All hidden programs,ensemble,30,0.482313181541
+wessels,3,inflammatory,Cell cycle and DNA repair,ridge,7,0.490606175125
+wessels,3,inflammatory,Cell cycle and DNA repair,ensemble,7,0.493450385799
+wessels,3,inflammatory,Degradation,ridge,2,0.342363847918
+wessels,3,inflammatory,Degradation,ensemble,2,0.343478420957
+wessels,3,inflammatory,Metabolism,ridge,6,0.516499467163
+wessels,3,inflammatory,Metabolism,ensemble,6,0.516523361784
+wessels,3,inflammatory,RNA and translation,ridge,7,0.460257620476
+wessels,3,inflammatory,RNA and translation,ensemble,7,0.461655006561
+wessels,3,inflammatory,Respiration and mitochondria,ridge,5,0.490178466916
+wessels,3,inflammatory,Respiration and mitochondria,ensemble,5,0.491500326182
+wessels,3,inflammatory,Stress response,ridge,3,0.577128010604
+wessels,3,inflammatory,Stress response,ensemble,3,0.583989210623
+wessels,3,inflammatory,All hidden programs,ridge,30,0.487401581147
+wessels,3,inflammatory,All hidden programs,ensemble,30,0.489376800731
+wessels,4,inflammatory,Cell cycle and DNA repair,ridge,7,0.523702841384
+wessels,4,inflammatory,Cell cycle and DNA repair,ensemble,7,0.524960632683
+wessels,4,inflammatory,Degradation,ridge,2,0.349377850285
+wessels,4,inflammatory,Degradation,ensemble,2,0.349447668319
+wessels,4,inflammatory,Metabolism,ridge,6,0.525696829715
+wessels,4,inflammatory,Metabolism,ensemble,6,0.525232376989
+wessels,4,inflammatory,RNA and translation,ridge,7,0.476342140315
+wessels,4,inflammatory,RNA and translation,ensemble,7,0.477957880111
+wessels,4,inflammatory,Respiration and mitochondria,ridge,5,0.497591549427
+wessels,4,inflammatory,Respiration and mitochondria,ensemble,5,0.498128412435
+wessels,4,inflammatory,Stress response,ridge,3,0.59077557116
+wessels,4,inflammatory,Stress response,ensemble,3,0.608888686112
+wessels,4,inflammatory,All hidden programs,ridge,30,0.503784533712
+wessels,4,inflammatory,All hidden programs,ensemble,30,0.506267576955
+wessels,5,inflammatory,Cell cycle and DNA repair,ridge,7,0.48724177658
+wessels,5,inflammatory,Cell cycle and DNA repair,ensemble,7,0.489414060403
+wessels,5,inflammatory,Degradation,ridge,2,0.339157054933
+wessels,5,inflammatory,Degradation,ensemble,2,0.338964053562
+wessels,5,inflammatory,Metabolism,ridge,6,0.518354020705
+wessels,5,inflammatory,Metabolism,ensemble,6,0.518740774569
+wessels,5,inflammatory,RNA and translation,ridge,7,0.463453428035
+wessels,5,inflammatory,RNA and translation,ensemble,7,0.465085925842
+wessels,5,inflammatory,Respiration and mitochondria,ridge,5,0.481645386967
+wessels,5,inflammatory,Respiration and mitochondria,ensemble,5,0.481257173945
+wessels,5,inflammatory,Stress response,ridge,3,0.582156321445
+wessels,5,inflammatory,Stress response,ensemble,3,0.593331402207
+wessels,5,inflammatory,All hidden programs,ridge,30,0.486600018852
+wessels,5,inflammatory,All hidden programs,ensemble,30,0.488605091153

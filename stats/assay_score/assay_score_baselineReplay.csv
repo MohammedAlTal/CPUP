@@ -1,0 +1,9 @@
+assay,model,max_native_error,matched_scores,n_pairs,dataset
+none,ridge,0,6240,104,norman
+none,ensemble,0,6240,104,norman
+original,ridge,0,6240,104,norman
+original,ensemble,0,6240,104,norman
+none,ridge,0,8160,136,wessels
+none,ensemble,0,8160,136,wessels
+original,ridge,0,8160,136,wessels
+original,ensemble,0,8160,136,wessels

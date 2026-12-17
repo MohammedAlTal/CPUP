@@ -1,0 +1,15 @@
+# Which Norman pairs contribute most to uncertainty in the two repair-related scores?
+
+Use the archived Wessels → Norman per-pair errors for homologous recombination / Fanconi repair and DNA replication fork. The primary comparison uses the original glycolysis + G1/S measurement at the full local training budget of 83–84 doubles per fold. Keep the 104 held-out development pairs, five folds, 40 nested training draws, two cell orientations and all fitted predictions fixed. Average the 40 training draws within a pair before attributing evaluation uncertainty. Retain the twelve budgets and the secondary E2F + G2/M assay as sensitivity checks. Use the other five cell-cycle scores only to connect these results to the previously measured seven-program group. Exclude Joung and the historical Norman 27. [Program-level analysis](model_plans_normanCycleRecoveryResults.md)
+
+## Pair rankings
+
+For each held-out pair and program, the signed recovery margin is 0.1 times frozen-source error plus 0.9 times full-budget local-only error minus adapted error at the budget being evaluated. The three terms come from the same pair. A positive margin favors 90% recovery. Retain the component errors and raw-addition error to aid interpretation.
+
+The earlier uncertainty analysis resampled whole evaluation pairs within their original folds. For this same design, use the exact empirical-bootstrap variance to rank pairs without Monte Carlo variation. Let N be 104 and d be a pair's margin minus the mean margin in its own fold. This pair contributes d²/N² to the variance of the program's mean margin. Report its percentage of the sum over all 104 pairs and its signed d. A pair can contribute large uncertainty from either side of its fold average.
+
+For comparison with the previous group breakdown, center the seven-program mean margin within the same fold to obtain h. The pair's contribution through that program to the group's variance is d × h / (7N²). Report this signed allocation separately from the nonnegative variance shares within each individual program. The exact allocation across pairs and all seven programs must reconstruct the exact group variance. Check the intact analytic results against the previous 4,000-replicate fold-stratified bootstrap.
+
+## Sensitivity and figure
+
+Omit each held-out pair from scoring in turn while preserving the original fold weights, recentering that fold on its remaining pairs. Recompute the mean margin and its stratified standard error. This tests evaluation influence with all trained models fixed. Compare the make-up of the top five at full budget with 56 and 64 local labels and with the secondary measured panel. Summarize whether the same pairs dominate both programs, and give the cumulative share for each program's top five. The main heatmap shows the union of the five highest variance shares per program, retaining ties. The complete table retains all pairs. Interpret the rankings as retrospective influences on prediction uncertainty in these screens.

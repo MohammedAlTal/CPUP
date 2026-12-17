@@ -1,0 +1,166 @@
+seed,method,label,coverage_scope,n_programs,n_pairs,standardized_mae,native_mae
+1,cpup_calibrated_sum,CPUP calibrated sum,complete_markers,32,62,0.352585761187,0.0211299946566
+1,cpup_calibrated_sum,CPUP calibrated sum,variable_programs,31,62,0.363959495419,0.0218116073875
+1,cpup_calibrated_sum,CPUP calibrated sum,all_markers_variable,26,62,0.373428836756,0.0229800038037
+1,cpup_ridge,CPUP program ridge,complete_markers,32,62,0.351273645156,0.0210513222355
+1,cpup_ridge,CPUP program ridge,variable_programs,31,62,0.362605053064,0.0217303971463
+1,cpup_ridge,CPUP program ridge,all_markers_variable,26,62,0.374542232359,0.0230195915905
+1,additive_model,Addition,complete_markers,32,62,0.418026271196,0.0252522635973
+1,additive_model,Addition,variable_programs,31,62,0.431510989621,0.0260668527456
+1,additive_model,Addition,all_markers_variable,26,62,0.442060507727,0.0274580408172
+1,gears,GEARS,complete_markers,32,62,0.681324927578,0.0409078728643
+1,gears,GEARS,variable_programs,31,62,0.703303151048,0.0422274816664
+1,gears,GEARS,all_markers_variable,26,62,0.745393119817,0.0456901193575
+1,scgpt,scGPT,complete_markers,32,62,0.70457684913,0.0425668294938
+1,scgpt,scGPT,variable_programs,31,62,0.722614754573,0.0437054340253
+1,scgpt,scGPT,all_markers_variable,26,62,0.762653239689,0.0471640306458
+1,scfoundation,scFoundation,complete_markers,32,62,1.62793828486,0.0895457036229
+1,scfoundation,scFoundation,variable_programs,31,62,1.68045242308,0.0924342747075
+1,scfoundation,scFoundation,all_markers_variable,26,62,1.65642665271,0.0928506118723
+1,scbert,scBERT,complete_markers,32,62,0.611112515577,0.036909792192
+1,scbert,scBERT,variable_programs,31,62,0.630825822532,0.0381004306498
+1,scbert,scBERT,all_markers_variable,26,62,0.667322157741,0.0411866203955
+1,geneformer,Geneformer,complete_markers,32,62,0.468619857239,0.0281408303402
+1,geneformer,Geneformer,variable_programs,31,62,0.483736626827,0.0290485990609
+1,geneformer,Geneformer,all_markers_variable,26,62,0.500187616512,0.0308061038758
+1,uce,UCE,complete_markers,32,62,0.611121572081,0.0369105154063
+1,uce,UCE,variable_programs,31,62,0.63083517118,0.0381011771936
+1,uce,UCE,all_markers_variable,26,62,0.667338714715,0.0411877810309
+1,cpa,CPA,complete_markers,32,62,4.25592723159,0.242699491915
+1,cpa,CPA,variable_programs,31,62,4.39100538429,0.250418016657
+1,cpa,CPA,all_markers_variable,26,62,4.49273476977,0.261440591209
+1,no_change,No change,complete_markers,32,62,0.982816500492,0.0606906721469
+1,no_change,No change,variable_programs,31,62,1.01452025857,0.0626484357645
+1,no_change,No change,all_markers_variable,26,62,1.0517427768,0.0668023352983
+2,cpup_calibrated_sum,CPUP calibrated sum,complete_markers,32,62,0.341915034643,0.0204042037851
+2,cpup_calibrated_sum,CPUP calibrated sum,variable_programs,31,62,0.352944551889,0.0210624039072
+2,cpup_calibrated_sum,CPUP calibrated sum,all_markers_variable,26,62,0.360673550492,0.0221056185128
+2,cpup_ridge,CPUP program ridge,complete_markers,32,62,0.345565035945,0.0205446319998
+2,cpup_ridge,CPUP program ridge,variable_programs,31,62,0.356712295169,0.0212073620644
+2,cpup_ridge,CPUP program ridge,all_markers_variable,26,62,0.363086796794,0.022174500089
+2,additive_model,Addition,complete_markers,32,62,0.389246221016,0.0234367954834
+2,additive_model,Addition,variable_programs,31,62,0.401802550726,0.0241928211441
+2,additive_model,Addition,all_markers_variable,26,62,0.41273541646,0.0255284439708
+2,gears,GEARS,complete_markers,32,62,0.606109822259,0.0349490710875
+2,gears,GEARS,variable_programs,31,62,0.62566175201,0.0360764604775
+2,gears,GEARS,all_markers_variable,26,62,0.633977219325,0.0374140363196
+2,scgpt,scGPT,complete_markers,32,62,0.569305764382,0.0336686368094
+2,scgpt,scGPT,variable_programs,31,62,0.586498052286,0.0346961011591
+2,scgpt,scGPT,all_markers_variable,26,62,0.616165845643,0.037212413624
+2,scfoundation,scFoundation,complete_markers,32,62,1.84031911472,0.0991146243312
+2,scfoundation,scFoundation,variable_programs,31,62,1.89968424745,0.102311870277
+2,scfoundation,scFoundation,all_markers_variable,26,62,1.84421258912,0.100947452342
+2,scbert,scBERT,complete_markers,32,62,0.582050355979,0.0348332010345
+2,scbert,scBERT,variable_programs,31,62,0.600826173914,0.0359568526807
+2,scbert,scBERT,all_markers_variable,26,62,0.625950535047,0.0383506753499
+2,geneformer,Geneformer,complete_markers,32,62,0.457540922144,0.0273444086702
+2,geneformer,Geneformer,variable_programs,31,62,0.472300306729,0.0282264863693
+2,geneformer,Geneformer,all_markers_variable,26,62,0.488146580883,0.0299056214294
+2,uce,UCE,complete_markers,32,62,0.582113559354,0.034838154101
+2,uce,UCE,variable_programs,31,62,0.600891416108,0.0359619655236
+2,uce,UCE,all_markers_variable,26,62,0.626014207595,0.0383560656207
+2,cpa,CPA,complete_markers,32,62,4.34102505504,0.246210779702
+2,cpa,CPA,variable_programs,31,62,4.47846306053,0.254023309879
+2,cpa,CPA,all_markers_variable,26,62,4.56261965092,0.2640196311
+2,no_change,No change,complete_markers,32,62,0.937782037749,0.0575232214789
+2,no_change,No change,variable_programs,31,62,0.968033071225,0.0593788092685
+2,no_change,No change,all_markers_variable,26,62,0.997606599586,0.0629684771687
+3,cpup_calibrated_sum,CPUP calibrated sum,complete_markers,32,62,0.361828491289,0.0216473310258
+3,cpup_calibrated_sum,CPUP calibrated sum,variable_programs,31,62,0.373500378105,0.0223456320267
+3,cpup_calibrated_sum,CPUP calibrated sum,all_markers_variable,26,62,0.386419817235,0.0236974911219
+3,cpup_ridge,CPUP program ridge,complete_markers,32,62,0.353554272281,0.0210225388435
+3,cpup_ridge,CPUP program ridge,variable_programs,31,62,0.364959248806,0.0217006852578
+3,cpup_ridge,CPUP program ridge,all_markers_variable,26,62,0.377170353605,0.022975225655
+3,additive_model,Addition,complete_markers,32,62,0.416457848479,0.0250658144105
+3,additive_model,Addition,variable_programs,31,62,0.429891972623,0.0258743890689
+3,additive_model,Addition,all_markers_variable,26,62,0.445906118621,0.0275173637606
+3,gears,GEARS,complete_markers,32,62,0.649817487738,0.0382433089829
+3,gears,GEARS,variable_programs,31,62,0.670779342181,0.0394769641114
+3,gears,GEARS,all_markers_variable,26,62,0.693628434115,0.0417613412086
+3,scgpt,scGPT,complete_markers,32,62,0.60546518914,0.0363787785868
+3,scgpt,scGPT,variable_programs,31,62,0.62479471605,0.0375422071623
+3,scgpt,scGPT,all_markers_variable,26,62,0.662398698708,0.0406344200182
+3,scfoundation,scFoundation,complete_markers,32,62,1.73903732723,0.0951957486985
+3,scfoundation,scFoundation,variable_programs,31,62,1.79513530553,0.0982665793017
+3,scfoundation,scFoundation,all_markers_variable,26,62,1.75231761349,0.0977621973969
+3,scbert,scBERT,complete_markers,32,62,0.597396998758,0.0360092691002
+3,scbert,scBERT,variable_programs,31,62,0.616667869685,0.037170858426
+3,scbert,scBERT,all_markers_variable,26,62,0.647989084963,0.0399556624479
+3,geneformer,Geneformer,complete_markers,32,62,0.494454556163,0.0298607886454
+3,geneformer,Geneformer,variable_programs,31,62,0.510404703136,0.030824039892
+3,geneformer,Geneformer,all_markers_variable,26,62,0.52923955112,0.0327857447403
+3,uce,UCE,complete_markers,32,62,0.597290073486,0.0360033655069
+3,uce,UCE,variable_programs,31,62,0.616557495211,0.0371647643942
+3,uce,UCE,all_markers_variable,26,62,0.647856973711,0.039948370941
+3,cpa,CPA,complete_markers,32,62,4.09927855311,0.233023490134
+3,cpa,CPA,variable_programs,31,62,4.22913087143,0.240421253227
+3,cpa,CPA,all_markers_variable,26,62,4.32789797066,0.250929744661
+3,no_change,No change,complete_markers,32,62,0.909438817879,0.0560807225554
+3,no_change,No change,variable_programs,31,62,0.93877555394,0.0578897781217
+3,no_change,No change,all_markers_variable,26,62,0.973941667496,0.0617540454196
+4,cpup_calibrated_sum,CPUP calibrated sum,complete_markers,32,62,0.356165754143,0.0212193555044
+4,cpup_calibrated_sum,CPUP calibrated sum,variable_programs,31,62,0.367654972018,0.0219038508433
+4,cpup_calibrated_sum,CPUP calibrated sum,all_markers_variable,26,62,0.376681590063,0.0230323167921
+4,cpup_ridge,CPUP program ridge,complete_markers,32,62,0.343831249217,0.0204206972345
+4,cpup_ridge,CPUP program ridge,variable_programs,31,62,0.354922579836,0.0210794294034
+4,cpup_ridge,CPUP program ridge,all_markers_variable,26,62,0.365357637917,0.0222422016174
+4,additive_model,Addition,complete_markers,32,62,0.365679544655,0.0218271796649
+4,additive_model,Addition,variable_programs,31,62,0.377475658999,0.0225312822347
+4,additive_model,Addition,all_markers_variable,26,62,0.388952002735,0.0238084646686
+4,gears,GEARS,complete_markers,32,62,0.58718817858,0.0339921865016
+4,gears,GEARS,variable_programs,31,62,0.606129732728,0.0350887086468
+4,gears,GEARS,all_markers_variable,26,62,0.626232949824,0.0370135275805
+4,scgpt,scGPT,complete_markers,32,62,0.671996529158,0.0405353076141
+4,scgpt,scGPT,variable_programs,31,62,0.690527246975,0.0416855687035
+4,scgpt,scGPT,all_markers_variable,26,62,0.734746565656,0.0452733050904
+4,scfoundation,scFoundation,complete_markers,32,62,1.47470906254,0.0812200781481
+4,scfoundation,scFoundation,variable_programs,31,62,1.52228032262,0.083840080669
+4,scfoundation,scFoundation,all_markers_variable,26,62,1.50741301653,0.0845824970065
+4,scbert,scBERT,complete_markers,32,62,0.587941717681,0.0354135590366
+4,scbert,scBERT,variable_programs,31,62,0.606907579542,0.0365559319088
+4,scbert,scBERT,all_markers_variable,26,62,0.635035158743,0.039156647971
+4,geneformer,Geneformer,complete_markers,32,62,0.657383365717,0.0399528284773
+4,geneformer,Geneformer,variable_programs,31,62,0.67858928074,0.0412416293959
+4,geneformer,Geneformer,all_markers_variable,26,62,0.710078160097,0.0442222590097
+4,uce,UCE,complete_markers,32,62,0.588051823699,0.0354201784209
+4,uce,UCE,variable_programs,31,62,0.607021237366,0.0365627648216
+4,uce,UCE,all_markers_variable,26,62,0.635161316079,0.0391643270174
+4,cpa,CPA,complete_markers,32,62,4.01188770615,0.229197938532
+4,cpa,CPA,variable_programs,31,62,4.13944455431,0.236498476206
+4,cpa,CPA,all_markers_variable,26,62,4.2366800765,0.247038377025
+4,no_change,No change,complete_markers,32,62,0.92764743164,0.0572475469384
+4,no_change,No change,variable_programs,31,62,0.957571542338,0.0590942420009
+4,no_change,No change,all_markers_variable,26,62,0.990229242256,0.0628839856284
+5,cpup_calibrated_sum,CPUP calibrated sum,complete_markers,32,62,0.381276921252,0.0228569298744
+5,cpup_calibrated_sum,CPUP calibrated sum,variable_programs,31,62,0.393576176776,0.0235942501929
+5,cpup_calibrated_sum,CPUP calibrated sum,all_markers_variable,26,62,0.404163370883,0.0248765793895
+5,cpup_ridge,CPUP program ridge,complete_markers,32,62,0.370001120315,0.0221490042296
+5,cpup_ridge,CPUP program ridge,variable_programs,31,62,0.381936640326,0.022863488237
+5,cpup_ridge,CPUP program ridge,all_markers_variable,26,62,0.39348914815,0.0241654705937
+5,additive_model,Addition,complete_markers,32,62,0.432094618551,0.0262027239881
+5,additive_model,Addition,variable_programs,31,62,0.446033154634,0.027047973149
+5,additive_model,Addition,all_markers_variable,26,62,0.4583187256,0.0285750046622
+5,gears,GEARS,complete_markers,32,62,0.672809344267,0.0399875242423
+5,gears,GEARS,variable_programs,31,62,0.694512871502,0.0412774443792
+5,gears,GEARS,all_markers_variable,26,62,0.714887220876,0.043556123541
+5,scgpt,scGPT,complete_markers,32,62,0.749507184687,0.0456791066794
+5,scgpt,scGPT,variable_programs,31,62,0.771908788385,0.0470638238786
+5,scgpt,scGPT,all_markers_variable,26,62,0.817058362951,0.0509498380798
+5,scfoundation,scFoundation,complete_markers,32,62,1.87745111255,0.102238982786
+5,scfoundation,scFoundation,variable_programs,31,62,1.93801405166,0.105537014489
+5,scfoundation,scFoundation,all_markers_variable,26,62,1.89732088516,0.105163185377
+5,scbert,scBERT,complete_markers,32,62,0.61682946383,0.0373032914103
+5,scbert,scBERT,variable_programs,31,62,0.63672718847,0.0385066233913
+5,scbert,scBERT,all_markers_variable,26,62,0.668795378264,0.0413927759517
+5,geneformer,Geneformer,complete_markers,32,62,0.548465897683,0.0329979823935
+5,geneformer,Geneformer,variable_programs,31,62,0.566158345996,0.0340624334385
+5,geneformer,Geneformer,all_markers_variable,26,62,0.582920877337,0.0360071977245
+5,uce,UCE,complete_markers,32,62,0.61704478594,0.0373169673335
+5,uce,UCE,variable_programs,31,62,0.636949456454,0.0385207404733
+5,uce,UCE,all_markers_variable,26,62,0.669040562965,0.0414086165009
+5,cpa,CPA,complete_markers,32,62,3.73069900516,0.213361765289
+5,cpa,CPA,variable_programs,31,62,3.84949045822,0.220166719072
+5,cpa,CPA,all_markers_variable,26,62,3.94133907493,0.230084572246
+5,no_change,No change,complete_markers,32,62,0.909508240562,0.0561748487322
+5,no_change,No change,variable_programs,31,62,0.938847216064,0.0579869406268
+5,no_change,No change,all_markers_variable,26,62,0.972706121313,0.0618038435477

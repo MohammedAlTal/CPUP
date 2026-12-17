@@ -1,0 +1,49 @@
+model,comparison,endpoint_group,absolute_gain,ci_low,ci_high,dataset
+ridge,real_vs_none,Cell cycle and DNA repair,0.00318616947673,-0.00202809407351,0.00852982069609,norman
+ridge,real_vs_none,Degradation,-5.58195141182e-05,-0.00309860188225,0.00294288860986,norman
+ridge,real_vs_none,Metabolism,-0.00124787500878,-0.00754698547988,0.00491528785042,norman
+ridge,real_vs_none,RNA and translation,-0.00375423870357,-0.00846962851556,0.00117420201017,norman
+ridge,real_vs_none,Respiration and mitochondria,-0.00303675286336,-0.00695945278156,0.000937284972959,norman
+ridge,real_vs_none,Stress response,0.00149603806137,-0.00293593823592,0.00595918949842,norman
+ridge,real_vs_rewired,Cell cycle and DNA repair,0.00385827276483,0.000905709410254,0.00683070206845,norman
+ridge,real_vs_rewired,Degradation,0.00273562172272,-0.00155775615973,0.00686522183309,norman
+ridge,real_vs_rewired,Metabolism,-0.00122748477687,-0.00500064154294,0.00265172889012,norman
+ridge,real_vs_rewired,RNA and translation,-0.000432092580496,-0.00343986495429,0.00275918768409,norman
+ridge,real_vs_rewired,Respiration and mitochondria,-0.000348897587933,-0.00298002536691,0.00250127684387,norman
+ridge,real_vs_rewired,Stress response,-0.00168231554556,-0.00564751527476,0.00204617244167,norman
+ensemble,real_vs_none,Cell cycle and DNA repair,0.000206869814384,-0.00343822127798,0.00382249204778,norman
+ensemble,real_vs_none,Degradation,0.00085050907659,-0.00184465006842,0.00352535417817,norman
+ensemble,real_vs_none,Metabolism,-0.00191380483682,-0.00580816065689,0.00203824867549,norman
+ensemble,real_vs_none,RNA and translation,-0.00319408777241,-0.00691083465722,0.000667467380173,norman
+ensemble,real_vs_none,Respiration and mitochondria,-0.00384692118289,-0.00662093361758,-0.00106582688935,norman
+ensemble,real_vs_none,Stress response,-0.000405218964764,-0.00361085479238,0.00267536586727,norman
+ensemble,real_vs_rewired,Cell cycle and DNA repair,0.00266544028827,0.000687753464263,0.0047875858335,norman
+ensemble,real_vs_rewired,Degradation,0.00295115954489,-0.000599684961199,0.00646152341214,norman
+ensemble,real_vs_rewired,Metabolism,-0.000936696874199,-0.00332321247229,0.00158540854817,norman
+ensemble,real_vs_rewired,RNA and translation,-0.000368416148358,-0.00267589555663,0.00205317468987,norman
+ensemble,real_vs_rewired,Respiration and mitochondria,-0.00147802941154,-0.0038084504783,0.000871223176309,norman
+ensemble,real_vs_rewired,Stress response,-0.00226396218556,-0.00486312987341,0.000243901880742,norman
+ridge,real_vs_none,Cell cycle and DNA repair,0.00172600303559,-0.00163153619127,0.00491230360218,wessels
+ridge,real_vs_none,Degradation,-0.00770841061346,-0.0149773790604,-0.000654359417251,wessels
+ridge,real_vs_none,Metabolism,0.000729310170059,-0.00258725725474,0.0040612810532,wessels
+ridge,real_vs_none,RNA and translation,0.00067436984778,-0.00236585897367,0.00385541696371,wessels
+ridge,real_vs_none,Respiration and mitochondria,0.000964915481627,-0.00106268422997,0.00295164561058,wessels
+ridge,real_vs_none,Stress response,0.00112102316488,-0.00131122990182,0.00367334311639,wessels
+ridge,real_vs_rewired,Cell cycle and DNA repair,0.000106778955313,-0.000826068090581,0.000989427577451,wessels
+ridge,real_vs_rewired,Degradation,-0.00282600731245,-0.00516585127936,-0.000514733960274,wessels
+ridge,real_vs_rewired,Metabolism,0.000130534137461,-0.00133626476242,0.00147866811589,wessels
+ridge,real_vs_rewired,RNA and translation,-0.000819083163754,-0.00246120623704,0.000840477113889,wessels
+ridge,real_vs_rewired,Respiration and mitochondria,0.000278384217746,-0.00138640481228,0.0019622127788,wessels
+ridge,real_vs_rewired,Stress response,-1.29621187912e-05,-0.00146797078146,0.00140418098624,wessels
+ensemble,real_vs_none,Cell cycle and DNA repair,0.00212147428875,-0.0011613170676,0.00522787058368,wessels
+ensemble,real_vs_none,Degradation,-0.00770841061346,-0.0149773790604,-0.000654359417251,wessels
+ensemble,real_vs_none,Metabolism,0.000499172420227,-0.00283747741001,0.00378612482295,wessels
+ensemble,real_vs_none,RNA and translation,0.000708472781229,-0.00237434034865,0.00389302937695,wessels
+ensemble,real_vs_none,Respiration and mitochondria,0.0016085225476,-0.000475438943489,0.00373191769722,wessels
+ensemble,real_vs_none,Stress response,0.00125645090912,-0.00119815957318,0.00382316936045,wessels
+ensemble,real_vs_rewired,Cell cycle and DNA repair,2.25751401646e-05,-0.000879990843313,0.000871479113664,wessels
+ensemble,real_vs_rewired,Degradation,-0.00282600731245,-0.00516585127936,-0.000514733960274,wessels
+ensemble,real_vs_rewired,Metabolism,-0.000156302772449,-0.00163077197285,0.00125069410984,wessels
+ensemble,real_vs_rewired,RNA and translation,-0.000915974806114,-0.00259011281569,0.000762715246092,wessels
+ensemble,real_vs_rewired,Respiration and mitochondria,0.000339957996629,-0.0012712844082,0.00195154321691,wessels
+ensemble,real_vs_rewired,Stress response,0.000154259705197,-0.00121753424499,0.0015172334986,wessels

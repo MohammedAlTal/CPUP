@@ -1,0 +1,28 @@
+{
+  "dataset": "wessels",
+  "n_pairs": 86,
+  "n_double_cells": 20592,
+  "n_controls": 141,
+  "permitted_rna_rows": 20733,
+  "max_native_replay_error": {
+    "original_guide": 0.0,
+    "both_mixed": 0.0,
+    "hidden_guide": 4.884981308350689e-15,
+    "hidden_mixed": 3.3306690738754696e-15
+  },
+  "inputs_sha256": {
+    "results/rotation_inputs/assay-markers.csv": "3817127055e8db6565d444c7299d7ff804a509c5767a7e3cf13ee1af564cf426",
+    "results/cross_panel_inputs/marker-design.csv": "adadc23b05c2138f78b10ce56623b63137da8f44f0719d0f8571ca395217e5b7",
+    "results/cross_panel_inputs/wessels.npz": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+    "results/rotation_inputs/wessels.npz": "cf0c9440717f8257e5782da825c6da470873a6429d92536ef5b26e28a8af1d58",
+    "results/wessels_freeze/pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "results/cross_panel_inputs/wessels-partitions.csv": "b3ae069978c07841e69ac40cce7bd0176be0e66358a9a4e138b9df9973ef15c4",
+    "results/wessels_singles/control-roles.csv": "44db5f8130e8bbbf2f248b6212b560820014e199c47223926886bbebaa1808de"
+  },
+  "output_sha256": {
+    "assay-repeatability.csv": "ff820d7b95ff812c2d87108fb75226b3796e33c7bc2e19802faa65ea50dfb46c",
+    "cell-audit.csv": "ac5db4c97495e4094a170c5f29fc607dc8faee7f9a21b5891492e3de7957ccd2",
+    "fixed-truth-audit.csv": "749cfe3922162d94ef1a8d79091f4de9adb916abb2ee124379f891c1556c3371",
+    "wessels.npz": "1b1e52716f95abedbb09bbd4a9f39cedc01cfcae0f7dd798d5806d64dff4ba7f"
+  }
+}

@@ -1,0 +1,5 @@
+panel_id,pairs,spearman,mean_absolute_difference
+g1s_replication,86,0.55788480588707,0.445158932779204
+glycolytic_enzymes,86,0.571376008302278,0.12055962040469
+myeloid_phagocyte_signature,86,0.809009858955611,0.131489608225775
+cytosolic_ribosomal_proteins,86,0.703514316713052,0.0810638253010218

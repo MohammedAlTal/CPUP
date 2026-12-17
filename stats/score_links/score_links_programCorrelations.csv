@@ -1,0 +1,11 @@
+panel_a,role_a,panel_b,role_b,comparison,n_targets,spearman
+g1s_replication,primary,cytokine_components,exploratory,exploratory,105,-0.122309765705992
+g1s_replication,primary,mhci_loading,primary,primary,105,-0.162823968484346
+g1s_replication,primary,glycolytic_enzymes,primary,primary,105,0.538274932614555
+g1s_replication,primary,erythroid_output,primary,primary,105,-0.0495438523740411
+cytokine_components,exploratory,mhci_loading,primary,exploratory,105,0.362751399543852
+cytokine_components,exploratory,glycolytic_enzymes,primary,exploratory,105,-0.216950031100974
+cytokine_components,exploratory,erythroid_output,primary,exploratory,105,0.0233257308729007
+mhci_loading,primary,glycolytic_enzymes,primary,primary,105,-0.289135392908978
+mhci_loading,primary,erythroid_output,primary,primary,105,-0.0426705370101597
+glycolytic_enzymes,primary,erythroid_output,primary,primary,105,-0.463850300642753

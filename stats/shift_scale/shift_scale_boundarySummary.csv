@@ -1,0 +1,7 @@
+role,null,n_pair_genes,n_negative,n_negative_pairs,n_negative_genes,lowest_negative_cpm
+primary,linear,77896,14,7,11,-4.2893823295146092
+primary,log,77896,0,0,0,
+sensitivity,linear,7072,1,1,1,-1.1633106147695695
+sensitivity,log,7072,0,0,0,
+all,linear,84032,15,8,12,-4.2893823295146092
+all,log,84032,0,0,0,

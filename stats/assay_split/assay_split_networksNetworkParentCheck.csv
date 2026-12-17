@@ -1,0 +1,30 @@
+program_a,program_b,label_a,label_b,seed,direction,supporting_full_splits,full_min_signed_rho,parents_checked,omissions_retaining_threshold,omissions_with_any_sign_flip,omissions_with_all_signs_flipped,weakest_signed_rho_after_omission,worst_omitted_parent,pairs_retained_at_worst,parents_losing_threshold
+glycolytic_enzymes,mitochondrial_ribosome,Glycolytic enzyme transcripts,Mitochondrial ribosome transcripts,4480,positive,10,0.612055905259789,70,70,0,0,0.55743281075028,CEBPE,95,
+mitochondrial_ribosome,ribosome_biogenesis_nucleolar,Mitochondrial ribosome transcripts,Ribosome biogenesis transcripts,4480,positive,10,0.587890750026672,70,70,0,0,0.532656774916013,CEBPE,95,
+purine_synthesis,ribosome_biogenesis_nucleolar,Purine synthesis transcripts,Ribosome biogenesis transcripts,4480,positive,10,0.550965539315054,70,70,0,0,0.475489921612542,CEBPE,95,
+ribosome_biogenesis_nucleolar,spliceosome_core,Ribosome biogenesis transcripts,Spliceosome component transcripts,4480,positive,10,0.5374479889043,70,70,0,0,0.462723964165733,CEBPE,95,
+pyrimidine_dntp_synthesis,ribosome_biogenesis_nucleolar,Pyrimidine and dNTP synthesis transcripts,Ribosome biogenesis transcripts,4480,positive,10,0.534588712258615,70,70,0,0,0.47803751399776,CEBPE,95,
+purine_synthesis,spliceosome_core,Purine synthesis transcripts,Spliceosome component transcripts,4480,positive,10,0.527632561613144,70,70,0,0,0.491166663478887,MAPK1,98,
+glycolytic_enzymes,spliceosome_core,Glycolytic enzyme transcripts,Spliceosome component transcripts,4480,positive,10,0.526128240691348,70,70,0,0,0.46469764837626,CEBPE,95,
+purine_synthesis,pyrimidine_dntp_synthesis,Purine synthesis transcripts,Pyrimidine and dNTP synthesis transcripts,4480,positive,10,0.517422383441801,70,70,0,0,0.419134938409854,CEBPE,95,
+glycolytic_enzymes,ribosome_biogenesis_nucleolar,Glycolytic enzyme transcripts,Ribosome biogenesis transcripts,4480,positive,10,0.511245065613998,70,70,0,0,0.442805151175812,CEBPE,95,
+mitochondrial_ribosome,proteasome_core,Mitochondrial ribosome transcripts,Proteasome subunit transcripts,4480,positive,10,0.505558519150752,70,70,0,0,0.415817469204927,CEBPE,95,
+mitochondrial_ribosome,oxphos_complex_V,Mitochondrial ribosome transcripts,ATP synthase subunits,4480,positive,10,0.489875173370319,70,70,0,0,0.439067749160134,CEBPE,95,
+glycolytic_enzymes,purine_synthesis,Glycolytic enzyme transcripts,Purine synthesis transcripts,4480,positive,10,0.489672463458871,70,70,0,0,0.423124300111982,CEBPE,95,
+glycolytic_enzymes,proteasome_core,Glycolytic enzyme transcripts,Proteasome subunit transcripts,4480,positive,10,0.487357302891284,70,70,0,0,0.39476483762598,CEBPE,95,
+glycolytic_enzymes,oxphos_complex_V,Glycolytic enzyme transcripts,ATP synthase subunits,4480,positive,10,0.479003520751094,70,70,0,0,0.427925531914894,CEBPE,95,
+mitochondrial_ribosome,spliceosome_core,Mitochondrial ribosome transcripts,Spliceosome component transcripts,4480,positive,10,0.464835164835165,70,70,0,0,0.378345464725644,CEBPE,95,
+oxphos_complex_III_IV_V,oxphos_complex_V,Respiratory complexes III/IV,ATP synthase subunits,4480,positive,10,0.459596713965646,70,70,0,0,0.404236423642364,MAP2K3,100,
+pyrimidine_dntp_synthesis,spliceosome_core,Pyrimidine and dNTP synthesis transcripts,Spliceosome component transcripts,4480,positive,10,0.459426010882322,70,70,0,0,0.39434490481523,CEBPE,95,
+oxphos_complex_V,proteasome_core,ATP synthase subunits,Proteasome subunit transcripts,4480,positive,10,0.449439880507842,70,70,0,0,0.398894176931691,CEBPE,95,
+lysosome_vatpase_tfeb,spliceosome_core,Lysosomal machinery,Spliceosome component transcripts,4480,negative,8,0.436541128774139,70,70,0,0,0.402015677491601,CEBPE,95,
+glycolytic_enzymes,pyrimidine_dntp_synthesis,Glycolytic enzyme transcripts,Pyrimidine and dNTP synthesis transcripts,4480,positive,9,0.433372452789929,70,70,0,0,0.373292273236282,CEBPE,95,
+oxphos_complex_I,oxphos_complex_III_IV_V,Complex I subunit transcripts,Respiratory complexes III/IV,4480,positive,10,0.431942814467086,70,70,0,0,0.381518151815182,MAP2K3,100,
+aminoacyl_trna_synthetases,serine_glycine_one_carbon,tRNA charging enzyme transcripts,Serine glycine and one-carbon transcripts,4480,positive,9,0.415694014723141,70,70,0,0,0.378354978354978,SAMD1,99,
+glycolytic_enzymes,oxphos_complex_I,Glycolytic enzyme transcripts,Complex I subunit transcripts,4480,positive,9,0.411490451296277,70,69,0,0,0.304675251959686,CEBPE,95,CEBPE
+glycolytic_enzymes,oxphos_complex_III_IV_V,Glycolytic enzyme transcripts,Respiratory complexes III/IV,4480,positive,9,0.396329883708525,70,69,0,0,0.346528555431131,CEBPE,95,CEBPE
+oxphos_complex_I,oxphos_complex_V,Complex I subunit transcripts,ATP synthase subunits,4480,positive,10,0.393491944948256,70,67,0,0,0.306312989921613,CEBPE,95,CEBPE|IKZF3|MAP2K3
+mitochondrial_ribosome,purine_synthesis,Mitochondrial ribosome transcripts,Purine synthesis transcripts,4480,positive,10,0.392179664995199,70,68,0,0,0.305669092945129,CEBPE,95,CEBPE|MAPK1
+mitochondrial_ribosome,oxphos_complex_III_IV_V,Mitochondrial ribosome transcripts,Respiratory complexes III/IV,4480,positive,10,0.384113944308119,70,65,0,0,0.316755319148936,CEBPE,95,CEBPE|IKZF3|MAP2K3|MAP2K6|PTPN12
+mitochondrial_ribosome,oxphos_complex_I,Mitochondrial ribosome transcripts,Complex I subunit transcripts,4480,positive,10,0.364920516376827,70,59,0,0,0.273516237402016,CEBPE,95,CDKN1A|CDKN1B|CDKN1C|CEBPE|ELMSAN1|IKZF3|MAP2K3|MAP2K6|PTPN12|TGFBR2|UBASH3B
+oxphos_complex_I,proteasome_core,Complex I subunit transcripts,Proteasome subunit transcripts,4480,positive,9,0.35813506881468,70,50,0,0,0.249552071668533,CEBPE,95,CDKN1A|CDKN1B|CDKN1C|CEBPE|ELMSAN1|HOXB9|IER5L|IGDCC3|IKZF3|KIF18B|KIF2C|KLF1|MAP2K3|MAP2K6|RUNX1T1|SET|SLC38A2|SPI1|TGFBR2|ZC3HAV1

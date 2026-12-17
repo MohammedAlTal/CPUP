@@ -1,0 +1,67 @@
+{
+  "release": "GSE133344 filtered",
+  "inputs": {
+    "features": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_genes.tsv.gz",
+      "bytes": 264791,
+      "sha256": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d"
+    },
+    "barcodes": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_barcodes.tsv.gz",
+      "bytes": 429928,
+      "sha256": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66"
+    },
+    "guides": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_cell_identities.csv.gz",
+      "bytes": 1956905,
+      "sha256": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4"
+    },
+    "matrix": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_matrix.mtx.gz",
+      "bytes": 1130430845,
+      "sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+    }
+  },
+  "matrix": {
+    "n_features": 33694,
+    "n_barcodes": 111668,
+    "n_entries": 362199631,
+    "total_umis": 1637823858
+  },
+  "candidate_source": "PROGRAMS_K562",
+  "candidate_programs": [
+    "P2",
+    "P5",
+    "P6",
+    "P7",
+    "P9",
+    "P11"
+  ],
+  "candidate_table_sha256": "d107d9442ad597fd922ecf4f1b73c6be4c071b0d5e350c0017087a44c0fa3467",
+  "guide_assigned": 111445,
+  "guide_pass_positive_library": 91168,
+  "controls": [
+    "NegCtrl0_NegCtrl0",
+    "NegCtrl10_NegCtrl0",
+    "NegCtrl11_NegCtrl0"
+  ],
+  "seed": 4480,
+  "pool_sizes": {
+    "S": 2425,
+    "D": 2425,
+    "T": 2425
+  },
+  "s_total_umis": 37451405,
+  "thresholds": {
+    "minimum_cpm": 1,
+    "minimum_percent_cells": 5,
+    "minimum_eligible_markers": 4
+  },
+  "chunk_size": 500000,
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "python": "3.13.9",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5",
+  "elapsed_seconds_through_counts_and_checksums": 21.87,
+  "process_peak_rss_mib": 549.36
+}

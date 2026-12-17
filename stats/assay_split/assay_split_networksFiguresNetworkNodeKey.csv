@@ -1,0 +1,33 @@
+program_id,endpoint_label,short_label,x,y,function,color
+aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,tRNA charging,-0.920814856526544,-0.39,RNA and translation,#B39BCC
+atf4_integrated_stress,Integrated stress response transcripts,Integrated stress,,,,
+cellcycle_G2M,G2/M phase markers,G2/M,0.920814856526544,-0.39,Cell cycle,#7BA380
+cellcycle_S,S-phase markers,S phase,,,,
+cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,Sterol synthesis,,,,
+chromosome_condensation_cohesion,Condensin and cohesin transcripts,Condensin/cohesin,0.7599342076785331,-0.65,Cell cycle,#7BA380
+cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,Cytosolic ribosome,,,,
+dna_replication_fork,DNA replication machinery transcripts,DNA replication,,,,
+fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,Lipid synthesis,,,,
+g1s_replication,G1/S replication markers,G1/S replication,,,,
+general_transcription_machinery,Pol II and initiation factors,Pol II initiation,,,,
+glycolytic_enzymes,Glycolytic enzyme transcripts,Glycolysis,0.9915139938498094,0.13,Metabolism,#D7A14E
+homologous_recombination_fanconi,DNA repair pathway transcripts,DNA repair,,,,
+kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,Kinetochore/checkpoint,,,,
+lysosome_vatpase_tfeb,Lysosomal machinery,Lysosome,-0.9915139938498094,0.13,Degradation,#DE987E
+mcm_prereplication_complex,Replication origin licensing,Origin licensing,,,,
+mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,Mito. biogenesis,,,,
+mitochondrial_ribosome,Mitochondrial ribosome transcripts,Mito. ribosome,-0.7599342076785331,0.65,RNA and translation,#B39BCC
+nrf2_antioxidant_targets,Glutathione and redox defense,Redox defense,,,,
+oxphos_complex_I,Complex I subunit transcripts,Complex I,-0.41460824883255754,0.91,Respiration,#65A8B8
+oxphos_complex_III_IV_V,Respiratory complexes III/IV,Complexes III/IV,0.41460824883255754,0.91,Respiration,#65A8B8
+oxphos_complex_V,ATP synthase subunits,ATP synthase,0.7599342076785331,0.65,Respiration,#65A8B8
+pentose_phosphate_nadph,Pentose phosphate enzymes,Pentose phosphate,,,,
+proteasome_core,Proteasome subunit transcripts,Proteasome,0.920814856526544,0.39,Degradation,#DE987E
+purine_synthesis,Purine synthesis transcripts,Purine synthesis,0.9915139938498094,-0.13,Metabolism,#D7A14E
+pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,Pyrimidine/dNTP,0.41460824883255754,-0.91,Metabolism,#D7A14E
+ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,Ribosome biogenesis,-0.7599342076785331,-0.65,RNA and translation,#B39BCC
+serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,Ser/Gly/one-carbon,-0.9915139938498094,-0.13,Metabolism,#D7A14E
+spliceosome_core,Spliceosome component transcripts,Spliceosome,-0.920814856526544,0.39,RNA and translation,#B39BCC
+tca_cycle,TCA cycle machinery,TCA cycle,,,,
+translation_initiation_elongation,Cytosolic translation factors,Translation factors,-0.41460824883255754,-0.91,RNA and translation,#B39BCC
+unfolded_protein_response,Unfolded protein response transcripts,Unfolded protein response,,,,

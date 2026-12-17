@@ -1,0 +1,24 @@
+{
+  "status": "candidate_feasibility_review",
+  "norman_matrix_sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120",
+  "norman_s_controls": {
+    "n_cells": 2425,
+    "barcode_sha256": "232342d2cf9896aa754fa7f306b1be189d2fd88b37e075e2faf16ffa4350a2d3"
+  },
+  "external_metadata": {
+    "dataset": "GSE220974",
+    "files_sha256": {
+      "GSE220974_K562_cell_metadata.csv.gz": "90cf4cafdd038c7fd563060e4b6cd7efb656b5b0fb047042e9e676bdc73da1bb",
+      "GSE220974_RNA_features.tsv.gz": "a26e098b001c1d23acf9a3f0dfe5ca77879d8a68198adbc6d62dd9414861ca64"
+    },
+    "retained_cells": 24661,
+    "non_targeting_cells": 3944,
+    "activation_single_targets": 17,
+    "matched_norman_targets": 9
+  },
+  "sha256": {
+    "candidate-control-coverage.csv": "33dca2636f14e14c4164be2c763bbd8b6ab8fbb3e9bd63ac71e11ed8ac228aa0",
+    "external-activation-targets.csv": "f44a7f3989d22bf02e4dc16d61afe1d70c7c1d756e7470b6db76e21ecfd7e4dc",
+    "external-marker-axis.csv": "04031542df1daaaccb375628938cad8d852b8cf97041774e63c49c2ecac211fe"
+  }
+}

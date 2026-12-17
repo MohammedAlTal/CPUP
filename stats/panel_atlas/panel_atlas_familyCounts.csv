@@ -1,0 +1,15 @@
+dataset,family,panels,reported_usable,no_recorded_control_flag,response_flags,gene_review_flags,usable_with_gene_review_flags,missing_lane_stat,conditions
+combosciplex,A_manual,43,27,27,2,0,0,43,31
+combosciplex,B_hallmark,50,22,22,0,0,0,50,31
+combosciplex,C_collectri,679,138,160,184,0,0,679,31
+combosciplex,D_nmf,10,10,10,0,0,0,10,31
+norman,A_manual,51,40,40,2,13,8,0,236
+norman,B_hallmark,50,22,22,2,0,0,0,236
+norman,C_collectri,632,115,121,122,0,0,0,236
+norman,D_nmf,10,10,10,0,0,0,0,236
+norman,E_coresponse,10,6,6,0,0,0,0,236
+wessels,A_manual,46,34,34,0,15,7,0,183
+wessels,B_hallmark,50,17,17,1,0,0,0,183
+wessels,C_collectri,706,85,86,166,0,0,0,183
+wessels,D_nmf,10,10,10,0,0,0,0,183
+wessels,E_coresponse,12,4,4,0,0,0,0,183

@@ -1,0 +1,31 @@
+{
+  "followup_design_commit": "9ea024b87d7fdff4604ca2d5bda82aa8b54c4f0a",
+  "replication_commit": "5896032672cbcec532221a2e2ab8343517c21610",
+  "measurement_input_sha256": {
+    "data/h5ad/WesselsSatija2023.h5ad": "5da0485aed81b23bda57b4a7b4510a394682d54911416db89b4846ff6dd34732",
+    "GSE213957_THP1-CaRPool-seq_and_GSE213957_HEX293FTstabRNA.tar.gz": "0e13c092c8128cd71406ce24c6d92a662651125cbbd886fd5af038eec86c199f",
+    "mkd/project/planning/external/wessels-rank-link-protocol.md": "179bdb837b6a2a10bdd257a5dcca65708dcdc2dc7628a3a5ec90c9057544ca4d",
+    "results/shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+    "results/shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "results/wessels_freeze/pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "results/wessels_singles/control-roles.csv": "44db5f8130e8bbbf2f248b6212b560820014e199c47223926886bbebaa1808de"
+  },
+  "replication_input_sha256": {
+    "measurement-manifest.json": "47a0c87d717672d9a32a41d7d2e78f590809b05c8041049292b416f0789c9f3d",
+    "guide-order-residuals.csv.gz": "cc76d71da2c5b300933ef67790a7b418010d78e322b9fc247d124a80f6ee459b",
+    "pair-support.csv": "a541f31588d791e49967994d209d725caf254487f90517e28410ba798dc35971",
+    "evaluation-manifest.json": "9d4cda030446b686a93e0ed98fb4c4b45936348d958b1d95a2eb031fc0838ef5",
+    "pair-program-decisions.csv.gz": "c5ecc86cc1e573138cfa0d78b5b93c84c11cec5965f5e0eba15893fc9034b562"
+  },
+  "assignment": "Primary: first guide order with A and second with B. Swapped: first with B and second with A.",
+  "parent_half": "Independent cell partition of both singles and S/D controls for seed 4500.",
+  "physical_order": "First or reversed Wessels guide construct in the frozen lexical order. Zero denotes pooled.",
+  "weight": "Frozen marker weight. Native contributions sum to measured minus expected program response.",
+  "marker_rows": 3180,
+  "reconstructed_program_residuals": 80,
+  "output_sha256": {
+    "marker-contributions.csv": "200b10423684db9c36eb3b1d5588ef560cfd427233dadce0bf3d87ae87e30a03",
+    "program-views.csv": "dec370635e3b071a753d177620977d97edcd91305c08fe97d1603d0baca528aa",
+    "order-summary.csv": "c44b63e581da1ea501f8542842069b3d08d2647542a13ed5f5ace31e255ecd77"
+  }
+}

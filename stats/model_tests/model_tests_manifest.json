@@ -1,0 +1,26 @@
+{
+  "version": "norman-ensemble-test-v1",
+  "freeze_sha256": "59dd19b08bc8595091005f9ffaa73876b9d79fb48a24abe18e64a6185c4dbfa5",
+  "measurement_sha256": "8181b85ceb29172bae50c21f93c842ba59b9ddc96955f977660705f0602d1e0b",
+  "opened_utc": "2026-12-07T23:52:18.320678+00:00",
+  "completed_utc": "2026-12-07T23:53:02.602386+00:00",
+  "pairs": 27,
+  "programs": 4,
+  "model_count": 8,
+  "bootstrap_seed": 4482,
+  "bootstrap_draws": 2000,
+  "sha256": {
+    "figures/model-errors.png": "023ceedd7322960bd1fc3522e7bf12f29b32035d2f35e59da6b5ec1a7e7e59a7",
+    "figures/model-errors.svg": "4d354e0055c56468a2e5e4e7bdf4e871bc861a85cdc24869d45337dd2b582ad0",
+    "figures/pair-gains.png": "80e3e98a0dc0630403612f281654597c9954ddabb5e64d967264504623a6bb07",
+    "figures/pair-gains.svg": "ef0194a9a3f3658c36a2ba98fda8fd718e71e8ca1e24ea3cdf35e5be22f15f4a",
+    "figures/program-relationships.png": "20cbafd6dc68c4d6c8ba06e2b60808683c5a0b41f64adade0ee81bb07a992b6a",
+    "figures/program-relationships.svg": "38e5a19dc86649e218a2fe8432ed197e92f1eac3266e46715c78e1cab42d1e4e",
+    "model-metrics.csv": "b72d45c1a1bf4a398692e73a1eeb5c2df6479123bf47107653f9bd339e8eb79f",
+    "pair-errors.csv": "22177a6faaa3c5a817a866a51a182999e65064da3785069f49db07ffcd5c102e",
+    "paired-comparisons.csv": "bbd3ae6b51028bbda4a5e4ec7fec623868835d9523936d43f79244fc7b4dee5e",
+    "parent-sensitivity.csv": "6c96bdd14d09cad383524f72216b568f4f6d8b5d23475efee2bc20391de9b3de",
+    "predictions-and-outcomes.csv": "bdd976677496737ce52c3af210eac642c293ddda2cb64b0d4c44f60227e6ee76",
+    "program-relationships.csv": "b5d298f5cb109ae8ba5f6280eed94d6dff1d12708f28e860f5cc0e62b2c696e9"
+  }
+}

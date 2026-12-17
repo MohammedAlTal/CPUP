@@ -1,0 +1,61 @@
+{
+  "input_sha256": {
+    "v1_freeze/development-predictions.csv": "d1d1f951decf9fb7b15b3c2272cc085897feaa2b17048c3879f04553ab67c47f",
+    "variance_measurements/measurements.npz": "8dd815aed038876c3f16c0997bec415f55c8791dd493e5f91506b3f625984815"
+  },
+  "output_sha256": {
+    "accuracy.png": "89180a0c81e0278765350c3e477721992c6d1e2fff9b221c51766734f8f09635",
+    "accuracy.svg": "50118b44b8068e396e347983f78cc8105c0186f2a3a9ea454e0a8a9c0dcfb4fa",
+    "calibration.png": "fbe803b01364edc26af097604fc88be7b01da2cf0a12cb662a9fd28dffb4f365",
+    "calibration.svg": "f5cb126f2d1d7d9bdee57d2a8f5c8f228c0e7d863b78d54be746c622fb3731f9",
+    "contrasts.csv": "f3afdc99332f92e9c363dcc1deae5a29ff1ad343516d0388a7beafebbfd81794",
+    "example.png": "88ebbe78a07ab72f8936d0d8084846e218527fd4c44ac026a706b49297df5be0",
+    "example.svg": "198ea29145031ce5548b0fc561adca1a2adbf1a12038c166d0dcbbb2e36b4787",
+    "folds.csv": "28c1839eb81e2e7befe1879631d1440fc4bc1946cc6e6794d290d499d319e4e8",
+    "paired-differences.csv": "24050b86ec8559d115020c4c5447b8a36f6ba1db516dbf617a2f5857cc89cdd6",
+    "parent-influence.csv": "a8a689dc367a364606d6f74a08ca5441b5bd61b88acb94f10b9c5e2fd1b7f573",
+    "planned-depth.csv": "55ce5a2428af1b5ea1da9660923471f52de2850ca225f326e7bf622fbc5babf0",
+    "point-baselines.csv": "7d28d92f673225adf4018d1efd46a9533b909dc38586dc6f8339defa188aac28",
+    "predictions.csv": "1f20d7e5939229aed0221e76247a080fe626a61cddae4603ac29c5bd97822546",
+    "scores.csv": "1bf575e17e5250f97d2ea0a728b5465936693361e2c73d4103e7c10ecc0f8253",
+    "summary.csv": "61a360f9ddb23798c11a3acccdc53395d87cbb64bfdeaeb51112d13f5a721180",
+    "training-weights.csv": "01bdec7a4371a7c221384816e6ce98c053cbdd3efa20e330191eadc5a29b4ce0"
+  },
+  "rows": {
+    "predictions": 416,
+    "folds": 20,
+    "training-weights": 1664,
+    "scores": 832,
+    "summary": 26,
+    "point-baselines": 4,
+    "planned-depth": 3,
+    "contrasts": 40,
+    "parent-influence": 70,
+    "paired-differences": 104
+  },
+  "cohort": "104 development pairs, four signed programs, original five folds",
+  "mean": "Sum of scaled parent responses plus ridge on sum, absolute difference and product",
+  "ridge_penalty": 0.1,
+  "maximum_ridge_difference_log2": 6.439293542825908e-15,
+  "measurements": "300 shared cell bootstrap draws of singles and doubles with disjoint S and D pools",
+  "variance_floor": 0.01,
+  "precision_cap_multiple_of_median": 5.0,
+  "dispersion": "Inner out-of-fold MSE for fixed. Subtract parent and double variance for variable remainder.",
+  "expected_double_variance": "Training-only nonnegative intercept and inverse-depth slope",
+  "primary_planned_cells": 250,
+  "depth_scenarios": [
+    100,
+    250,
+    500
+  ],
+  "coverage_percent": [
+    50,
+    80,
+    90,
+    95
+  ],
+  "intervals": "Marginal Gaussian prediction intervals for observed RNA",
+  "units": "Predictions and losses use single RMS units except columns ending in _log2. Variances use squared units.",
+  "contrasts": "Variable minus fixed, 10000 paired resamples of 104 pairs, seed 4532. Fits held fixed.",
+  "numpy": "2.3.5"
+}

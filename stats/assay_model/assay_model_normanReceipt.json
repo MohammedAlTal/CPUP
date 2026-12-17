@@ -1,0 +1,35 @@
+{
+  "dataset": "norman",
+  "n_pairs": 104,
+  "panels": [
+    "original",
+    "cell_cycle",
+    "bioenergetics",
+    "growth",
+    "proteostasis",
+    "redox_hypoxia",
+    "inflammatory"
+  ],
+  "n_hidden": 30,
+  "replay_max_native_error": {
+    "none_ridge": 4.635847261624804e-12,
+    "none_ensemble": 4.945599485495222e-12,
+    "none_observed": 4.988010005035903e-12,
+    "none_scale": 4.884426196838376e-13,
+    "original_ridge": 4.489519866979208e-12,
+    "original_ensemble": 4.423794663921399e-12,
+    "original_observed": 4.988010005035903e-12,
+    "original_scale": 4.884426196838376e-13
+  },
+  "inputs_sha256": {
+    "results/cross_panel_inputs/norman.npz": "08d1df2d6b7be0b66b3a32ab68c9071aa8ae57a2448a0a224f471e0983f59d0f",
+    "results/rotation_inputs/norman.npz": "1d2ee49f2961856309be1fac4081f2def0fcb0765d797fcf3cacf9aa9c550c9d",
+    "results/cross_panel_models/norman-predictions.csv.gz": "29a977a755b43726674a6f7413a9f0c1ac9448b7235b62a65ecdfa37a4687c21"
+  },
+  "outputs_sha256": {
+    "norman-predictions.csv.gz": "6057a80cd984ddf2a4ecfdbb2a54e77dbc5217585b2f67c862acefaea46c1329",
+    "norman-selection.csv": "3359649ffa98ef1e4089e3cc37672bcbe4089fe54f22538e6fa2e41fcbff1adc",
+    "norman-inner-losses.csv": "b69164bdfc98afde1219320cf5a5da70d80c5613b792441f272b601316d0b63d",
+    "norman-rank.csv": "22848f48ad8b9ab3c8bf08acea879bd4b24f74134b43b516c2e0554805500e25"
+  }
+}

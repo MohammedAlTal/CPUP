@@ -1,0 +1,21 @@
+{
+  "source": "norman",
+  "destination": "wessels",
+  "training_pairs": 104,
+  "forecast_pairs": 136,
+  "source_single_targets": 105,
+  "destination_single_targets": 26,
+  "shared_single_symbols": [],
+  "shared_pair_parent_symbols": [],
+  "shared_unordered_pairs": [],
+  "destination_hidden_outcomes_read": false,
+  "coefficients_fitted_once_per_source_orientation": true,
+  "rms_floor": 0.05,
+  "ridge_penalty": 0.1,
+  "repeatability_penalty": 0.25,
+  "sha256": {
+    "norman-to-wessels-predictions.csv.gz": "196bf15743ad4b97b71b17dacc7ff13422670dbc7bf2b69b78560a6e8ef7c62c",
+    "norman-to-wessels-source-parameters.csv.gz": "4c4df973f1792478415ec92b1f10a19dfb18b5991aa24c8fe4e3fdae36ae9910",
+    "norman-to-wessels-source-oof.csv.gz": "8f70c0888ff043486a3a4a89b98e5788d9f0b0152c1c4232ff7c9dd47385cacb"
+  }
+}

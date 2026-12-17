@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1008pt" height="450pt" viewBox="0 0 1008 450" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CDSE</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450 
+L 1008 450 
+L 1008 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 262.08 329.85 
+L 340.704 329.85 
+L 340.704 214.65 
+L 262.08 214.65 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 301.392 222.426 
+L 300.842452 222.426 
+L 300.842452 235.674 
+L 301.392 235.674 
+z
+" clip-path="url(#p349392d060)" style="fill: #356a9b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 301.392 251.226 
+L 301.263741 251.226 
+L 301.263741 264.474 
+L 301.392 264.474 
+z
+" clip-path="url(#p349392d060)" style="fill: #007f72"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 301.392 280.026 
+L 298.069211 280.026 
+L 298.069211 293.274 
+L 301.392 293.274 
+z
+" clip-path="url(#p349392d060)" style="fill: #a05a19"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 301.392 308.826 
+L 299.61147 308.826 
+L 299.61147 322.074 
+L 301.392 322.074 
+z
+" clip-path="url(#p349392d060)" style="fill: #8d4775"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="md5868da34a" d="M 0 0 
+L 0 3.5 
+" style="stroke: #4d616c; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md5868da34a" x="264.992" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="264.992" y="342.92875" transform="rotate(-0 264.992 342.92875)">−0.7</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#md5868da34a" x="301.392" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="301.392" y="342.92875" transform="rotate(-0 301.392 342.92875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#md5868da34a" x="337.792" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="337.792" y="342.92875" transform="rotate(-0 337.792 342.92875)">0.7</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_4">
+    <path d="M 301.392 329.85 
+L 301.392 214.65 
+" clip-path="url(#p349392d060)" style="fill: none; stroke: #4d616c; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 262.08 329.85 
+L 340.704 329.85 
+" style="fill: none; stroke: #d9e2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="301.392" y="202.65" transform="rotate(-0 301.392 202.65)">Residual</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 588.672 329.85 
+L 667.296 329.85 
+L 667.296 214.65 
+L 588.672 214.65 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 627.984 222.426 
+L 630.402393 222.426 
+L 630.402393 235.674 
+L 627.984 235.674 
+z
+" clip-path="url(#pa7ad6610a8)" style="fill: #356a9b"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 627.984 251.226 
+L 640.338201 251.226 
+L 640.338201 264.474 
+L 627.984 264.474 
+z
+" clip-path="url(#pa7ad6610a8)" style="fill: #007f72"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 627.984 280.026 
+L 623.504033 280.026 
+L 623.504033 293.274 
+L 627.984 293.274 
+z
+" clip-path="url(#pa7ad6610a8)" style="fill: #a05a19"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 627.984 308.826 
+L 643.30251 308.826 
+L 643.30251 322.074 
+L 627.984 322.074 
+z
+" clip-path="url(#pa7ad6610a8)" style="fill: #8d4775"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#md5868da34a" x="591.584" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="591.584" y="342.92875" transform="rotate(-0 591.584 342.92875)">−0.7</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#md5868da34a" x="627.984" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="627.984" y="342.92875" transform="rotate(-0 627.984 342.92875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#md5868da34a" x="664.384" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="664.384" y="342.92875" transform="rotate(-0 664.384 342.92875)">0.7</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_8">
+    <path d="M 627.984 329.85 
+L 627.984 214.65 
+" clip-path="url(#pa7ad6610a8)" style="fill: none; stroke: #4d616c; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 588.672 329.85 
+L 667.296 329.85 
+" style="fill: none; stroke: #d9e2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="627.984" y="202.65" transform="rotate(-0 627.984 202.65)">Residual</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_14">
+    <path d="M 915.264 329.85 
+L 993.888 329.85 
+L 993.888 214.65 
+L 915.264 214.65 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 954.576 222.426 
+L 918.176 222.426 
+L 918.176 235.674 
+L 954.576 235.674 
+z
+" clip-path="url(#pc6ba32f902)" style="fill: #356a9b"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 954.576 251.226 
+L 974.189265 251.226 
+L 974.189265 264.474 
+L 954.576 264.474 
+z
+" clip-path="url(#pc6ba32f902)" style="fill: #007f72"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 954.576 280.026 
+L 950.788329 280.026 
+L 950.788329 293.274 
+L 954.576 293.274 
+z
+" clip-path="url(#pc6ba32f902)" style="fill: #a05a19"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 954.576 308.826 
+L 924.382499 308.826 
+L 924.382499 322.074 
+L 954.576 322.074 
+z
+" clip-path="url(#pc6ba32f902)" style="fill: #8d4775"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_7">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#md5868da34a" x="918.176" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="918.176" y="342.92875" transform="rotate(-0 918.176 342.92875)">−0.7</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#md5868da34a" x="954.576" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="954.576" y="342.92875" transform="rotate(-0 954.576 342.92875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#md5868da34a" x="990.976" y="329.85" style="fill: #4d616c; stroke: #4d616c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="990.976" y="342.92875" transform="rotate(-0 990.976 342.92875)">0.7</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <g id="line2d_12">
+    <path d="M 954.576 329.85 
+L 954.576 214.65 
+" clip-path="url(#pc6ba32f902)" style="fill: none; stroke: #4d616c; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 915.264 329.85 
+L 993.888 329.85 
+" style="fill: none; stroke: #d9e2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4d616c" x="954.576" y="202.65" transform="rotate(-0 954.576 202.65)">Residual</text>
+   </g>
+  </g>
+  <g id="patch_20">
+   <path d="M 30.24 66.6 
+L 36.288 66.6 
+L 36.288 22.05 
+L 30.24 22.05 
+z
+" style="fill: #194f70"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 352.8 349.2 
+L 353.556 349.2 
+L 353.556 101.7 
+L 352.8 101.7 
+z
+" style="fill: #d9e2e5"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 679.392 349.2 
+L 680.148 349.2 
+L 680.148 101.7 
+L 679.392 101.7 
+z
+" style="fill: #d9e2e5"/>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #194f70" x="48.384" y="39.6" transform="rotate(-0 48.384 39.6)">Where do observed double responses depart from addition?</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="48.384" y="65.25" transform="rotate(-0 48.384 65.25)">Three development pairs selected by their overall standardized absolute error from 104 pairs</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="38.304" y="109.8" transform="rotate(-0 38.304 109.8)">Lowest error  ·  1 of 104</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #194f70" x="38.304" y="135" transform="rotate(-0 38.304 135)">KLF1 + TGFBR2</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="38.304" y="157.95" transform="rotate(-0 38.304 157.95)">Pair error 0.103  ·  258 cells</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="38.304" y="198.693563" transform="rotate(-0 38.304 198.693563)">Program</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="190.512" y="198.766219" transform="rotate(-0 190.512 198.766219)">Sum</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="244.944" y="198.766219" transform="rotate(-0 244.944 198.766219)">Observed</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="38.304" y="231.726594" transform="rotate(-0 38.304 231.726594)">G1/S replication</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="190.512" y="231.671406" transform="rotate(-0 190.512 231.671406)">-0.028</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="244.944" y="231.671406" transform="rotate(-0 244.944 231.671406)">-0.039</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="38.304" y="260.526594" transform="rotate(-0 38.304 260.526594)">MHC-I loading</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="190.512" y="260.471406" transform="rotate(-0 190.512 260.471406)">+0.050</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="244.944" y="260.471406" transform="rotate(-0 244.944 260.471406)">+0.047</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="38.304" y="289.326594" transform="rotate(-0 38.304 289.326594)">Glycolytic enzymes</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="190.512" y="289.271406" transform="rotate(-0 190.512 289.271406)">+0.044</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="244.944" y="289.271406" transform="rotate(-0 244.944 289.271406)">-0.022</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="38.304" y="318.126594" transform="rotate(-0 38.304 318.126594)">Erythroid output</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="190.512" y="318.071406" transform="rotate(-0 190.512 318.071406)">+0.879</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="244.944" y="318.071406" transform="rotate(-0 244.944 318.071406)">+0.843</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="364.896" y="109.8" transform="rotate(-0 364.896 109.8)">Lower median  ·  52 of 104</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #194f70" x="364.896" y="135" transform="rotate(-0 364.896 135)">MAP2K3 + MAP2K6</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="364.896" y="157.95" transform="rotate(-0 364.896 157.95)">Pair error 0.464  ·  453 cells</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="364.896" y="198.693563" transform="rotate(-0 364.896 198.693563)">Program</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="517.104" y="198.766219" transform="rotate(-0 517.104 198.766219)">Sum</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="571.536" y="198.766219" transform="rotate(-0 571.536 198.766219)">Observed</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="364.896" y="231.726594" transform="rotate(-0 364.896 231.726594)">G1/S replication</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="517.104" y="231.671406" transform="rotate(-0 517.104 231.671406)">-0.144</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="571.536" y="231.671406" transform="rotate(-0 571.536 231.671406)">-0.096</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="364.896" y="260.526594" transform="rotate(-0 364.896 260.526594)">MHC-I loading</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="517.104" y="260.471406" transform="rotate(-0 517.104 260.471406)">-0.274</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="571.536" y="260.471406" transform="rotate(-0 571.536 260.471406)">-0.029</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="364.896" y="289.326594" transform="rotate(-0 364.896 289.326594)">Glycolytic enzymes</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="517.104" y="289.271406" transform="rotate(-0 517.104 289.271406)">+0.309</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="571.536" y="289.271406" transform="rotate(-0 571.536 289.271406)">+0.221</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="364.896" y="318.126594" transform="rotate(-0 364.896 318.126594)">Erythroid output</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="517.104" y="318.071406" transform="rotate(-0 517.104 318.071406)">-0.506</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="571.536" y="318.071406" transform="rotate(-0 571.536 318.071406)">-0.202</text>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="691.488" y="109.8" transform="rotate(-0 691.488 109.8)">Highest error  ·  104 of 104</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #194f70" x="691.488" y="135" transform="rotate(-0 691.488 135)">DUSP9 + SNAI1</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="691.488" y="157.95" transform="rotate(-0 691.488 157.95)">Pair error 1.577  ·  158 cells</text>
+  </g>
+  <g id="text_54">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="691.488" y="198.693563" transform="rotate(-0 691.488 198.693563)">Program</text>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="843.696" y="198.766219" transform="rotate(-0 843.696 198.766219)">Sum</text>
+  </g>
+  <g id="text_56">
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d616c" x="898.128" y="198.766219" transform="rotate(-0 898.128 198.766219)">Observed</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="691.488" y="231.726594" transform="rotate(-0 691.488 231.726594)">G1/S replication</text>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="843.696" y="231.671406" transform="rotate(-0 843.696 231.671406)">+0.035</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="898.128" y="231.671406" transform="rotate(-0 898.128 231.671406)">-0.687</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="691.488" y="260.526594" transform="rotate(-0 691.488 260.526594)">MHC-I loading</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="843.696" y="260.471406" transform="rotate(-0 843.696 260.471406)">+0.184</text>
+  </g>
+  <g id="text_62">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="898.128" y="260.471406" transform="rotate(-0 898.128 260.471406)">+0.572</text>
+  </g>
+  <g id="text_63">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="691.488" y="289.326594" transform="rotate(-0 691.488 289.326594)">Glycolytic enzymes</text>
+  </g>
+  <g id="text_64">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="843.696" y="289.271406" transform="rotate(-0 843.696 289.271406)">-0.443</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="898.128" y="289.271406" transform="rotate(-0 898.128 289.271406)">-0.519</text>
+  </g>
+  <g id="text_66">
+   <text style="font-size: 9.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c38" x="691.488" y="318.126594" transform="rotate(-0 691.488 318.126594)">Erythroid output</text>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="843.696" y="318.071406" transform="rotate(-0 843.696 318.071406)">+1.974</text>
+  </g>
+  <g id="text_68">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172c38" x="898.128" y="318.071406" transform="rotate(-0 898.128 318.071406)">+1.375</text>
+  </g>
+  <g id="text_69">
+   <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="40.32" y="388.8" transform="rotate(-0 40.32 388.8)">Sum = the two measured parent responses added. Residual = observed double minus sum. Scores and bars are in native log₂ units, with a common residual axis.</text>
+  </g>
+  <g id="text_70">
+   <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d616c" x="40.32" y="415.35" transform="rotate(-0 40.32 415.35)">The pairs were chosen after measuring the errors. Ranking uses the mean of the four absolute residuals divided by their program-specific scales.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p349392d060">
+   <rect x="262.08" y="214.65" width="78.624" height="115.2"/>
+  </clipPath>
+  <clipPath id="pa7ad6610a8">
+   <rect x="588.672" y="214.65" width="78.624" height="115.2"/>
+  </clipPath>
+  <clipPath id="pc6ba32f902">
+   <rect x="915.264" y="214.65" width="78.624" height="115.2"/>
+  </clipPath>
+ </defs>
+</svg>

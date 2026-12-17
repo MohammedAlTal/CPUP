@@ -1,0 +1,29 @@
+{
+  "inputs": {
+    "data/program-panels/measurement-error/wessels.npz": "b95d3960ca76993e6e4835c8d6c42f98793c7b2de7de7414dbed06e0ac127ce4",
+    "data/program-panels/measurement-error/norman.npz": "a7279c7963636de5d91a0ac84ad6f21b49e2bc7e614ab5b0ef4dc0f98dfd44f0",
+    "data/program-panels/thp1-review-v1/retrieval.npz": "e623694c23228938ca885baaf1d87b74c262bf6a3059a18dc0ec0d65fb663278",
+    "results/residual_networks/markers.csv": "21008ff38aa9d8a652128296e61bcd7a9b39888a5f0d900f9322a01e1635d3d1",
+    "results/residual_networks/original-programs.csv": "219e862d6d1545ab9bbf23cf486e738f28266ad4c97b2aaea5e7971d5a92dcd3",
+    "results/residual_networks/edges.csv": "f88720dd8041cf077702e8a0601ba204de366f9694760821fa25271c98f8fa90",
+    "mkd/ensemble/measurement-error.md": "3f64bb4fc1531375a321502a96f1a2a212a2796b4e6763304793f88ea501e294"
+  },
+  "outputs": {
+    "allocations.csv": "a5d1b9160c8f8f05761290431179e536068b36fd72293cfeac63d472a8c1651c",
+    "edges.csv": "c68947a4011cac97b1402c8f7ebd770f46b9c03fd820c57bfc9a72a2beb9d278",
+    "full-norman.csv": "9feac0f62b162bb1de12e71303263307e01dbbfd29dd8be2d1b2a954fba1d9ab",
+    "full-wessels.csv": "3c45c518f098514f26306855c53bec611de4bbd3a0811c9e5e4883a859d68a2d",
+    "modes.csv": "648fa1d8ecbb7ae679afb897c00a733bc49830fcfa8a72cab1f025a438d313f6",
+    "omissions.csv": "3aab323dd60010548d3a86b843459f4f896e4148db9ae8a3e6ddfe35d55b4349",
+    "simulation.csv": "d3955a4d0f39e5e30e20e773002e14aef7a34c3a55f9fd8a4b87c0a480ef4a76",
+    "subtraction.csv": "df9b2e89b09cc352a6da3d97ec49dc95dfcead74f4cf6e0fab4f135543cddea2",
+    "summary.csv": "a35d24aa727ba7bdae34e8b1c6010ba9aec9b5a6ec645b3f41a2a200421a4f2f"
+  },
+  "seeds": [
+    44810,
+    44859
+  ],
+  "simulation_seed": 44861,
+  "primary": "Mean squared error of 28 edges against held-out crossed rank covariance, two directions.",
+  "scope": "Repeated allocations of the same cells and pairs. No latent correlation or causal identification."
+}

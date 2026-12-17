@@ -1,0 +1,32 @@
+{
+  "source_adata": "WesselsSatija2023.h5ad",
+  "half_seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "cells": {
+    "single": 2146,
+    "S_control": 142
+  },
+  "unique_genes": 7089,
+  "targets": 26,
+  "control_lanes": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "sha256": {
+    "wessels.npz": "2ededeb52d10228c4f01d054ed5c9e6703fb3316851c1c9297180a10e9c1b541",
+    "wessels-memberships.csv": "6dc5d49025b77ba2a828997ee320667eb5ddc265530dc76e33c5ea6fdd309d6c",
+    "control-genes.csv": "1e089a85388b97976b063eeb2991b76ddd33d296c240e159a41c7e3fa0a20294"
+  }
+}

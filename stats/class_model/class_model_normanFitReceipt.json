@@ -1,0 +1,20 @@
+{
+  "dataset": "norman",
+  "input_sha256": "d7fe12d56d9e0b49d839fa2305e24031d7add8b18e206e1d6668691b3f4853b3",
+  "development_pairs": 104,
+  "prediction_only_pairs": 27,
+  "anchor_count": 32,
+  "native_panel_count": 659,
+  "ridge_lambda": 0.1,
+  "repeatability_lambda": 0.25,
+  "family_components": 3,
+  "partitions": 10,
+  "output_sha256": {
+    "norman-development-common.csv.gz": "e7f95ff0c66cece3881fc0381431c5ebb4d5ccbd29cbb5333c27d5ac6a8318cd",
+    "norman-frozen-common.csv.gz": "f18bae3d5b49b271930a52a896f26788198db8b89887b7a9f82a5b53b5b51a86",
+    "norman-development-own.csv.gz": "c6d38282b4a3cef460abd332e6086f009f73a518975b20e8a3fe406c6b4256b2",
+    "norman-frozen-own.csv.gz": "c3f46a16d10b5346c0eb5bf47461cf11de58eac1c7e1a01c7cf517c441b6968d",
+    "norman-model-fits.csv.gz": "8dd84b657091661edf8c2efcce8ee3f131886fb71fcd44bf5f173fa0fa05e6f3",
+    "norman-training-projections.npz": "57f7e3adac65930360f92bf28cd4fd6a18bfa7999730551e98ef6b787728444a"
+  }
+}

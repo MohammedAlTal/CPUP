@@ -1,0 +1,16 @@
+# Does a correction predict a departure measured with different parent cells?
+
+The largest change was for G1/S. When the evaluated departure from addition reused the parent cells supplied to the predictor, median rank agreement was **0.470**. Replacing just the parent contribution to that evaluation label with a disjoint half reduced agreement to **0.124**. Agreement remained higher for MHC-I and glycolysis when evaluated with opposite halves. [Labeled figure](../../stats/scope_check/scope_check_parentHalfResiduals.svg) · [All program summaries](../../stats/scope_check/scope_check_parentHalfSummary.csv)
+
+| RNA program | Median ρ, same half | Median ρ, opposite half | Median paired drop in ρ | Range of paired drops |
+| --- | ---: | ---: | ---: | ---: |
+| G1/S replication | 0.470 | 0.124 | 0.331 | 0.128 to 0.477 |
+| MHC-I loading | 0.665 | 0.479 | 0.167 | 0.074 to 0.417 |
+| Glycolytic enzymes | 0.488 | 0.417 | 0.082 | −0.049 to 0.235 |
+| Erythroid output | 0.180 | 0.148 | 0.032 | −0.071 to 0.116 |
+
+For each of ten splits, we split single-activation cells and S controls by the existing sampling rule, swapped the halves, and fitted the original three-feature ridge using four of the five development folds. Each of the 104 development pairs received exactly one held-out correction per program and rotation. For each correction, we held the fitted value and D-based double response fixed. We changed only which half supplied the parent sum that was subtracted from the double response. The table reports medians across 20 rotations per program. The paired drop is computed within each rotation before taking the median. The ranges describe repeated splits of the same data and carry no interpretation as confidence intervals. [Rotations](../../stats/scope_check/scope_check_parentHalfRotations.csv) · [Out-of-fold corrections](../../stats/scope_check/scope_check_parentHalfPredictions.csv) · [Input and output hashes](../../stats/scope_check/scope_check_parentHalfAudit.json)
+
+G1/S and MHC-I showed lower agreement under the opposite-half reference in all 20 rotations. An independent ridge implementation reproduced all 8,320 held-out corrections within 4.1 × 10⁻¹⁵ log₂ units. The standalone CPU notebook reproduced the archived tables and figure in 1.36 seconds. [Fold-isolation test](../../tests/model_tests/model_tests_parentHalfResiduals.py) · [Run All notebook](../../books/assay_split/assay_split_parentHalfResiduals.ipynb)
+
+The comparison probes a statistical dependence. A noisy high estimate of a parent sum appears among the predictors and makes the same-half double-minus-parent residual more negative by construction. Agreement with this residual can partly reflect that shared noise. Changing the half also introduces sampling variability, and the double responses, gene targets and experimental system are shared. The result cannot quantify the fraction of biological interaction signal or establish performance in a new culture. This is a development sensitivity analysis of the existing ridge specification. The eight v1 predictors and the recorded 27-pair result retain their original evaluation. [Prespecified check](score_notes_sensitivityChecks.md) · [Next training ablation](../model_notes/model_notes_forecastExpansion.md) · [Run All notebook](../../books/assay_split/assay_split_parentHalfResiduals.ipynb)

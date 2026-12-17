@@ -1,0 +1,19 @@
+{
+  "immune_expression": {
+    "cells": 62509,
+    "genes": 16299,
+    "unique_donors": 119,
+    "layers": [],
+    "log1p_metadata": true,
+    "minimum_stored_value": 0.048796556890010834,
+    "maximum_stored_value": 7.955511569976807,
+    "noninteger_fraction": 0.9999999418478766,
+    "known_library_size": false
+  },
+  "input_sha256": {
+    "combosciplex.h5ad": "56943cf1c66c0e7d6f67dcc2d9d4cb6b6f13ac01417ad8be1e58be2d1215234d",
+    "stephenson_2021_subsampled.h5ad": "2345f3c512552892bb8327f4779dc69972faccac3b00dcf90c0e9d9ae5ab738e"
+  },
+  "drug_programs_complete": 31,
+  "immune_programs_complete": 21
+}

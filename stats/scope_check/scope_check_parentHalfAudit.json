@@ -1,0 +1,25 @@
+{
+  "input_sha256": {
+    "development_addition/development-labels.csv": "e8a986bb072a01fb7930b4f4243a5adb0e6e97cf254187e4bd846e1320e90eed",
+    "development_addition/single-score-scales.csv": "823e492e381c47eddda2d02d354e1b8af409ed69fa35a4bba9d2a2406e417be1",
+    "single_responses/half-scores.csv": "b82f029064572d155c1ca5e98da02921c8683a3d3d5992ce2281b1ce9d379fd6"
+  },
+  "output_sha256": {
+    "parent-half-predictions.csv": "65021e5f883be0806e428376783a94b2a1fcb827c66c60f8d49d31ebdc3ac9e9",
+    "parent-half-rotations.csv": "9f49a97f06b14dff2302f10566f33b7db4ab8d1b0f42abcb263cad29a0ee74fa",
+    "parent-half-summary.csv": "d709a238a1c84b4fbf0dc5c62dae1fd151e68bc8f8c5f159218bd375e60eebc8",
+    "parent-half-residuals.png": "a5d667706f58de2b7218643e79bddc65dffd509bff40c76c466d31090b4978cb",
+    "parent-half-residuals.svg": "3876253dc718db6ea9b29843fb8889cb71ee7939f172def8cd1032b1b6365fe9"
+  },
+  "rows": {
+    "predictions": 8320,
+    "rotations": 80,
+    "summary": 72
+  },
+  "cohort": "104 frozen development doubles, 4 primary programs, 5 outer folds",
+  "rotations": "10 balanced splits of parent and S-control cells, tested in both directions",
+  "residual": "Measured D-based double shift minus the indicated parent-single sum, in log2 units",
+  "correction": "Fit ridge on same-half residuals in other folds, then score each held-out pair once",
+  "opposite_corrected_mae": "Diagnostic forecast adds the same correction to the opposite-half sum",
+  "summary": "Median and range over 20 related rotations per program; the double outcome is shared"
+}

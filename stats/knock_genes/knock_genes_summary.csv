@@ -1,0 +1,3 @@
+family,supplied,scored,median_panel_repeatability,median_parent_only_repeatability,minimum_panel_repeatability,maximum_panel_repeatability,maximum_denominator_change
+A_manual,46,46,0.412820512821,0.421304347826,-0.0352136752137,0.881709401709,0.00649572649573
+B_hallmark,50,50,0.558803418803,0.555869565217,-0.00717948717949,0.739487179487,0.00615384615385

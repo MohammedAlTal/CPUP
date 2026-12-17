@@ -1,0 +1,294 @@
+{
+  "version": "k562-review-v1",
+  "status": "recommended_pending_team_review",
+  "source_release": "GSE133344 filtered",
+  "source_dictionary": "PROGRAMS_K562",
+  "source_atlas_sha256": "c4139eab5c3c66610e53ba9d55887b1fc5357c12f713858f7c31b7af27e0dfb7",
+  "coverage_reference": {
+    "pool": "S",
+    "seed": 4480,
+    "minimum_cpm": 1,
+    "minimum_detection_percent": 5,
+    "exclude_direct_screen_targets": true,
+    "minimum_markers_for_score": 4
+  },
+  "primary_score": {
+    "condition_unit": "activation target relative to lane-matched non-targeting controls",
+    "gene_effect": "log2(pseudobulk CPM + 0.05) minus log2(lane-matched control CPM + 0.05)",
+    "aggregation": "arithmetic mean of gene effects, equal positive weights",
+    "included_panel_roles": [
+      "primary"
+    ],
+    "exploratory_in_primary_metric": false
+  },
+  "erythroid_predeclared_gate": {
+    "minimum_eligible": 4,
+    "require_one_from_each_group": {
+      "heme_or_hemoglobin_handling": [
+        "ALAS2",
+        "AHSP",
+        "SLC25A37"
+      ],
+      "membrane_or_skeleton": [
+        "GYPA",
+        "ANK1"
+      ]
+    }
+  },
+  "panels": [
+    {
+      "id": "g1s_replication",
+      "name": "G1/S replication-associated transcripts",
+      "source_panel": "P2",
+      "role": "primary",
+      "candidates": [
+        "CCND1",
+        "CDK4",
+        "CDK6",
+        "PCNA",
+        "MCM2",
+        "MCM7",
+        "E2F1",
+        "RB1",
+        "CDKN1A"
+      ],
+      "markers": [
+        "PCNA",
+        "MCM2",
+        "MCM7",
+        "E2F1"
+      ],
+      "specificity_exclusions": {
+        "CDK4": "G1 kinase transcript. Expression gives an indirect readout of kinase activity.",
+        "CDK6": "G1 kinase transcript. Expression gives an indirect readout of kinase activity.",
+        "RB1": "Checkpoint regulator whose protein state matters for entry into S phase."
+      },
+      "aggregation": "equal_positive_mean",
+      "interpretation": "Replication licensing, replication machinery and G1/S transcription. A population shift may arise from changing cell-cycle composition.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/12058064/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3861635/"
+      ]
+    },
+    {
+      "id": "cytokine_components",
+      "name": "Cytokine signaling components and feedback transcripts",
+      "source_panel": "P5",
+      "role": "exploratory",
+      "candidates": [
+        "JAK1",
+        "JAK2",
+        "STAT3",
+        "STAT1",
+        "SOCS1",
+        "SOCS3",
+        "IRF1",
+        "IL2RG",
+        "IFNGR1"
+      ],
+      "markers": [
+        "JAK1",
+        "STAT3",
+        "STAT1",
+        "SOCS1",
+        "SOCS3",
+        "IFNGR1"
+      ],
+      "specificity_exclusions": {},
+      "aggregation": "equal_positive_mean",
+      "interpretation": "A descriptive average of cytokine-signaling machinery and feedback transcripts. Report marker-level changes alongside any average.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3394197/"
+      ]
+    },
+    {
+      "id": "mhci_loading",
+      "name": "MHC-I assembly and peptide-loading transcripts",
+      "source_panel": "P6",
+      "role": "primary",
+      "candidates": [
+        "B2M",
+        "HLA-A",
+        "HLA-B",
+        "HLA-C",
+        "TAP1",
+        "TAP2",
+        "TAPBP",
+        "CALR",
+        "CANX",
+        "PSME1",
+        "PSME2"
+      ],
+      "markers": [
+        "B2M",
+        "HLA-C",
+        "TAP2",
+        "TAPBP"
+      ],
+      "specificity_exclusions": {
+        "CALR": "Participates in peptide loading and also chaperones other ER clients. Reserve for the broader sensitivity panel.",
+        "CANX": "General ER glycoprotein chaperone. Reserve for the broader sensitivity panel.",
+        "PSME1": "Proteasome regulation belongs to the broader processing panel.",
+        "PSME2": "Proteasome regulation belongs to the broader processing panel."
+      },
+      "aggregation": "equal_positive_mean",
+      "interpretation": "Transcript abundance of class I components, peptide transport and loading. Surface complex abundance and presentation require separate measurements.",
+      "sources": [
+        "https://www.nature.com/articles/nature24627"
+      ]
+    },
+    {
+      "id": "complement_surface",
+      "name": "Complement-associated and cell-surface transcripts",
+      "source_panel": "P7",
+      "role": "descriptive",
+      "candidates": [
+        "CD47",
+        "CD55",
+        "CD59",
+        "CFH",
+        "CFD",
+        "CFHR1"
+      ],
+      "markers": [
+        "CD47",
+        "CD55",
+        "CD59",
+        "CFH",
+        "CFD"
+      ],
+      "specificity_exclusions": {},
+      "aggregation": "individual_markers",
+      "interpretation": "Individual measurements. CD47, complement inhibitors and complement factor D have different functions. A common directional interpretation is unsupported.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10856220/",
+        "https://pubmed.ncbi.nlm.nih.gov/21205667/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1384038/"
+      ]
+    },
+    {
+      "id": "hematopoietic_regulators",
+      "name": "Hematopoietic regulatory transcripts",
+      "source_panel": "P9",
+      "role": "descriptive",
+      "candidates": [
+        "GATA1",
+        "GATA2",
+        "TAL1",
+        "LMO2",
+        "KLF1",
+        "NFE2",
+        "RUNX1",
+        "FLI1"
+      ],
+      "markers": [
+        "GATA1",
+        "GATA2",
+        "TAL1",
+        "LMO2",
+        "NFE2",
+        "RUNX1"
+      ],
+      "specificity_exclusions": {},
+      "aggregation": "individual_markers",
+      "interpretation": "Individual regulator measurements. K562 can show several lineage-associated states and its regulators need not move together.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/2425057/",
+        "https://ashpublications.org/blood/article/101/11/4333/16926/RUNX1-and-GATA-1-coexpression-and-cooperation-in"
+      ]
+    },
+    {
+      "id": "glycolytic_enzymes",
+      "name": "Glycolytic and lactate-enzyme transcripts",
+      "source_panel": "P11",
+      "role": "primary",
+      "candidates": [
+        "GAPDH",
+        "ENO1",
+        "ALDOA",
+        "LDHA",
+        "PKM",
+        "PGK1",
+        "TPI1",
+        "HK1",
+        "GPI"
+      ],
+      "markers": [
+        "GAPDH",
+        "ENO1",
+        "ALDOA",
+        "LDHA",
+        "PKM",
+        "PGK1",
+        "TPI1",
+        "HK1",
+        "GPI"
+      ],
+      "specificity_exclusions": {},
+      "aggregation": "equal_positive_mean",
+      "interpretation": "Transcriptional investment in glycolytic enzymes and lactate handling. Measuring pathway flux requires an independent assay.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6062487/"
+      ]
+    },
+    {
+      "id": "erythroid_output",
+      "name": "Erythroid-associated output transcripts",
+      "source_panel": "new",
+      "role": "primary",
+      "candidates": [
+        "ALAS2",
+        "AHSP",
+        "GYPA",
+        "SLC25A37",
+        "ANK1"
+      ],
+      "markers": [
+        "ALAS2",
+        "GYPA",
+        "SLC25A37",
+        "ANK1"
+      ],
+      "specificity_exclusions": {},
+      "aggregation": "equal_positive_mean",
+      "interpretation": "Erythroid-associated heme/iron-handling and membrane-structure transcripts. Their average describes a population RNA response.",
+      "sources": [
+        "https://www.biorxiv.org/content/10.64898/2026.09.25.754573v1.full#sec-43",
+        "https://www.biorxiv.org/content/10.64898/2026.09.25.754573v1.full#sec-44",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041167/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482866/"
+      ]
+    }
+  ],
+  "sensitivity_only": [
+    {
+      "id": "broad_cell_cycle",
+      "source_panel": "P2",
+      "markers": [
+        "CDK4",
+        "CDK6",
+        "PCNA",
+        "MCM2",
+        "MCM7",
+        "E2F1",
+        "RB1"
+      ],
+      "aggregation": "equal_positive_mean"
+    },
+    {
+      "id": "broad_mhci_processing",
+      "source_panel": "P6",
+      "markers": [
+        "B2M",
+        "HLA-C",
+        "TAP2",
+        "TAPBP",
+        "CALR",
+        "CANX",
+        "PSME1",
+        "PSME2"
+      ],
+      "aggregation": "equal_positive_mean"
+    }
+  ]
+}

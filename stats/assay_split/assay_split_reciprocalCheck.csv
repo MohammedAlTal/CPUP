@@ -1,0 +1,7 @@
+discovery_half,confirmation_half,direction,eligible,discoveries,confirmed,other_half_ordinary_or_mixed,other_half_strict_opposite,confirmation_rate
+A,B,above,3328,90,24,66,0,0.266666666666667
+A,B,below,3328,72,13,59,0,0.180555555555556
+A,B,all,3328,162,37,125,0,0.228395061728395
+B,A,above,3328,90,24,66,0,0.266666666666667
+B,A,below,3328,57,13,44,0,0.228070175438596
+B,A,all,3328,147,37,110,0,0.251700680272109

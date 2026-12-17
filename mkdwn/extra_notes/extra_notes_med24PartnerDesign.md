@@ -1,0 +1,11 @@
+# Does the ribosome-biogenesis response extend beyond Mediator?
+
+Take every Wessels THP-1 double knockdown with MED24 and a partner outside the screen's six Mediator subunits (MED13L, MED14, MED16, MED19, MED22 and MED24). Record every assayed partner before filtering by cell counts. The previous MED22 + MED24 result supplies a visual reference outside the new denominator. This follow-up uses an existing screen in which the original program-wide results were already calculated.
+
+1. Keep the same 48-marker nucleolar ribosome-biogenesis program, pooled measurements, two additive rules, two RNA readouts, five fixed folds and other-fold 90th-percentile magnitude cutoffs. A pooled comparison requires at least 30 cells in each single and in the double. The reciprocal comparison also requires at least 30 double cells in each physical order.
+2. For each pair explicitly align the two constructs as **MED24 first** and **partner first**. Compare each order with the original A and B halves of the single-knockdown and control cells. Report how many of these four views clear every cutoff in the above-addition direction. Count a reproducible above-addition response only if both the pooled measurement and all four views pass. Use strict inequalities throughout. Run the symmetric below-addition check and keep guide-order-only passes distinguishable from pooled-plus-order passes.
+3. To distinguish common direction from large magnitude, report how often the pooled log2 score is above its log-additive expectation, how often RNA decreased less than expected, and how many eligible pairs are above zero on all 16 order-specific measurements. Show native pooled shifts and the existing ten mixed-cell splits for context. Record when a single or guide order is too small to score. Use the original cutoffs at full precision, including for any near misses.
+
+All pairs share a MED24 single reference. Orders and reference halves provide technical checks within one screen. The comparison can identify reproducible departures in the measured RNA panel. Inferring a mechanism or a difference between classes of partner would require additional evidence. Joung outcomes are outside this analysis.
+
+[Mediator-only comparison](extra_notes_mediatorPairResults.md) · [Original Wessels scoring rules](extra_notes_wesselsRankLinkProtocol.md)

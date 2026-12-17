@@ -1,0 +1,53 @@
+{
+  "dataset": "norman",
+  "n_pairs": 104,
+  "primary_seed": 4480,
+  "n_hidden": 30,
+  "strengths": [
+    0.0,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "rewire_seeds": [
+    448000,
+    448001,
+    448002,
+    448003,
+    448004,
+    448005,
+    448006,
+    448007,
+    448008,
+    448009,
+    448010,
+    448011,
+    448012,
+    448013,
+    448014,
+    448015,
+    448016,
+    448017,
+    448018,
+    448019
+  ],
+  "no_graph_replay_max_error": {
+    "ridge": 4.489519866979208e-12,
+    "ensemble": 4.423794663921399e-12,
+    "scale": 4.884426196838376e-13,
+    "observed": 4.988010005035903e-12
+  },
+  "input_sha256": {
+    "norman.npz": "08d1df2d6b7be0b66b3a32ab68c9071aa8ae57a2448a0a224f471e0983f59d0f",
+    "marker-design.csv": "adadc23b05c2138f78b10ce56623b63137da8f44f0719d0f8571ca395217e5b7",
+    "norman-predictions.csv.gz": "29a977a755b43726674a6f7413a9f0c1ac9448b7235b62a65ecdfa37a4687c21"
+  },
+  "output_sha256": {
+    "norman-predictions.csv.gz": "af6c385149702bcd7bc4a8682a53aad51436aa3ea7c2e258b2e9ac4c7fba68a6",
+    "norman-edges.csv.gz": "0dc266cb51458fce97b1dfa20cffdff9fdba33bc5b061e39892dddf18f0b7c6f",
+    "norman-rewiring.csv": "b9da66676b284a1bc45cb45f0a56c9fac549f68f1c8ac9670abf3f2f92ff5e01",
+    "norman-tuning.csv": "e6b3ebe4afe94b30adec773fa1ed552bc1e29ebe884ed13340bddacd2bdbb8f2",
+    "norman-coefficients.csv.gz": "9b2b69490362d4d03ea4148083392587bf76557d9a76674b81fd0567d63e70cb"
+  }
+}

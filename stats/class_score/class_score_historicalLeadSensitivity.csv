@@ -1,0 +1,2 @@
+dataset,evaluation,best,runner_up,best_minus_runner_up_gain,gain_ci_low,gain_ci_high,n_parent_omissions,best_first_or_tied_after_omitting_parent,first_after_omitting_parent,min_parent_omission_gain,max_parent_omission_gain
+norman,historical,E_coresponse,B_hallmark,0.006140997752305623,-0.02734749960728969,0.03739776508459861,37,35,B_hallmark|C_collectri|E_coresponse,-0.002369938189849985,0.014202249036308512

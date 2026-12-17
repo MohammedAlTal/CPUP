@@ -1,0 +1,35 @@
+{
+  "dataset": "wessels",
+  "n_pairs": 136,
+  "panels": [
+    "original",
+    "cell_cycle",
+    "bioenergetics",
+    "growth",
+    "proteostasis",
+    "redox_hypoxia",
+    "inflammatory"
+  ],
+  "n_hidden": 30,
+  "replay_max_native_error": {
+    "none_ridge": 4.861000491018785e-12,
+    "none_ensemble": 4.6131987119224505e-12,
+    "none_observed": 4.986233648196503e-12,
+    "none_scale": 4.957145804951324e-13,
+    "original_ridge": 4.978017997814277e-12,
+    "original_ensemble": 4.954703314297149e-12,
+    "original_observed": 4.986233648196503e-12,
+    "original_scale": 4.957145804951324e-13
+  },
+  "inputs_sha256": {
+    "results/cross_panel_inputs/wessels.npz": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+    "results/rotation_inputs/wessels.npz": "cf0c9440717f8257e5782da825c6da470873a6429d92536ef5b26e28a8af1d58",
+    "results/cross_panel_models/wessels-predictions.csv.gz": "5f687d69c1c0f6f838c7b38e5eee477be0898528fb8af27c47d03e57b463f282"
+  },
+  "outputs_sha256": {
+    "wessels-predictions.csv.gz": "5bbe78f3cf8fa0fb3e3baa6e75c53fd5b2a63478df2833aff23f85546a052d6e",
+    "wessels-selection.csv": "c1624331f04c941280161346324a13af9fd705ab74f22c9afbb135283ba4046a",
+    "wessels-inner-losses.csv": "514af79ece734f3f6b76703ff4d52536ed5b2da74e24f1e95a67635befad016e",
+    "wessels-rank.csv": "de4b8b1d3509650c478a1b5e0b25bdf383ca0b96a8b477dd81b75e573a7525eb"
+  }
+}

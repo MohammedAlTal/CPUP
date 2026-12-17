@@ -1,0 +1,64 @@
+{
+  "pooled_pair_rows": 230400,
+  "group_rows": 1382400,
+  "reference_sha256": {
+    "sampling-orders.csv.gz": "5928a9d3e8f940c6e5bd4f8bf126748845199f0da9390ab5b69f28c2936682bb",
+    "pair-errors.csv.gz": "2421b6802f615a39c353886fe15378452a4d539c39a655ca2015ff52ce9f42d8",
+    "group-transfer.csv": "f7e740608da93ed50c3924544d6f322f0141eeb94f1c022d4d39d9f517dffd1f"
+  },
+  "output_sha256": "f935e49ad4c5e602c654c8c44d05d5d86d483c0ce781c6343b04dc16582432ab",
+  "pooled_replay": [
+    {
+      "source": "norman",
+      "destination": "wessels",
+      "assay": "original",
+      "pair_rows": 65280,
+      "max_absolute_difference": {
+        "adapted": 5.00022245830678e-12,
+        "local": 4.99977836909693e-12,
+        "addition": 4.815703391614079e-12,
+        "frozen_source": 4.8754333903389124e-12,
+        "archived_local_ensemble": 4.777511719566974e-12
+      }
+    },
+    {
+      "source": "norman",
+      "destination": "wessels",
+      "assay": "cell_cycle",
+      "pair_rows": 65280,
+      "max_absolute_difference": {
+        "adapted": 4.9966697446279795e-12,
+        "local": 4.99800201225753e-12,
+        "addition": 4.815703391614079e-12,
+        "frozen_source": 4.941158593396722e-12,
+        "archived_local_ensemble": 3.255395952805884e-12
+      }
+    },
+    {
+      "source": "wessels",
+      "destination": "norman",
+      "assay": "original",
+      "pair_rows": 49920,
+      "max_absolute_difference": {
+        "adapted": 4.998224056862455e-12,
+        "local": 5.000000413701855e-12,
+        "addition": 4.64761562568583e-12,
+        "frozen_source": 4.891864691103365e-12,
+        "archived_local_ensemble": 4.310551915409633e-12
+      }
+    },
+    {
+      "source": "wessels",
+      "destination": "norman",
+      "assay": "cell_cycle",
+      "pair_rows": 49920,
+      "max_absolute_difference": {
+        "adapted": 4.99844610146738e-12,
+        "local": 4.99933427988708e-12,
+        "addition": 4.64761562568583e-12,
+        "frozen_source": 4.959588295605499e-12,
+        "archived_local_ensemble": 4.881872683881738e-12
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "input_sha256": {
+    "results/variance_measurements/manifest.json": "8ea9036ee49990380ff173446857da1f06176819a7bd3b2e17aaab74bf4c15e0",
+    "results/variance_measurements/measurements.npz": "8dd815aed038876c3f16c0997bec415f55c8791dd493e5f91506b3f625984815",
+    "results/v1_freeze/development-predictions.csv": "d1d1f951decf9fb7b15b3c2272cc085897feaa2b17048c3879f04553ab67c47f",
+    "results/parent_training/predictions.csv": "1ae660a5ce7f9d089a2ca7cac1e218ffbbbbb6c28cb612b5c15c96b2f3d33473",
+    "results/masking/program-relationships.csv": "f149decf08b06a48276989dd6bbf79718aa7236569ede0aa6d853d2dadfa3084",
+    "data/program-panels/k562-review-v1/panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "data/program-panels/k562-review-v1/graph-example-cells.csv.gz": "6ab915acc010909b995b3e35ea654d4ad368480e33c7737633e1870ba8c087b4"
+  },
+  "output_sha256": {
+    "contrasts.csv": "2ed4ce66a5c3fc8ed6c083d46da6cef39cafaec2ce8d8308680e72280776ccac",
+    "edge-contrasts.csv": "8a88c3286a5a2e6302a3fa637d9a82f0bcd1cb25049012ad9b557089a4b6bb5c",
+    "errors.csv": "26e1c4d385da6a8edae8478f6251c4cf1b513b205197b802dfed2b6dbb90cdb2",
+    "figures/cells.png": "57f7f9df54b168e8107005199618b3d29e2ee1722e921069fe0919ee637a4ebb",
+    "figures/cells.svg": "0b5eabfc0a0698e8f05356c39fe0f0596171b5a8b9308399cffcb74ea3a2dee2",
+    "figures/explore.html": "e3d8d4a76df3d17f7a56b5b8a055f63f8a2c66ea34a8baf6a70b949a4418ef07",
+    "figures/masking-networks.png": "ab513a1ea70619c8d8ac090daae01e9f78d78e6b91512f8445b3976e7772b01e",
+    "figures/masking-networks.svg": "e28fc4437762d1090c270f7da855cbb693cf12b0895e97b27dc7ecc02dd5b683",
+    "figures/networks.png": "fb3ebb6f8df346393ba60881a75792c1b59e9416f5b52939955a60cc46108dc4",
+    "figures/networks.svg": "a547dc9bd41f376e14ef79224f5e90c5fcb97f3650b8525d2333d03120a09121",
+    "figures/selection.png": "025861efec0cb3c6ee539bc8e62ac1682b4854bf65dec1599063048523398256",
+    "figures/selection.svg": "1c96d99c7bea17686b3d3d45185ab97eb2396d9701f300142bf5924e4fc7a447",
+    "neighbors.csv": "099e15cb98192effa907a7557c5aa077601ba47a4899903beab3b2f6a715ea3b",
+    "pair-losses.csv": "24af0254b7f50f3460d8c70a4a76fb020a2e3ce36c1b3a8cfb9d54e1cb5da4f8",
+    "parent-holdouts.csv": "660562f1625c738deadbd4a4d7b6ab5b7d712859c8fe75ac79182e89a238dfcb",
+    "predictions.csv": "fdc2d467ca71937b0416a4949871b8caed39628b77ac3aab2308841f34d74ad8",
+    "random-maps.csv": "2235bca63174825f884f014c4d8e38566daea09334dc584feaa94e198725fb14",
+    "relationships.csv": "4347af83b20cbe8227bfed847bcbe0c1207c0661eff8ab5dd03910967bf2cabe",
+    "tuning-sensitivity.csv": "20406001bf195239b9af4add7f30cb475ff882b68150b7fc5aeaacd6b6d22336",
+    "tuning.csv": "92baaa6aeb07724e0e1acb1bc56cb505860cb6e8c8a35589b52bb220fe208d06"
+  },
+  "rows": {
+    "predictions": 416,
+    "parent-holdouts": 832,
+    "neighbors": 5340,
+    "tuning": 2400,
+    "errors": 245,
+    "contrasts": 80,
+    "pair-losses": 208,
+    "relationships": 42,
+    "edge-contrasts": 56,
+    "random-maps": 81,
+    "tuning-sensitivity": 30
+  },
+  "cohort": "104 development pairs, 5 original folds, 4 programs. Separate 70 parent holdouts.",
+  "graph": "Highest absolute training-double Spearman association, ties in primary program order.",
+  "features": "Every selected program supplies sum, absolute difference and product of scaled singles.",
+  "tuning": "Refit neighborhood within inner training splits. Minimize pooled validation MAE per output.",
+  "penalties": [
+    10.0,
+    1.0,
+    0.1,
+    0.01
+  ],
+  "baseline_max_log2_error": 1.021405182655144e-14,
+  "random": "Average errors over all 81 fixed one-neighbor maps, independently verified by enumeration.",
+  "weighted": "Vote shares from 300 training-only cell resamples. Compare against equal weights.",
+  "contrasts": "First minus second, 10,000 paired resamples of 104 pairs, fixed forecasts, seed 4548.",
+  "tuning_sensitivity": "Post hoc check of fixed penalties and separate pre-tuning of candidates.",
+  "illustrations": "Only plots use the cell extract and masking table. DUSP9 + SNAI1 is a development pair.",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  }
+}

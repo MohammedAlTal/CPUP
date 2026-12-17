@@ -1,0 +1,71 @@
+{
+  "accession": "GSE217066",
+  "publication": "https://doi.org/10.1016/j.cell.2022.11.026",
+  "sources": {
+    "GSE217066_family.soft.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217066/soft/GSE217066_family.soft.gz",
+      "sha256": "124d2edc2e6b933ad14ed9b579993c88391930177883f11eb9e39f7b39858bdc"
+    },
+    "GSE217066_210715_combinatorial.h5ad.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE217nnn/GSE217066/suppl/GSE217066_210715_combinatorial.h5ad.gz",
+      "sha256": "6008ac8a187e1a20b386a33d3b5c75d0cb0f8f00908bf6b5306bf40a7372c8c0",
+      "decompressed_sha256": "69e6f63cf3e6cbe0fb6c8991617001c077269898c47f7ec2d9c8320110cfd02c"
+    }
+  },
+  "read_boundary": "Full compressed file transported as opaque bytes. Numerical expression, RNA QC, embeddings and cluster assignments were not accessed as data.",
+  "hdf5_metadata": {
+    "obs_field_names": [
+      "TF",
+      "__categories",
+      "_index",
+      "batch",
+      "louvain",
+      "n_counts",
+      "n_genes",
+      "percent_mito"
+    ],
+    "var_field_names": [
+      "_index",
+      "dispersions",
+      "dispersions_norm",
+      "highly_variable",
+      "mean",
+      "means",
+      "n_cells-0",
+      "n_cells-1",
+      "n_cells-2",
+      "n_cells-3",
+      "n_cells-4",
+      "n_cells-5",
+      "n_cells-6",
+      "n_cells-7",
+      "n_cells-8",
+      "std"
+    ],
+    "read_annotation_fields": [
+      "/obs/TF",
+      "/obs/batch",
+      "/var/_index",
+      "/raw/var/_index"
+    ]
+  },
+  "panel_definition_sha256": "07422186fc642138320dc318b32caaddc0be3ca14b9a3e57989f2088eecc0ff2",
+  "observation_rows": 167947,
+  "feature_axis_lengths": {
+    "processed": 8506,
+    "raw": 37302
+  },
+  "unique_identifiers_by_axis": {
+    "processed": 8506,
+    "raw": 37302
+  },
+  "minimum_cells": 30,
+  "pooled_counts_only": true,
+  "output_sha256": {
+    "condition-counts.csv": "d373f1b60e20eb7a3c4a19adb710462dc319a72d84acb49e1f0baa4bfd0a8d30",
+    "condition-strata.csv": "fe5af94a34f588258320b34b3127f5a1530efc634900da592275168382662afe",
+    "geo-samples.csv": "ab5d0b38ce6093230ad0bc20f2d01c3a8ff8278f5c3653c832ba253e51ac5875",
+    "lower-order-support.csv": "413ea9e46889b4553ff05cbd077c9d07ddfa97ac18535c1aace80de7b6bcb03d",
+    "marker-axis.csv": "45796e9826c399f2c72b95c6e37b951994811de3e06a6dea04734a468f9a226b"
+  }
+}

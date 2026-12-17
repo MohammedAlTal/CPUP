@@ -1,0 +1,3 @@
+program,genes,random_sets,median_cell_half_rho,reference_median,reference_p05,reference_p95,reference_at_least_as_high,median_abs_log2_cpm_gap
+late_cell_cycle,6,500,0.402622848849,0.629942463197,0.453992328426,0.797478747667,485,0.0101830672697
+er_folding_quality_control,6,500,0.471480406386,0.381419759486,0.228198735227,0.591055878084,116,0.00939869800225

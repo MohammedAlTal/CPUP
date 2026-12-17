@@ -1,0 +1,73 @@
+{
+  "panel_version": "k562-review-v1",
+  "panel_status_for_measurement": "approved_by_project_owner",
+  "input_sha256_uncompressed_contents": {
+    "panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "s-control-evidence.csv": "e23db42325b0b4ce449298f04590a23c22d95d0a0663d4e9a34911ea2158f1d3",
+    "single-and-control-counts.csv.gz": "012975c73baedcf2bf8282a51c3b09a1ac032c41b9577bdb40aafec0572a744e"
+  },
+  "dataset": "Norman GSE133344 filtered, singles and S",
+  "n_targets": 105,
+  "cell_counts": {
+    "S_control": 2425,
+    "single": 47269
+  },
+  "primary_panel_ids": [
+    "g1s_replication",
+    "mhci_loading",
+    "glycolytic_enzymes",
+    "erythroid_output"
+  ],
+  "pseudocount_cpm": 0.05,
+  "split_seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "repeatability": "Uncorrected Spearman rank correlation across targets between disjoint cell halves.",
+  "omission_change": "Reduced minus full score. Reversals have strictly opposite signs.",
+  "table_rows": {
+    "responses": 525,
+    "marker_effects": 3990,
+    "half_scores": 5250,
+    "repeatability_by_seed": 50,
+    "repeatability": 5,
+    "marker_omissions": 1260,
+    "omission_summary": 12,
+    "lane_qc": 864
+  },
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "networkx": "3.6.1"
+  },
+  "output_sha256": {
+    "figures/marker-coverage.png": "40bd23b6fab3357e50c8e8a4784dea524f279443f3ef4b400abba5e3b821db26",
+    "figures/marker-coverage.svg": "a606eb182c8bc6e0edd2fdf03c1e547a6e8c03754d0ae09ebd28a86d94d7a444",
+    "figures/marker-influence.png": "a0fa844da68848ee0808a799a4cdee720cc3fb6f1f01f8b6775efa881cb516d9",
+    "figures/marker-influence.svg": "5595f03b57372ccd02afd1798aacc50d43c2592bba924425426177ac1fcffbd3",
+    "figures/panel-membership.png": "6df8345da48b96b986234d1a71a55999533e3c1ab7ba2a99300de9f2a8a4aba5",
+    "figures/panel-membership.svg": "c2317c169412ec8267a3f8fa9611e62161d97c99c423b91d2d1a4dca3fd104c7",
+    "figures/single-responses.png": "c8a338ebfc11a2c53a9cb379e0afd99d3e2336cca7d022de4a9cf77bd8dc6b27",
+    "figures/single-responses.svg": "3b79ec784734e70d8480c5c4f3557910f4c6683d3c45738cd251bbd7c02a06c1",
+    "figures/split-half-repeatability.png": "59d181301ef6d6309c0a5f4bce5f9994bc757e39bfc5c317f301ef054b763fa8",
+    "figures/split-half-repeatability.svg": "cc736bf4505e6003f648fb63b76a5b459adcff1f0afd758399110d9f687e5744",
+    "half-scores.csv": "b82f029064572d155c1ca5e98da02921c8683a3d3d5992ce2281b1ce9d379fd6",
+    "lane-qc.csv": "8767cb7782285053275bfe971ca63162b9be4d7bb10c0026388a072a23ba6402",
+    "marker-effects.csv": "1b47854cb7efa3ab1334b833bf956add0dbd9492f4aee9efdea1f28b32e2a33c",
+    "marker-omissions.csv": "8fcda2ed82521ad62ecccf4c8ffba90de7c08b1658b4b555fe552dfa173a3aa1",
+    "omission-summary.csv": "8166c34558a431c4a9520a4c7fa6f23bb8fde969d2a1a8357bc923e796d295fd",
+    "repeatability-by-seed.csv": "3858e3d1d3d6c82c7049125f86e92d3b7102547ee484dd8402ebb2e9b9ab2281",
+    "repeatability.csv": "26370701453b3f92079f2739dc9a1f84c4df40a8101df9a1fa2a18558d540648",
+    "responses.csv": "2a1e52f5d9384940b0460f857e645a102fed7a87c3ed068f958fddd232eb0cee"
+  }
+}

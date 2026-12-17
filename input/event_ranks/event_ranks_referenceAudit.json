@@ -1,0 +1,12 @@
+{
+  "archive_sha256": {
+    "double_perturbation_results_predictions.RDS": "299c94fd03890fc225bfd5ac33124723a50406945f7e30e6b0f18fc6006c6257",
+    "double_perturbation_results_parameters.RDS": "79bfcf19c5458a6298c8f14f924e615c458f3db124c64104736ed6c790b89136",
+    "41592_2025_2772_MOESM3_ESM.xlsx": "c9bd4d688b8ca8a3d3846593da3bab80cc2e65dbdbdc251a96b2bdcd05b75081",
+    "41592_2025_2772_MOESM6_ESM.xlsx": "1f05ffc452445de659d9b0bb4b05c673892ce7a4f2657ea3098a7904f95f24b3"
+  },
+  "verified_points": 808,
+  "max_error": 4.551914400963142e-15,
+  "metrics_sha256": "bca50794a7dd9d6787578b82f966d4b9f6a97c0cd0ff6d4faae3a9474f54307c",
+  "attribution": "Ahlmann-Eltze, Huber and Anders (2025), doi:10.1038/s41592-025-02772-6. CDSE metrics on the archived predictions, doi:10.5281/zenodo.16092690."
+}

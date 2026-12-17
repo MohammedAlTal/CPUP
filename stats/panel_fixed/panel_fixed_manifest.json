@@ -1,0 +1,24 @@
+{
+  "version": "shared-manual-v2",
+  "source_programs": 39,
+  "screen_role": "S controls only",
+  "minimum_markers": 4,
+  "minimum_control_detection": 0.05,
+  "minimum_control_cpm": 1,
+  "role_counts": {
+    "primary": 32,
+    "sensitivity": 7,
+    "exclude": 1
+  },
+  "input_sha256": {
+    "results/shared_programs/review-table.csv": "35920aa92197f5dc74a207ca40c02b27c8ae6be393cd6c92c91c16560c821a5e",
+    "data/program-panels/shared-manual-v2/biological-decisions.csv": "092176742f7214f223725dad890c24112de58f91e9697530352b2b3e0a32b84c",
+    "results/shared_program_definitions/candidate-aliases.csv": "c0d701c1455d6d65a7cf0d4a45fc371e8ed037a87adb28ef1fb9fdf13aeaabb4",
+    "data/program-panels/shared-manual-v2/alias-evidence.csv": "7b7ba3fa84a0b0506fb0b1881d69ef2540fd0293f5e91846b5b2ed8e5de3e434"
+  },
+  "output_sha256": {
+    "alias-audit.csv": "1d18925471bfe975f93489ab8535679a15bb7485ce67900fd42b1b3b5446bd92",
+    "endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+    "markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030"
+  }
+}

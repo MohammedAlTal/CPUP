@@ -1,0 +1,3 @@
+site,program,n_healthy,n_disease,healthy_median,disease_median,difference
+Cambridge,glycolytic_enzymes,9,12,0.776275882,0.780549246,0.00427336403
+Ncl,glycolytic_enzymes,12,37,0.82004365,0.904385223,0.0843415734

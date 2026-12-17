@@ -1,0 +1,25 @@
+{
+  "measurement_manifest_sha256": "8ed2b9d024f531190672f1aa7f65bacc46e606bfb20ac5596b6bb236a14e4f2b",
+  "input_sha256": {
+    "program-forecasts.csv": "33c84cfa705eb4cecfba77f695a47d850c3737b0a0deaa4ac4b086f75ac12a00",
+    "thresholds.csv": "8cc7af3930914f149f80c5a8a5d6035c56713e621bd8850f889f601396c75805",
+    "event-labels.csv": "e942e0e1ddbebe16da87801011858d53330866b77a79a1dd18f36fe2239701f7"
+  },
+  "cohort": "104 Norman development pairs; 32 primary and 7 sensitivity programs scored separately.",
+  "score": "Mean absolute scaled error over available programs within pair and then over pairs; delta is linear minus log.",
+  "uncertainty": "Fixed forecasts; 10000 whole-pair bootstrap draws, percentile interval, seed 4480.",
+  "event_cutoff": "Training-fold 90th percentile of absolute residuals for each program, forecast and readout. Strict exceedance in the same signed direction.",
+  "verification": "All 195 archived log cutoffs and 4056 archived log event directions reproduced.",
+  "n_archived_vs_physical_log_directions_changed": 0,
+  "output_sha256": {
+    "scale-errors.csv": "771c819b2400c3663d8590f7eaca53dddb2c3eabfc0aabd57e0a5a15db336690",
+    "fold-errors.csv": "b044e690bf5351c2bf477b486ca45d11476b21d2349e8b56365a1dac0c882572",
+    "pair-errors.csv": "9c536358cb4fe6862e91dcd91937038aaf081b746c9aa34c5a744b40ab6cc314",
+    "program-errors.csv": "d2edce26b8d9a5476b49ecede0787200933232405263ad7c810a5227e6730bda",
+    "event-labels.csv": "4c61e912fef4c68f61c6c36dd18d823d3ff886cc3764e7b11b73d0708aa83345",
+    "event-cutoffs.csv": "6da38801f9adc75e53eb5ea56f5dc4fc5e14c9dc43d11e18b8dc8ac5d869083d",
+    "event-overlap.csv": "04c770ddc091e1495bf4553df71d38099ee59cd4fc91ec391d1f7d73f5dbb9a9",
+    "persistent-departures.csv": "197eeb43bded574d64354211fb289e9b153759b32ce554d018554bd29947b514",
+    "primary-persistent.csv": "8537eba4fce8d3d43a225377f262b729981e36f14b23bbe91c7b014df96a2c36"
+  }
+}

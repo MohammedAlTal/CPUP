@@ -1,0 +1,21 @@
+{
+  "dataset": "wessels",
+  "inputs_sha256": {
+    "wessels.npz": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+    "family_inputs/wessels.npz": "b1d8f9acb6a2dd1e9fecc5cfeb1cf5932ae412ce7002f3014ebcfb6dde8b1631"
+  },
+  "programs": 32,
+  "centers": [
+    "glycolytic_enzymes",
+    "g1s_replication"
+  ],
+  "development_pairs": 136,
+  "ridge_penalty": 0.1,
+  "repeatability_penalty": 0.25,
+  "shuffle_seed": 4480,
+  "output_sha256": {
+    "wessels-predictions.csv.gz": "5f687d69c1c0f6f838c7b38e5eee477be0898528fb8af27c47d03e57b463f282",
+    "wessels-fits.csv.gz": "fe98853d2f03118c2176e4f7020a186e961595bc11624d00381a4e4ac3d3bbb3",
+    "wessels-donors.csv.gz": "f2d7409890df3b11f069534eaa45efc66367454fa436a4ca68a5ad06d05d55e0"
+  }
+}

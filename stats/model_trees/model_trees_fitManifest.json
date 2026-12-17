@@ -1,0 +1,34 @@
+{
+  "protocol_sha256": "7ffaf224f50f3e2fe8c8b78e9220f84f3471b250980272072db71370545e829d",
+  "protocol_commit": "30aa2d61a70276afa6e6e966a9bd04bedbcf958f",
+  "ablation_input_sha256": {
+    "measurements.csv": "2564cfd0be63d95ddc89756501d590ae20a7d6c1a690e20a8edcacc27aac52c0",
+    "oof-predictions.csv": "a28a6bd7054c71c523633befb953f874c37522e6a3b86e52bf24bf88f0dfd224"
+  },
+  "sklearn_version": "1.8.0",
+  "tree_features": [
+    "sum",
+    "absolute_difference"
+  ],
+  "min_samples_leaf": 12,
+  "tree_seed": 4480,
+  "depth_options": [
+    1,
+    2
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "development_pairs": 104,
+  "endpoint_counts": {
+    "primary": 32,
+    "sensitivity": 7
+  },
+  "calibrated_oof_max_difference": 1.199040866595169e-14,
+  "output_sha256": {
+    "oof-predictions.csv": "ae1e0f284fea536c7d46d7edc7450d40aef1a0f37c3fafcbc2f18dd74e3421b1",
+    "depth-selection.csv": "e03dffb1b5850a15cc8e845e226b25d7f3ea74c90b0da37c35c62e7076375606",
+    "inner-scores.csv": "b9e2b822026dacb9506b06c1ecdac2ff3a70270fe8d8eb1ac8c7039198f58f62",
+    "outer-fits.csv": "d4b51cb197fac785b9e9aa1d07563c0e9704a6871ece68386580730786ca9c8a",
+    "outer-tree-nodes.csv": "be108d843b8cf8ebc71ade6cf4f27279a85cd972f15197eb35f1bc88e53ecbfa"
+  }
+}

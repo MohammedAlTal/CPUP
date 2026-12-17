@@ -1,0 +1,15 @@
+{
+  "accession": "GSE257547",
+  "gene_readouts_in_processed_table": 92,
+  "captured_human_ids": 92,
+  "overlapping_genes": [
+    "ATIC",
+    "DDIT3",
+    "GAPDH",
+    "PKM"
+  ],
+  "source_sha256": {
+    "GSE257547_cDNA_targeted_panel.csv.gz": "73702679a687f5b7cd49b19448983bb42fe5c4ac84c729402dc4c00ebeba9d11",
+    "GSE257547_d2n_processed_data.txt.gz": "8d926b19411ad33d7ed638b97c1a14c38e5b8468dedaefa173ed2a12f5e9da61"
+  }
+}

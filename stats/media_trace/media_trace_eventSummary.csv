@@ -1,0 +1,5 @@
+pair_id,program_id,direction,views_passing_of_four,weakest_order_ratio,n_markers,pooled_supporting_markers,supporting_all_order_views,top_three,top_three_absolute_share,top_three_matching_all_views,largest_opposing_marker,pooled_departure_log2,both_orders_both_assignments_pass,omissions_changing_any_order_view,omissions_changing_joint_decision
+MED16+MED24,ribosome_biogenesis_nucleolar,above,3,0.2639763974515104,48,38,21,"NOP16, WDR75, BOP1",0.1459002216771189,2,UTP15,0.4877026027003363,False,2,0
+MED22+MED24,lysosome_vatpase_tfeb,below,3,0.9920462349840481,28,28,18,"TPP1, CTSD, CTSA",0.236702673051541,3,,-0.7809730614021674,False,11,11
+MED22+MED24,ribosome_biogenesis_nucleolar,above,4,1.276102590900327,48,39,30,"RRP12, NOC4L, IMP4",0.157343237115172,3,UTP15,0.6972433430803097,True,1,1
+MED22+MED24,spliceosome_core,above,4,1.034689656723513,35,27,18,"PRPF19, SNRPF, PRPF4",0.2919400474215392,3,U2AF1,0.4573168836040723,True,12,12

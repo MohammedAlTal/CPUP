@@ -1,0 +1,24 @@
+# Estimating repeatable program co-response
+
+This follow-up is exploratory. We inspected the earlier [residual networks](../score_notes/score_notes_residualNetworks.md) before designing this test. The following choices precede fitting the new estimator. Keep the 27-pair Norman evaluation closed.
+
+## Quantity of interest
+
+Rank each program's double-minus-singles residual across pairs, then center its ranks and divide by their Euclidean norm. For two disjoint measurements X and Y of the same pairs, compare the existing within-view network R = (XᵀX + YᵀY)/2 with the crossed matrix C = (XᵀY + YᵀX)/2. R − C is the cross-product of the view differences divided by two. Removing this term discounts shared fluctuations within a measurement, including real differences between guide configurations. C targets the repeatable component of **observed ranks**. Its diagonal is self-agreement. Negative values and weak agreement make division by the diagonal unreliable. We do not estimate latent error-free correlations.
+
+## Proposed estimator
+
+Diagonalize C. For each fixed eigenvector q, omit all pairs containing one parent, rerank each remaining view, and recompute the crossed score along q. With m represented parents, let v equal (m−1)/m times the sum of squared differences of these scores from their mean. Use v as a sensitivity penalty. Parent neighborhoods overlap and q was estimated using all fitting rows, so this is not a calibrated sampling variance. Discard negative eigenvalues. Replace each positive eigenvalue λ with λ × λ²/(λ² + v), then reconstruct the matrix. Weak modes that change when one parent is removed receive less weight. Never rescale the diagonal to one.
+
+Compare the proposed rule with the existing mean within-view Spearman network, a single view, pooled residuals ranked after averaging, unregularized crossing, positive-eigenvalue clipping alone, zero edges, and a single scalar times R. Estimate the scalar by projecting the training C off-diagonal onto the training R off-diagonal and clipping the slope to [0,1]. Also compare against C shrunk to the proposed off-diagonal norm when possible. All controls use training views only. No hyperparameter search.
+
+## Evaluation
+
+- **Primary.** Wessels THP-1, 86 pairs, eight programs and 28 edges. Split the cells for each double orientation into two groups within construct and lane, balancing group sizes over lanes. Split each parent once into four disjoint groups, balanced within target, construct and lane. Split non-targeting cells too. Each estimation half sees two orientations with separate parents and controls. Fit on one half, score against the other half's C, then reverse. The same perturbation pairs recur. These are independent cell allocations within one screen, not independent biological replicates.
+- **Sensitivity.** Rearrange the same four groups so that both fitting views use one orientation and both evaluation views the other. This asks whether an estimate transfers across guide configurations. Analyze the original four Norman programs separately on 104 development pairs with the same method, using four balanced disjoint cell partitions and the frozen lane-adjusted scoring rule. The original Norman and Wessels panels differ.
+- **Reproducibility.** Use 50 allocations, seeds 44810–44859. Average squared off-diagonal error against the unseen crossed network over edges, directions and allocations. Report relative reduction versus R and zero, the rank agreement of the two separately fitted edge vectors and the spread of edge estimates. A constant graph has undefined agreement. Evaluate a second target, the unseen within-view network, to make the change of estimand visible. Assess parent sensitivity by omitting each parent from the evaluation rows with fits fixed. Report descriptive variation over allocations. Repeated use of the same pairs and cells rules out treating these as independent trials.
+- **Interpretation.** A contribution beyond crossing requires lower error than crossing alone, a positive gain over zero and comparison with simpler shrinkage controls. Reduced error and increased edge-order agreement are separate claims. The technical check cannot establish causal direction, independent biological replication or a novel molecular interaction.
+
+## Additional diagnostics from the assay review
+
+Repeat the primary allocation after omitting lane 1, which has higher median counts. Compare full-array agreement with separate versus reused single measurements to expose the effect of shared subtraction. As a code and interpretation check, simulate 200 screens per setting with the Wessels parent layout, known within-view correlated noise and either zero or two shared latent factors. Score off-diagonal estimates against the population cross-view Spearman values under a Gaussian model. The simulator illustrates the assumptions and provides no biological validation.

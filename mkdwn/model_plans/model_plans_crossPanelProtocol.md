@@ -1,0 +1,24 @@
+# Does one measured panel improve forecasts on disjoint cells?
+
+Use 104 Norman double activations and 136 Wessels double knockdowns on their existing five pair folds. Fit and evaluate separately in each screen. Earlier analyses of these development pairs are known. Exclude the historical 27 Norman pairs and the Joung dataset from this experiment.
+
+## Assay and endpoints
+
+Freeze one central panel with two measurements, **glycolytic enzyme RNA (9 genes)** and **G1/S replication RNA (4 genes)**. These are the two programs in the original illustrative central panel that belong to the 32 shared primary measurements. Use the same center in both cell lines. Predict all 30 remaining programs. Remove the center’s marker IDs from every hidden endpoint before measuring the singles or doubles, reweight the surviving markers equally and require at least four. This affects S phase, DNA replication fork and origin licensing. The experiment assesses a two-score RNA assay on a double that has already been measured in some cells.
+
+Group the 30 hidden programs before evaluation: cell cycle and repair (7), respiration and mitochondria including TCA (5), intermediary metabolism (6), RNA and translation including mitochondrial ribosome and Pol II initiation (7), stress responses (3), and degradation (2). Give all endpoints equal weight for the overall result. Use equal weights within each group for its descriptive summary.
+
+## Crossed measurements and models
+
+1. Use the first registered stratified split (Norman 4480, Wessels 4500) for the primary test. In orientation A→B, measure the center from double cells A and their D-control half, then measure hidden RNA in different double cells B with the other D-control half. Reverse A and B and fit that orientation separately. Use the same parents, folds, hidden cells, controls and output definitions in every matched comparison. Preserve each pair as a unit for training and uncertainty.
+2. Start from raw addition for each hidden outcome. Both information arms have access to the parent singles for that hidden program and for the two central programs, encoded by the same three symmetric features (sum, absolute difference, product). Add only the two measured central double shifts to the second arm. Fit the original residual ridge with training-only feature standardization and penalty 0.1, and the original ensemble that shrinks ridge corrections toward addition using inner out-of-fold training errors, a shared-weight shrinkage term and the 0.25 parent repeatability penalty. Hold the observed central measurement fixed when changing the single-cell parent partitions for that penalty. All views of a pair belong to its same outer fold. Fit a calibrated sum as an additional reference.
+3. As a negative control, move the two center measurements together to a different pair using a fixed outcome-independent derangement within each original fold. Compare the resulting held-out predictions to matched and singles-only inputs. Also check whether the effect persists when both arms receive the previously leading family features (three fold-specific co-response components in Norman, three control-NMF components in Wessels). These families were selected in an earlier comparison on these same development cohorts.
+4. Repeat over all ten registered splits. On the first split, halve only the number of center double cells again, holding the opposite-half truth and the original reference cells fixed. In Wessels also compare the opposite physical guide arrays on the 86 pairs with at least 30 cells in each order. Swap reference assignments and compare with an ordinary mixed-guide split refitted on those same 86 pairs.
+
+## Reporting
+
+The primary effect is the reduction in held-out standardized mean absolute error from measuring the central panel for the same gene pair. Scale each program by its full-single RMS with floor 0.05. Average endpoints and both orientations within a gene pair before aggregating pairs or resampling them. Report pair-bootstrap intervals and sensitivity to removing every pair involving each parent. The ten cell splits and swapped guide assignments reuse biological material. Direct comparisons of screens also involve differences in cell line, targets and perturbation technology.
+
+Report group and endpoint effects, and assess relationship reconstruction and signed departures as secondary diagnostics. Use one-center ablations to ask which measured score adds predictive information with the other retained. Any cross-panel edges summarize predictive associations and require further evidence to support a molecular mechanism. The graph-regularized estimator and richer input assays are separate experiments.
+
+[Original design](model_plans_crossPanelPrediction.md) · [Common panel definitions](../panel_plans/panel_plans_sharedPanelFreeze.md) · [Ridge and ensemble baselines](../panel_plans/panel_plans_familyModelProtocol.md)

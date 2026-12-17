@@ -1,0 +1,97 @@
+screen,reference,method,program,markers,rho,positive,recovered,calls,array_agreement
+Norman,measured,partner,Glycolysis,6,0.667002620439,67,38,86,
+Norman,measured,partner,Ribosomal proteins,75,0.292547443832,182,5,24,
+Norman,measured,partner,Translation factors,20,0.371015230272,78,23,58,
+Norman,measured,partner,Complex I,24,0.666387990258,79,19,64,
+Norman,measured,partner,Complexes III/IV,18,0.511111257976,45,12,33,
+Norman,measured,partner,Proteasome,13,0.631585382376,89,48,99,
+Norman,measured,partner,Spliceosome,14,0.696326428106,120,49,124,
+Norman,measured,partner,Chaperones,7,0.605770914775,105,62,121,
+Norman,measured,singles_tail,Glycolysis,6,0.481886584209,,,,
+Norman,measured,singles_tail,Ribosomal proteins,75,-0.0671169548709,,,,
+Norman,measured,singles_tail,Translation factors,20,0.28895218772,,,,
+Norman,measured,singles_tail,Complex I,24,0.507912537464,,,,
+Norman,measured,singles_tail,Complexes III/IV,18,0.371405156945,,,,
+Norman,measured,singles_tail,Proteasome,13,0.505923250534,,,,
+Norman,measured,singles_tail,Spliceosome,14,0.553302645884,,,,
+Norman,measured,singles_tail,Chaperones,7,0.453157579943,,,,
+Norman,measured,ridge,Glycolysis,6,0.492513738306,,,,
+Norman,measured,ridge,Ribosomal proteins,75,0.133582930464,,,,
+Norman,measured,ridge,Translation factors,20,0.389929978422,,,,
+Norman,measured,ridge,Complex I,24,0.53003922398,,,,
+Norman,measured,ridge,Complexes III/IV,18,0.428750813724,,,,
+Norman,measured,ridge,Proteasome,13,0.652443154969,,,,
+Norman,measured,ridge,Spliceosome,14,0.550837516233,,,,
+Norman,measured,ridge,Chaperones,7,0.455437659647,,,,
+Norman,measured,no_change,Glycolysis,6,0.379177254718,,,,
+Norman,measured,no_change,Ribosomal proteins,75,0.113068822058,,,,
+Norman,measured,no_change,Translation factors,20,0.298264165408,,,,
+Norman,measured,no_change,Complex I,24,0.5220424227,,,,
+Norman,measured,no_change,Complexes III/IV,18,0.376850912528,,,,
+Norman,measured,no_change,Proteasome,13,0.623046649109,,,,
+Norman,measured,no_change,Spliceosome,14,0.437514250498,,,,
+Norman,measured,no_change,Chaperones,7,0.449621804171,,,,
+Wessels,shared,partner,Glycolysis,6,0.0717675362045,,,,0.218038586726
+Wessels,shared,partner,Ribosomal proteins,75,0.337553658191,,,,0.0454644086985
+Wessels,shared,partner,Translation factors,20,0.247587150337,,,,0.0836548893816
+Wessels,shared,partner,Complex I,24,0.537638567857,,,,0.0187084296429
+Wessels,shared,partner,Complexes III/IV,18,0.486975800745,,,,0.299023538846
+Wessels,shared,partner,Proteasome,13,0.494372376055,,,,0.080371715647
+Wessels,shared,partner,Spliceosome,14,0.7208547573,,,,0.318062172744
+Wessels,shared,partner,Chaperones,7,0.641643473749,,,,0.0181234963913
+Wessels,shared,singles_tail,Glycolysis,6,-0.0855040332091,,,,0.218038586726
+Wessels,shared,singles_tail,Ribosomal proteins,75,0.385782348224,,,,0.0454644086985
+Wessels,shared,singles_tail,Translation factors,20,0.162375583754,,,,0.0836548893816
+Wessels,shared,singles_tail,Complex I,24,0.629303269022,,,,0.0187084296429
+Wessels,shared,singles_tail,Complexes III/IV,18,0.533676116798,,,,0.299023538846
+Wessels,shared,singles_tail,Proteasome,13,0.552997782914,,,,0.080371715647
+Wessels,shared,singles_tail,Spliceosome,14,0.722571819425,,,,0.318062172744
+Wessels,shared,singles_tail,Chaperones,7,0.53401575546,,,,0.0181234963913
+Wessels,shared,ridge,Glycolysis,6,0.174244068116,,,,0.218038586726
+Wessels,shared,ridge,Ribosomal proteins,75,0.47782442568,,,,0.0454644086985
+Wessels,shared,ridge,Translation factors,20,0.335515826218,,,,0.0836548893816
+Wessels,shared,ridge,Complex I,24,0.64639841502,,,,0.0187084296429
+Wessels,shared,ridge,Complexes III/IV,18,0.636737581961,,,,0.299023538846
+Wessels,shared,ridge,Proteasome,13,0.662757677249,,,,0.080371715647
+Wessels,shared,ridge,Spliceosome,14,0.783876597953,,,,0.318062172744
+Wessels,shared,ridge,Chaperones,7,0.483919052786,,,,0.0181234963913
+Wessels,shared,no_change,Glycolysis,6,0.0536157365913,,,,0.218038586726
+Wessels,shared,no_change,Ribosomal proteins,75,0.438369734421,,,,0.0454644086985
+Wessels,shared,no_change,Translation factors,20,0.301306665409,,,,0.0836548893816
+Wessels,shared,no_change,Complex I,24,0.618755601679,,,,0.0187084296429
+Wessels,shared,no_change,Complexes III/IV,18,0.622133119487,,,,0.299023538846
+Wessels,shared,no_change,Proteasome,13,0.636737581961,,,,0.080371715647
+Wessels,shared,no_change,Spliceosome,14,0.751233548752,,,,0.318062172744
+Wessels,shared,no_change,Chaperones,7,0.448389074956,,,,0.0181234963913
+Wessels,measured,partner,Glycolysis,6,0.0309920279258,0,0,32,0.218038586726
+Wessels,measured,partner,Ribosomal proteins,75,0.352743053918,0,0,17,0.0454644086985
+Wessels,measured,partner,Translation factors,20,0.184886079532,1,1,18,0.0836548893816
+Wessels,measured,partner,Complex I,24,0.133657247983,1,0,36,0.0187084296429
+Wessels,measured,partner,Complexes III/IV,18,0.284381338742,0,0,15,0.299023538846
+Wessels,measured,partner,Proteasome,13,0.250304259635,1,0,22,0.080371715647
+Wessels,measured,partner,Spliceosome,14,0.340704750224,7,5,86,0.318062172744
+Wessels,measured,partner,Chaperones,7,0.140242464267,3,2,85,0.0181234963913
+Wessels,measured,singles_tail,Glycolysis,6,0.0624463418086,,,,0.218038586726
+Wessels,measured,singles_tail,Ribosomal proteins,75,0.457427237134,,,,0.0454644086985
+Wessels,measured,singles_tail,Translation factors,20,0.373027029577,,,,0.0836548893816
+Wessels,measured,singles_tail,Complex I,24,0.149884428511,,,,0.0187084296429
+Wessels,measured,singles_tail,Complexes III/IV,18,0.341591584509,,,,0.299023538846
+Wessels,measured,singles_tail,Proteasome,13,0.259474503514,,,,0.080371715647
+Wessels,measured,singles_tail,Spliceosome,14,0.425255908298,,,,0.318062172744
+Wessels,measured,singles_tail,Chaperones,7,0.251530732582,,,,0.0181234963913
+Wessels,measured,ridge,Glycolysis,6,0.0360300014152,,,,0.218038586726
+Wessels,measured,ridge,Ribosomal proteins,75,0.431407141846,,,,0.0454644086985
+Wessels,measured,ridge,Translation factors,20,0.320118873532,,,,0.0836548893816
+Wessels,measured,ridge,Complex I,24,0.160432095854,,,,0.0187084296429
+Wessels,measured,ridge,Complexes III/IV,18,0.264701165149,,,,0.299023538846
+Wessels,measured,ridge,Proteasome,13,0.24202085004,,,,0.080371715647
+Wessels,measured,ridge,Spliceosome,14,0.390141044389,,,,0.318062172744
+Wessels,measured,ridge,Chaperones,7,0.233586489929,,,,0.0181234963913
+Wessels,measured,no_change,Glycolysis,6,-0.00327373932733,,,,0.218038586726
+Wessels,measured,no_change,Ribosomal proteins,75,0.446634275202,,,,0.0454644086985
+Wessels,measured,no_change,Translation factors,20,0.440520779282,,,,0.0836548893816
+Wessels,measured,no_change,Complex I,24,0.157847068258,,,,0.0187084296429
+Wessels,measured,no_change,Complexes III/IV,18,0.26205953111,,,,0.299023538846
+Wessels,measured,no_change,Proteasome,13,0.256229067409,,,,0.080371715647
+Wessels,measured,no_change,Spliceosome,14,0.364422850134,,,,0.318062172744
+Wessels,measured,no_change,Chaperones,7,0.235926222935,,,,0.0181234963913

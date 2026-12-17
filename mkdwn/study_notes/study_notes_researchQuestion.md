@@ -1,0 +1,11 @@
+# Research question and contribution
+
+**Can a learned correction to addition predict the program response to activating two genes together when both single activations have been measured?** The test concerns new combinations of known targets within the Norman K562 screen. The TA asked for an ensemble with a demonstrable generalization test. The ensemble is the main experiment, and a comparison of expression and embedding-derived program relationships is a secondary figure. The primary analysis runs on a CPU.
+
+In v1 we also ask whether penalizing forecasts that change across cell halves improves predictions, and whether the forecasts recover six measured program–program relationships. [Amendment](../score_notes/score_notes_v1Amendment.md) · [Predictive results](../score_notes/score_notes_v1Test.md) · [Relationship results](../score_notes/score_notes_v1Relationships.md)
+
+A separate correction for every program can overfit when few pairs have been measured. For the primary analysis, the ensemble pulls each approved primary endpoint’s mixing weight toward one weight shared across those endpoints. For a new pair it requires only the two measured single responses. The proposed stability penalty would also account for uncertainty from the finite sample of cells used to estimate each response.
+
+The comparison with the **shared-weight blend** isolates the design decision under study. If the program-specific rule improves average error over both component models, over calibrated addition and over the shared blend, that would support allocating corrections by program in this screen. If the shared blend performs similarly, the simpler rule has the empirical advantage in parsimony. If addition wins, the study can still quantify how much reliable signal was available to a correction and which programs were hardest to measure. Cross-validated stacking itself has a long statistical history. [Wolpert, stacked generalization](https://doi.org/10.1016/S0893-6080(05)80023-1)
+
+[Draft map](../README.md) · [Closest experiments and methodological precedents](study_notes_relatedWork.md) · [Candidate penalty for unstable pair predictions](../model_notes/model_notes_repeatabilityPenalty.md)

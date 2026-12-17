@@ -1,0 +1,561 @@
+scaling,endpoint_group,model,assay,comparison,estimate,ci_low,ci_high,n_pairs,pairs_positive,source,destination
+screen_singles,All hidden programs,ridge,original,gain_over_transfer_parents,0.106968032236,0.0790280729971,0.136115219739,136,103,norman,wessels
+screen_singles,All hidden programs,ridge,original,excess_over_local_measured,0.468278267357,0.43659682376,0.50016181937,136,136,norman,wessels
+screen_singles,All hidden programs,ridge,original,gain_over_addition,0.109834289733,0.0819235334922,0.13861422483,136,108,norman,wessels
+screen_singles,All hidden programs,ridge,original,gain_over_calibrated_sum,0.0747430121852,0.0442697318823,0.106513206623,136,85,norman,wessels
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_transfer_parents,-0.0555104764224,-0.0845371526755,-0.0257496494901,136,40,norman,wessels
+screen_singles,All hidden programs,ridge,cell_cycle,excess_over_local_measured,0.63821595197,0.601670249873,0.675440521693,136,136,norman,wessels
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_addition,-0.0526442189254,-0.0798200914887,-0.0237400308153,136,43,norman,wessels
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_calibrated_sum,-0.0877354964734,-0.117507892406,-0.0585098613266,136,40,norman,wessels
+screen_singles,All hidden programs,ridge,both,cell_cycle_advantage,-0.162478508659,-0.183701026848,-0.141240288089,136,14,norman,wessels
+screen_singles,All hidden programs,ridge,both,local_cell_cycle_advantage,0.00745917595357,-0.000689053960702,0.016056521995,136,68,norman,wessels
+screen_singles,All hidden programs,ensemble,original,gain_over_transfer_parents,0.0932266939194,0.0699568501793,0.117608589179,136,101,norman,wessels
+screen_singles,All hidden programs,ensemble,original,excess_over_local_measured,0.433744431375,0.403533218148,0.464764300202,136,136,norman,wessels
+screen_singles,All hidden programs,ensemble,original,gain_over_addition,0.14359942906,0.118699242762,0.169546718687,136,117,norman,wessels
+screen_singles,All hidden programs,ensemble,original,gain_over_calibrated_sum,0.108508151512,0.0807753600193,0.136417558912,136,101,norman,wessels
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_transfer_parents,-0.0507875223879,-0.0739701200887,-0.0266641012046,136,35,norman,wessels
+screen_singles,All hidden programs,ensemble,cell_cycle,excess_over_local_measured,0.585345058149,0.550295471578,0.620730527955,136,136,norman,wessels
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_addition,-0.000414787247666,-0.0236773240317,0.0243408155322,136,66,norman,wessels
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0355060647957,-0.0601451954217,-0.0107609222131,136,52,norman,wessels
+screen_singles,All hidden programs,ensemble,both,cell_cycle_advantage,-0.144014216307,-0.162129964446,-0.125973556629,136,11,norman,wessels
+screen_singles,All hidden programs,ensemble,both,local_cell_cycle_advantage,0.00758641046631,-0.000733117156666,0.0162393011961,136,68,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_transfer_parents,0.0943992716921,0.0551297624406,0.136015548957,136,78,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,original,excess_over_local_measured,0.258107414245,0.212090236679,0.305817736367,136,119,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_addition,0.0825224607298,0.0304827325547,0.137129265032,136,69,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_calibrated_sum,0.0640315308781,0.0154298314165,0.11293297317,136,71,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_transfer_parents,0.0537008131474,0.0069694365059,0.101396659341,136,64,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,excess_over_local_measured,0.313701098843,0.260998547344,0.369111125838,136,124,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_addition,0.0418240021851,-0.0150315208723,0.102909482412,136,65,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_calibrated_sum,0.0233330723333,-0.0237955960881,0.0730046007682,136,62,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,both,cell_cycle_advantage,-0.0406984585447,-0.0680856924808,-0.0126189111503,136,57,norman,wessels
+screen_singles,Cell cycle and DNA repair,ridge,both,local_cell_cycle_advantage,0.0148952260537,-0.00201426648435,0.0310041392639,136,70,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_transfer_parents,0.0730107308925,0.039126848545,0.108626201522,136,71,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,original,excess_over_local_measured,0.247001371952,0.199280533235,0.296698936306,136,116,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_addition,0.0929217630249,0.0454443577376,0.142007690685,136,76,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_calibrated_sum,0.0744308331732,0.0277386848788,0.120845677561,136,78,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_transfer_parents,0.0512281127761,0.0121697856764,0.0906278672419,136,71,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,excess_over_local_measured,0.283913836797,0.228582981914,0.341010873727,136,119,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_addition,0.0711391449085,0.022429094925,0.123615547087,136,73,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_calibrated_sum,0.0526482150568,0.0096507669237,0.0968630315033,136,71,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,both,cell_cycle_advantage,-0.0217826181164,-0.0452575469918,0.0023512250171,136,60,norman,wessels
+screen_singles,Cell cycle and DNA repair,ensemble,both,local_cell_cycle_advantage,0.0151298467283,-0.00166652171298,0.0312989470831,136,71,norman,wessels
+screen_singles,Degradation,ridge,original,gain_over_transfer_parents,0.176444935799,0.142515529148,0.209695429595,136,111,norman,wessels
+screen_singles,Degradation,ridge,original,excess_over_local_measured,0.737207742891,0.674704697034,0.798933289468,136,134,norman,wessels
+screen_singles,Degradation,ridge,original,gain_over_addition,0.18285523729,0.13000120204,0.236855284539,136,98,norman,wessels
+screen_singles,Degradation,ridge,original,gain_over_calibrated_sum,-0.0929631850054,-0.140500340285,-0.0458579333257,136,52,norman,wessels
+screen_singles,Degradation,ridge,cell_cycle,gain_over_transfer_parents,-0.128054637152,-0.166467556077,-0.0900261722824,136,34,norman,wessels
+screen_singles,Degradation,ridge,cell_cycle,excess_over_local_measured,1.03890450254,0.974330704608,1.10672342205,136,136,norman,wessels
+screen_singles,Degradation,ridge,cell_cycle,gain_over_addition,-0.121644335661,-0.180397493399,-0.0603069026322,136,40,norman,wessels
+screen_singles,Degradation,ridge,cell_cycle,gain_over_calibrated_sum,-0.397462757956,-0.453153098457,-0.343071473389,136,11,norman,wessels
+screen_singles,Degradation,ridge,both,cell_cycle_advantage,-0.304499572951,-0.339688229176,-0.272369648687,136,4,norman,wessels
+screen_singles,Degradation,ridge,both,local_cell_cycle_advantage,-0.00280281330093,-0.0151614185185,0.00922018176694,136,66,norman,wessels
+screen_singles,Degradation,ensemble,original,gain_over_transfer_parents,0.166923205878,0.137242138452,0.19541060048,136,114,norman,wessels
+screen_singles,Degradation,ensemble,original,excess_over_local_measured,0.731660496825,0.671041578085,0.791453836782,136,134,norman,wessels
+screen_singles,Degradation,ensemble,original,gain_over_addition,0.188402483356,0.141301542622,0.236392186723,136,103,norman,wessels
+screen_singles,Degradation,ensemble,original,gain_over_calibrated_sum,-0.0874159389394,-0.130278106944,-0.0457148382945,136,52,norman,wessels
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_transfer_parents,-0.117725501461,-0.152970720777,-0.0827638643559,136,35,norman,wessels
+screen_singles,Degradation,ensemble,cell_cycle,excess_over_local_measured,1.01350639086,0.950603382598,1.07810464043,136,136,norman,wessels
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_addition,-0.0962462239832,-0.149909621764,-0.0410075765634,136,43,norman,wessels
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.372064646279,-0.422848462804,-0.322969305742,136,10,norman,wessels
+screen_singles,Degradation,ensemble,both,cell_cycle_advantage,-0.28464870734,-0.315959207508,-0.255727481243,136,6,norman,wessels
+screen_singles,Degradation,ensemble,both,local_cell_cycle_advantage,-0.00280281330093,-0.0151614185185,0.00922018176694,136,66,norman,wessels
+screen_singles,Metabolism,ridge,original,gain_over_transfer_parents,0.0788907354647,0.0468986718529,0.111989688659,136,89,norman,wessels
+screen_singles,Metabolism,ridge,original,excess_over_local_measured,0.430732187489,0.383278407689,0.480639710861,136,133,norman,wessels
+screen_singles,Metabolism,ridge,original,gain_over_addition,0.0361372685908,0.00648077921127,0.0643514540757,136,85,norman,wessels
+screen_singles,Metabolism,ridge,original,gain_over_calibrated_sum,-0.0546537614366,-0.0859678543899,-0.0229312478825,136,54,norman,wessels
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_transfer_parents,-0.108768496667,-0.147145436031,-0.0701181443637,136,38,norman,wessels
+screen_singles,Metabolism,ridge,cell_cycle,excess_over_local_measured,0.628581821223,0.572297232237,0.686478340514,136,135,norman,wessels
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_addition,-0.151521963541,-0.188842028527,-0.114676408909,136,35,norman,wessels
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_calibrated_sum,-0.242312993568,-0.280907208093,-0.205369115191,136,22,norman,wessels
+screen_singles,Metabolism,ridge,both,cell_cycle_advantage,-0.187659232132,-0.214708311921,-0.160836261635,136,16,norman,wessels
+screen_singles,Metabolism,ridge,both,local_cell_cycle_advantage,0.010190401602,-0.00428724187205,0.0256573804931,136,76,norman,wessels
+screen_singles,Metabolism,ensemble,original,gain_over_transfer_parents,0.0427544305315,0.0232576300188,0.0631613849605,136,86,norman,wessels
+screen_singles,Metabolism,ensemble,original,excess_over_local_measured,0.380566879487,0.338017851756,0.425635209061,136,133,norman,wessels
+screen_singles,Metabolism,ensemble,original,gain_over_addition,0.0856425097253,0.0656618922415,0.105420542408,136,106,norman,wessels
+screen_singles,Metabolism,ensemble,original,gain_over_calibrated_sum,-0.00514852030206,-0.0295351941973,0.0191689818167,136,61,norman,wessels
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_transfer_parents,-0.0884700238574,-0.113761852536,-0.0630999575528,136,31,norman,wessels
+screen_singles,Metabolism,ensemble,cell_cycle,excess_over_local_measured,0.522189778202,0.47386370135,0.571380618986,136,135,norman,wessels
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_addition,-0.0455819446635,-0.0711777239087,-0.0204380081156,136,50,norman,wessels
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_calibrated_sum,-0.136372974691,-0.16207102318,-0.111633636824,136,22,norman,wessels
+screen_singles,Metabolism,ensemble,both,cell_cycle_advantage,-0.131224454389,-0.150476280269,-0.112680883984,136,17,norman,wessels
+screen_singles,Metabolism,ensemble,both,local_cell_cycle_advantage,0.010398444326,-0.00407317740644,0.0258848932756,136,77,norman,wessels
+screen_singles,RNA and translation,ridge,original,gain_over_transfer_parents,0.0974322088498,0.0608965731437,0.135052126463,136,89,norman,wessels
+screen_singles,RNA and translation,ridge,original,excess_over_local_measured,0.355123168129,0.317931171234,0.395260057029,136,133,norman,wessels
+screen_singles,RNA and translation,ridge,original,gain_over_addition,0.120070220183,0.0737237859259,0.164761566498,136,87,norman,wessels
+screen_singles,RNA and translation,ridge,original,gain_over_calibrated_sum,0.164148345003,0.12025569313,0.206090505529,136,103,norman,wessels
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_transfer_parents,-0.0925913084909,-0.126630759147,-0.0588464442288,136,39,norman,wessels
+screen_singles,RNA and translation,ridge,cell_cycle,excess_over_local_measured,0.55627509472,0.512500748013,0.599205649381,136,136,norman,wessels
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_addition,-0.0699532971579,-0.105108305875,-0.0338963311075,136,42,norman,wessels
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_calibrated_sum,-0.0258751723382,-0.0587060460022,0.0064778121603,136,55,norman,wessels
+screen_singles,RNA and translation,ridge,both,cell_cycle_advantage,-0.190023517341,-0.220248589794,-0.158493618485,136,19,norman,wessels
+screen_singles,RNA and translation,ridge,both,local_cell_cycle_advantage,0.01112840925,0.00105445854685,0.0216712514644,136,74,norman,wessels
+screen_singles,RNA and translation,ensemble,original,gain_over_transfer_parents,0.0962065613666,0.0650152245031,0.127673393568,136,93,norman,wessels
+screen_singles,RNA and translation,ensemble,original,excess_over_local_measured,0.327983638635,0.287900363594,0.368625512951,136,130,norman,wessels
+screen_singles,RNA and translation,ensemble,original,gain_over_addition,0.147501099603,0.106478715401,0.18823831241,136,99,norman,wessels
+screen_singles,RNA and translation,ensemble,original,gain_over_calibrated_sum,0.191579224422,0.155432105527,0.227078266769,136,113,norman,wessels
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_transfer_parents,-0.0873520223055,-0.116702540837,-0.0586799861378,136,39,norman,wessels
+screen_singles,RNA and translation,ensemble,cell_cycle,excess_over_local_measured,0.522831508971,0.477002671432,0.567605686209,136,135,norman,wessels
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_addition,-0.0360574840692,-0.0679565930997,-0.00353209108191,136,49,norman,wessels
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_calibrated_sum,0.00802064075043,-0.0205843282174,0.0357662876848,136,69,norman,wessels
+screen_singles,RNA and translation,ensemble,both,cell_cycle_advantage,-0.183558583672,-0.209732757834,-0.157124833365,136,11,norman,wessels
+screen_singles,RNA and translation,ensemble,both,local_cell_cycle_advantage,0.0112892866646,0.00117973688067,0.0218541456754,136,74,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_transfer_parents,0.221268438758,0.17635305658,0.26582722842,136,106,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,original,excess_over_local_measured,0.734412923889,0.6695653918,0.801359281293,136,132,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_addition,0.351097701571,0.296290278274,0.406329390239,136,120,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_calibrated_sum,0.0930085853327,0.0397002004709,0.144372511667,136,87,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_transfer_parents,-0.089961463268,-0.122563489066,-0.058611796742,136,42,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,excess_over_local_measured,1.04567288214,0.972612281237,1.1207781354,136,135,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_addition,0.0398677995443,-0.00188509450344,0.0829964436483,136,72,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_calibrated_sum,-0.218221316694,-0.262612052368,-0.174581891236,136,26,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,both,cell_cycle_advantage,-0.311229902026,-0.351346073721,-0.271925772968,136,11,norman,wessels
+screen_singles,Respiration and mitochondria,ridge,both,local_cell_cycle_advantage,3.00562286465e-05,-0.00845248755215,0.00881323556445,136,64,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_transfer_parents,0.198917984163,0.158821235589,0.238375704712,136,109,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,original,excess_over_local_measured,0.743857982767,0.680564216512,0.808863988861,136,133,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_addition,0.33959603858,0.289199777456,0.391135486342,136,123,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_calibrated_sum,0.0815069223421,0.032579603976,0.129101853115,136,86,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_transfer_parents,-0.0897782507989,-0.116913625158,-0.0632686410118,136,37,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,excess_over_local_measured,1.03417227036,0.962599461347,1.10781743216,136,135,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_addition,0.0508998036183,0.013811960572,0.0887573657599,136,76,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_calibrated_sum,-0.20718931262,-0.248236085595,-0.167863499192,136,24,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,both,cell_cycle_advantage,-0.288696234962,-0.324350903771,-0.253261833534,136,9,norman,wessels
+screen_singles,Respiration and mitochondria,ensemble,both,local_cell_cycle_advantage,0.00161805263159,-0.00698491983191,0.0103522091781,136,66,norman,wessels
+screen_singles,Stress response,ridge,original,gain_over_transfer_parents,-0.0221186249617,-0.0459029485141,0.00299571716754,136,50,norman,wessels
+screen_singles,Stress response,ridge,original,excess_over_local_measured,0.674953571315,0.589218243864,0.76709742747,136,129,norman,wessels
+screen_singles,Stress response,ridge,original,gain_over_addition,-0.153714222791,-0.229173817675,-0.0779035647999,136,44,norman,wessels
+screen_singles,Stress response,ridge,original,gain_over_calibrated_sum,0.23127908212,0.149390844324,0.311351565541,136,101,norman,wessels
+screen_singles,Stress response,ridge,cell_cycle,gain_over_transfer_parents,-0.0115177515399,-0.0354620374495,0.0129011080345,136,59,norman,wessels
+screen_singles,Stress response,ridge,cell_cycle,excess_over_local_measured,0.659660287002,0.56476496976,0.764991827909,136,131,norman,wessels
+screen_singles,Stress response,ridge,cell_cycle,gain_over_addition,-0.143113349369,-0.226504995576,-0.062349110192,136,56,norman,wessels
+screen_singles,Stress response,ridge,cell_cycle,gain_over_calibrated_sum,0.241879955541,0.158894130448,0.323363737401,136,100,norman,wessels
+screen_singles,Stress response,ridge,both,cell_cycle_advantage,0.0106008734219,-0.0224842980655,0.0419804936302,136,77,norman,wessels
+screen_singles,Stress response,ridge,both,local_cell_cycle_advantage,-0.00469241089068,-0.018034865255,0.00878437672776,136,66,norman,wessels
+screen_singles,Stress response,ensemble,original,gain_over_transfer_parents,0.00910561866902,-0.00804648384393,0.0270489628983,136,70,norman,wessels
+screen_singles,Stress response,ensemble,original,excess_over_local_measured,0.507141894248,0.43245505058,0.58858879651,136,122,norman,wessels
+screen_singles,Stress response,ensemble,original,gain_over_addition,0.0121275384763,-0.042852882325,0.0661508527398,136,65,norman,wessels
+screen_singles,Stress response,ensemble,original,gain_over_calibrated_sum,0.397120843387,0.333200227228,0.461556269079,136,117,norman,wessels
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_transfer_parents,-0.0185319682903,-0.0357318540605,-0.000102691388189,136,48,norman,wessels
+screen_singles,Stress response,ensemble,cell_cycle,excess_over_local_measured,0.527373840449,0.44877852762,0.612716439361,136,125,norman,wessels
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_addition,-0.015510048483,-0.0745812776772,0.0412683629768,136,72,norman,wessels
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_calibrated_sum,0.369483256427,0.307820379439,0.428389901696,136,119,norman,wessels
+screen_singles,Stress response,ensemble,both,cell_cycle_advantage,-0.0276375869593,-0.0519993976079,-0.00373815719074,136,55,norman,wessels
+screen_singles,Stress response,ensemble,both,local_cell_cycle_advantage,-0.0074056407577,-0.0204290472415,0.0059372550619,136,64,norman,wessels
+source_singles,All hidden programs,ridge,original,gain_over_transfer_parents,0.199076629406,0.157254508763,0.245079389433,136,111,norman,wessels
+source_singles,All hidden programs,ridge,original,excess_over_local_measured,0.793566026514,0.689052962032,0.915922306394,136,136,norman,wessels
+source_singles,All hidden programs,ridge,original,gain_over_addition,-0.215453469424,-0.309293291983,-0.136426477334,136,48,norman,wessels
+source_singles,All hidden programs,ridge,original,gain_over_calibrated_sum,-0.357325858815,-0.460276174676,-0.268489761234,136,26,norman,wessels
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_transfer_parents,0.0465960426064,0.0127067326894,0.08421934462,136,77,norman,wessels
+source_singles,All hidden programs,ridge,cell_cycle,excess_over_local_measured,0.953505789267,0.838731874427,1.08849693656,136,136,norman,wessels
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_addition,-0.367934056223,-0.473293631587,-0.278344419955,136,32,norman,wessels
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_calibrated_sum,-0.509806445615,-0.625147415156,-0.411078424185,136,14,norman,wessels
+source_singles,All hidden programs,ridge,both,cell_cycle_advantage,-0.1524805868,-0.170641695904,-0.134649488514,136,11,norman,wessels
+source_singles,All hidden programs,ridge,both,local_cell_cycle_advantage,0.00745917595357,-0.000689053960702,0.016056521995,136,68,norman,wessels
+source_singles,All hidden programs,ensemble,original,gain_over_transfer_parents,0.131168394477,0.103177670659,0.161314517786,136,113,norman,wessels
+source_singles,All hidden programs,ensemble,original,excess_over_local_measured,0.671451204861,0.591083268535,0.765478042596,136,136,norman,wessels
+source_singles,All hidden programs,ensemble,original,gain_over_addition,-0.0941073444257,-0.162847679328,-0.0388334789764,136,64,norman,wessels
+source_singles,All hidden programs,ensemble,original,gain_over_calibrated_sum,-0.235979733817,-0.311652895368,-0.171453566927,136,31,norman,wessels
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_transfer_parents,-0.00251290767176,-0.026245489719,0.0235640545631,136,53,norman,wessels
+source_singles,All hidden programs,ensemble,cell_cycle,excess_over_local_measured,0.812718917475,0.723215430598,0.918602856748,136,136,norman,wessels
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_addition,-0.227788646574,-0.303900784224,-0.164634644992,136,37,norman,wessels
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_calibrated_sum,-0.369661035966,-0.45393126121,-0.297469863882,136,16,norman,wessels
+source_singles,All hidden programs,ensemble,both,cell_cycle_advantage,-0.133681302149,-0.148278766215,-0.119180627,136,7,norman,wessels
+source_singles,All hidden programs,ensemble,both,local_cell_cycle_advantage,0.00758641046631,-0.000733117156666,0.0162393011961,136,68,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_transfer_parents,0.216211298005,0.144065039282,0.30043613142,136,102,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,original,excess_over_local_measured,0.425747353695,0.313072670012,0.56054962934,136,119,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_addition,-0.0851174787202,-0.169479057828,-0.0107583164411,136,62,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_calibrated_sum,-0.222817622271,-0.32064658447,-0.137821044923,136,46,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_transfer_parents,0.165826806032,0.0972577989003,0.246898295213,136,94,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,excess_over_local_measured,0.491027071721,0.371073804569,0.629997960364,136,119,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_addition,-0.135501970693,-0.223407818044,-0.0570592603444,136,57,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_calibrated_sum,-0.273202114244,-0.377712791097,-0.181639937066,136,43,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,both,cell_cycle_advantage,-0.0503844919724,-0.0703772564415,-0.0307674972715,136,51,norman,wessels
+source_singles,Cell cycle and DNA repair,ridge,both,local_cell_cycle_advantage,0.0148952260537,-0.00201426648435,0.0310041392639,136,70,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_transfer_parents,0.153261623394,0.0986563115724,0.215373752279,136,98,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,original,excess_over_local_measured,0.381498334832,0.275571209224,0.506581502139,136,119,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_addition,-0.0415751998548,-0.116792522048,0.0263726490324,136,72,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_calibrated_sum,-0.179275343406,-0.267983932298,-0.10176997508,136,51,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_transfer_parents,0.130834066652,0.0721860575172,0.199337821425,136,86,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,excess_over_local_measured,0.419055738302,0.314841278397,0.539421032599,136,117,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_addition,-0.0640027565967,-0.134446018449,-0.000496672963651,136,61,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_calibrated_sum,-0.201702900148,-0.287009989596,-0.126711667948,136,47,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,both,cell_cycle_advantage,-0.0224275567419,-0.0399636563264,-0.00435903029837,136,58,norman,wessels
+source_singles,Cell cycle and DNA repair,ensemble,both,local_cell_cycle_advantage,0.0151298467283,-0.00166652171298,0.0312989470831,136,71,norman,wessels
+source_singles,Degradation,ridge,original,gain_over_transfer_parents,0.21464977447,0.165352184005,0.263176672144,136,107,norman,wessels
+source_singles,Degradation,ridge,original,excess_over_local_measured,1.31420682668,1.18075046245,1.4513628099,136,132,norman,wessels
+source_singles,Degradation,ridge,original,gain_over_addition,-0.394143846499,-0.513444262604,-0.277685601926,136,50,norman,wessels
+source_singles,Degradation,ridge,original,gain_over_calibrated_sum,-0.677781687563,-0.805873987237,-0.558098856048,136,20,norman,wessels
+source_singles,Degradation,ridge,cell_cycle,gain_over_transfer_parents,-0.0290564327751,-0.0910491664817,0.0306295167401,136,67,norman,wessels
+source_singles,Degradation,ridge,cell_cycle,excess_over_local_measured,1.55511022062,1.4078997071,1.7090370674,136,134,norman,wessels
+source_singles,Degradation,ridge,cell_cycle,gain_over_addition,-0.637850053744,-0.77949954313,-0.506410553678,136,33,norman,wessels
+source_singles,Degradation,ridge,cell_cycle,gain_over_calibrated_sum,-0.921487894807,-1.0677573425,-0.787595691459,136,10,norman,wessels
+source_singles,Degradation,ridge,both,cell_cycle_advantage,-0.243706207245,-0.285318071007,-0.201955326487,136,19,norman,wessels
+source_singles,Degradation,ridge,both,local_cell_cycle_advantage,-0.00280281330093,-0.0151614185185,0.00922018176694,136,66,norman,wessels
+source_singles,Degradation,ensemble,original,gain_over_transfer_parents,0.16907967692,0.129816643108,0.207239944549,136,114,norman,wessels
+source_singles,Degradation,ensemble,original,excess_over_local_measured,1.21115581883,1.09119854211,1.33300191559,136,132,norman,wessels
+source_singles,Degradation,ensemble,original,gain_over_addition,-0.291092838644,-0.396611539105,-0.189046462576,136,54,norman,wessels
+source_singles,Degradation,ensemble,original,gain_over_calibrated_sum,-0.574730679708,-0.685705164639,-0.469984891389,136,25,norman,wessels
+source_singles,Degradation,ensemble,cell_cycle,gain_over_transfer_parents,-0.0961106007446,-0.156661217422,-0.0416168746235,136,48,norman,wessels
+source_singles,Degradation,ensemble,cell_cycle,excess_over_local_measured,1.47354328319,1.33923877841,1.6139644926,136,135,norman,wessels
+source_singles,Degradation,ensemble,cell_cycle,gain_over_addition,-0.556283116309,-0.685003302098,-0.434620890721,136,37,norman,wessels
+source_singles,Degradation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.839920957373,-0.974061487215,-0.716479598716,136,14,norman,wessels
+source_singles,Degradation,ensemble,both,cell_cycle_advantage,-0.265190277665,-0.307725374788,-0.223936276277,136,11,norman,wessels
+source_singles,Degradation,ensemble,both,local_cell_cycle_advantage,-0.00280281330093,-0.0151614185185,0.00922018176694,136,66,norman,wessels
+source_singles,Metabolism,ridge,original,gain_over_transfer_parents,0.114675458645,0.0672866162957,0.164132191516,136,92,norman,wessels
+source_singles,Metabolism,ridge,original,excess_over_local_measured,0.825638326611,0.69893547561,0.9700364761,136,132,norman,wessels
+source_singles,Metabolism,ridge,original,gain_over_addition,-0.358768870532,-0.481847386523,-0.251256100496,136,36,norman,wessels
+source_singles,Metabolism,ridge,original,gain_over_calibrated_sum,-0.514123315655,-0.640938543891,-0.40375265939,136,12,norman,wessels
+source_singles,Metabolism,ridge,cell_cycle,gain_over_transfer_parents,0.0723384035054,0.021004479371,0.129442210408,136,67,norman,wessels
+source_singles,Metabolism,ridge,cell_cycle,excess_over_local_measured,0.878165783353,0.756484178539,1.01324383004,136,132,norman,wessels
+source_singles,Metabolism,ridge,cell_cycle,gain_over_addition,-0.401105925671,-0.514501713073,-0.301821819799,136,31,norman,wessels
+source_singles,Metabolism,ridge,cell_cycle,gain_over_calibrated_sum,-0.556460370795,-0.673829579024,-0.453102204637,136,14,norman,wessels
+source_singles,Metabolism,ridge,both,cell_cycle_advantage,-0.0423370551399,-0.0629641553308,-0.0200667697285,136,47,norman,wessels
+source_singles,Metabolism,ridge,both,local_cell_cycle_advantage,0.010190401602,-0.00428724187205,0.0256573804931,136,76,norman,wessels
+source_singles,Metabolism,ensemble,original,gain_over_transfer_parents,0.00069066876447,-0.0184965055461,0.0204416612409,136,59,norman,wessels
+source_singles,Metabolism,ensemble,original,excess_over_local_measured,0.595845407377,0.506999667902,0.697902858101,136,132,norman,wessels
+source_singles,Metabolism,ensemble,original,gain_over_addition,-0.129636018165,-0.20710660635,-0.0650627239607,136,60,norman,wessels
+source_singles,Metabolism,ensemble,original,gain_over_calibrated_sum,-0.284990463288,-0.365445794658,-0.216341333299,136,18,norman,wessels
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_transfer_parents,-0.0104027357118,-0.0397588554035,0.0212785053199,136,52,norman,wessels
+source_singles,Metabolism,ensemble,cell_cycle,excess_over_local_measured,0.617337256179,0.536737182105,0.70607625578,136,131,norman,wessels
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_addition,-0.140729422641,-0.204127306466,-0.0862303532661,136,50,norman,wessels
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_calibrated_sum,-0.296083867764,-0.361522400011,-0.23891294078,136,14,norman,wessels
+source_singles,Metabolism,ensemble,both,cell_cycle_advantage,-0.0110934044762,-0.031442509042,0.0124640034203,136,53,norman,wessels
+source_singles,Metabolism,ensemble,both,local_cell_cycle_advantage,0.010398444326,-0.00407317740644,0.0258848932756,136,77,norman,wessels
+source_singles,RNA and translation,ridge,original,gain_over_transfer_parents,0.203009414182,0.154613538696,0.253158647414,136,106,norman,wessels
+source_singles,RNA and translation,ridge,original,excess_over_local_measured,0.712162732202,0.620701922648,0.817015007814,136,133,norman,wessels
+source_singles,RNA and translation,ridge,original,gain_over_addition,-0.23696934389,-0.326297684723,-0.161777171229,136,37,norman,wessels
+source_singles,RNA and translation,ridge,original,gain_over_calibrated_sum,-0.29275102384,-0.386739229421,-0.212312126423,136,34,norman,wessels
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_transfer_parents,-0.0194271047573,-0.0562737707255,0.0204103957851,136,59,norman,wessels
+source_singles,RNA and translation,ridge,cell_cycle,excess_over_local_measured,0.945727660391,0.831252254644,1.07823956819,136,136,norman,wessels
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_addition,-0.45940586283,-0.571535847556,-0.364337115882,136,14,norman,wessels
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_calibrated_sum,-0.515187542779,-0.636488629782,-0.415604092729,136,14,norman,wessels
+source_singles,RNA and translation,ridge,both,cell_cycle_advantage,-0.22243651894,-0.256656338777,-0.189782729173,136,16,norman,wessels
+source_singles,RNA and translation,ridge,both,local_cell_cycle_advantage,0.01112840925,0.00105445854685,0.0216712514644,136,74,norman,wessels
+source_singles,RNA and translation,ensemble,original,gain_over_transfer_parents,0.143549045116,0.106332585637,0.182486752601,136,99,norman,wessels
+source_singles,RNA and translation,ensemble,original,excess_over_local_measured,0.601852094755,0.530732735867,0.681527378717,136,131,norman,wessels
+source_singles,RNA and translation,ensemble,original,gain_over_addition,-0.126367356518,-0.193530628805,-0.0692378325916,136,48,norman,wessels
+source_singles,RNA and translation,ensemble,original,gain_over_calibrated_sum,-0.182149036467,-0.249615122516,-0.12296603598,136,45,norman,wessels
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_transfer_parents,-0.0885542394647,-0.118610289908,-0.0570026409798,136,39,norman,wessels
+source_singles,RNA and translation,ensemble,cell_cycle,excess_over_local_measured,0.845244666,0.748578959183,0.955037143355,136,136,norman,wessels
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_addition,-0.358470641098,-0.450023911815,-0.280420744311,136,21,norman,wessels
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.414252321048,-0.51083606477,-0.332455203414,136,18,norman,wessels
+source_singles,RNA and translation,ensemble,both,cell_cycle_advantage,-0.232103284581,-0.267931319109,-0.198872571309,136,13,norman,wessels
+source_singles,RNA and translation,ensemble,both,local_cell_cycle_advantage,0.0112892866646,0.00117973688067,0.0218541456754,136,74,norman,wessels
+source_singles,Respiration and mitochondria,ridge,original,gain_over_transfer_parents,0.356136607108,0.303795167026,0.41092938231,136,121,norman,wessels
+source_singles,Respiration and mitochondria,ridge,original,excess_over_local_measured,1.0542170409,0.935796690107,1.18569183464,136,135,norman,wessels
+source_singles,Respiration and mitochondria,ridge,original,gain_over_addition,0.0312935845588,-0.0809387029102,0.125443058892,136,82,norman,wessels
+source_singles,Respiration and mitochondria,ridge,original,gain_over_calibrated_sum,-0.288874389539,-0.405770601187,-0.191844927924,136,44,norman,wessels
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_transfer_parents,0.0499971160954,0.00819396795685,0.0932483410338,136,82,norman,wessels
+source_singles,Respiration and mitochondria,ridge,cell_cycle,excess_over_local_measured,1.36038658814,1.22113180817,1.51204402979,136,135,norman,wessels
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_addition,-0.274845906454,-0.407344983594,-0.165170996823,136,54,norman,wessels
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_calibrated_sum,-0.595013880552,-0.732356940099,-0.480406111575,136,24,norman,wessels
+source_singles,Respiration and mitochondria,ridge,both,cell_cycle_advantage,-0.306139491012,-0.340843026563,-0.271447342383,136,3,norman,wessels
+source_singles,Respiration and mitochondria,ridge,both,local_cell_cycle_advantage,3.00562286465e-05,-0.00845248755215,0.00881323556445,136,64,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_transfer_parents,0.281503621345,0.241333770683,0.322882074774,136,122,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,original,excess_over_local_measured,0.998737268939,0.892160766965,1.11545011601,136,135,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_addition,0.0847167524085,-0.0133794621037,0.167211412514,136,92,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_calibrated_sum,-0.23545122169,-0.336831047616,-0.151078622151,136,46,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_transfer_parents,0.0165833243986,-0.0173708918495,0.051149211997,136,76,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,excess_over_local_measured,1.26527561852,1.14430743643,1.39515292021,136,135,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_addition,-0.180203544538,-0.289509983217,-0.0875358271226,136,56,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_calibrated_sum,-0.500371518636,-0.613582942058,-0.404948247289,136,24,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,both,cell_cycle_advantage,-0.264920296946,-0.293359864763,-0.236812484837,136,3,norman,wessels
+source_singles,Respiration and mitochondria,ensemble,both,local_cell_cycle_advantage,0.00161805263159,-0.00698491983191,0.0103522091781,136,66,norman,wessels
+source_singles,Stress response,ridge,original,gain_over_transfer_parents,0.0465728535065,0.0259395715924,0.0679928539334,136,86,norman,wessels
+source_singles,Stress response,ridge,original,excess_over_local_measured,0.996093792207,0.833166176109,1.17809843994,136,129,norman,wessels
+source_singles,Stress response,ridge,original,gain_over_addition,-0.474854443683,-0.631583839325,-0.333396630013,136,42,norman,wessels
+source_singles,Stress response,ridge,original,gain_over_calibrated_sum,-0.408706674977,-0.567083885278,-0.265396826047,136,44,norman,wessels
+source_singles,Stress response,ridge,cell_cycle,gain_over_transfer_parents,-0.0842732555642,-0.11615481038,-0.0545611877449,136,42,norman,wessels
+source_singles,Stress response,ridge,cell_cycle,excess_over_local_measured,1.12224749039,0.931464276725,1.33632523058,136,128,norman,wessels
+source_singles,Stress response,ridge,cell_cycle,gain_over_addition,-0.605700552753,-0.793350700969,-0.435615637682,136,38,norman,wessels
+source_singles,Stress response,ridge,cell_cycle,gain_over_calibrated_sum,-0.539552784047,-0.729542185417,-0.369665402827,136,41,norman,wessels
+source_singles,Stress response,ridge,both,cell_cycle_advantage,-0.130846109071,-0.167850464498,-0.0961262186838,136,37,norman,wessels
+source_singles,Stress response,ridge,both,local_cell_cycle_advantage,-0.00469241089068,-0.018034865255,0.00878437672776,136,66,norman,wessels
+source_singles,Stress response,ensemble,original,gain_over_transfer_parents,0.0358518938617,0.0183662154415,0.0530025545334,136,80,norman,wessels
+source_singles,Stress response,ensemble,original,excess_over_local_measured,0.7563375707,0.645030337372,0.881769998734,136,126,norman,wessels
+source_singles,Stress response,ensemble,original,gain_over_addition,-0.237068137976,-0.326767181552,-0.153660947172,136,52,norman,wessels
+source_singles,Stress response,ensemble,original,gain_over_calibrated_sum,-0.17092036927,-0.261221655238,-0.0862649273555,136,59,norman,wessels
+source_singles,Stress response,ensemble,cell_cycle,gain_over_transfer_parents,-0.0665416755647,-0.0961136407847,-0.0393724430759,136,44,norman,wessels
+source_singles,Stress response,ensemble,cell_cycle,excess_over_local_measured,0.851325499369,0.712856024142,1.00738925085,136,126,norman,wessels
+source_singles,Stress response,ensemble,cell_cycle,gain_over_addition,-0.339461707402,-0.460818658647,-0.227636892349,136,47,norman,wessels
+source_singles,Stress response,ensemble,cell_cycle,gain_over_calibrated_sum,-0.273313938696,-0.396056594882,-0.158990839627,136,53,norman,wessels
+source_singles,Stress response,ensemble,both,cell_cycle_advantage,-0.102393569426,-0.138124582752,-0.0690379750092,136,43,norman,wessels
+source_singles,Stress response,ensemble,both,local_cell_cycle_advantage,-0.0074056407577,-0.0204290472415,0.0059372550619,136,64,norman,wessels
+screen_singles,All hidden programs,ridge,original,gain_over_transfer_parents,0.0581067200121,0.0281530647322,0.091690980203,104,59,wessels,norman
+screen_singles,All hidden programs,ridge,original,excess_over_local_measured,0.322373770028,0.287359259824,0.356517121134,104,101,wessels,norman
+screen_singles,All hidden programs,ridge,original,gain_over_addition,-0.225991505218,-0.267293277672,-0.182910388908,104,17,wessels,norman
+screen_singles,All hidden programs,ridge,original,gain_over_calibrated_sum,0.0184486038772,-0.0122952296891,0.0546463853483,104,44,wessels,norman
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_transfer_parents,0.0142623237752,-0.0105953281209,0.0390777157575,104,52,wessels,norman
+screen_singles,All hidden programs,ridge,cell_cycle,excess_over_local_measured,0.363706840121,0.324588207868,0.402303558282,104,99,wessels,norman
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_addition,-0.269835901455,-0.31178971037,-0.226551336007,104,12,wessels,norman
+screen_singles,All hidden programs,ridge,cell_cycle,gain_over_calibrated_sum,-0.0253957923596,-0.053308438303,0.0024971405255,104,37,wessels,norman
+screen_singles,All hidden programs,ridge,both,cell_cycle_advantage,-0.0438443962369,-0.0669474254607,-0.0208458581451,104,32,wessels,norman
+screen_singles,All hidden programs,ridge,both,local_cell_cycle_advantage,-0.00251132614452,-0.0185683540452,0.0140342740732,104,43,wessels,norman
+screen_singles,All hidden programs,ensemble,original,gain_over_transfer_parents,0.0589726900328,0.029135146607,0.0923729004353,104,60,wessels,norman
+screen_singles,All hidden programs,ensemble,original,excess_over_local_measured,0.32922080131,0.294436801215,0.363346646884,104,98,wessels,norman
+screen_singles,All hidden programs,ensemble,original,gain_over_addition,-0.224065350525,-0.265347166236,-0.181113457066,104,17,wessels,norman
+screen_singles,All hidden programs,ensemble,original,gain_over_calibrated_sum,0.0203747585701,-0.0103291478218,0.056379087563,104,48,wessels,norman
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_transfer_parents,0.0144850917753,-0.010224346916,0.0391569866534,104,52,wessels,norman
+screen_singles,All hidden programs,ensemble,cell_cycle,excess_over_local_measured,0.372409658417,0.334004942693,0.410413705651,104,98,wessels,norman
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_addition,-0.268552948783,-0.310486601942,-0.225249153276,104,12,wessels,norman
+screen_singles,All hidden programs,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0241128396874,-0.0520791854221,0.00369635424538,104,37,wessels,norman
+screen_singles,All hidden programs,ensemble,both,cell_cycle_advantage,-0.0444875982575,-0.0674674434781,-0.0214550852048,104,30,wessels,norman
+screen_singles,All hidden programs,ensemble,both,local_cell_cycle_advantage,-0.00129874114986,-0.0139330761737,0.0116702110118,104,45,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_transfer_parents,0.0845288128946,0.0332912697963,0.140868576603,104,61,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,original,excess_over_local_measured,0.0555455619317,0.00142610103373,0.112153289514,104,61,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_addition,0.0376681623971,-0.0353293101674,0.108153764071,104,59,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,original,gain_over_calibrated_sum,0.0258178412559,-0.0192431481584,0.077070052135,104,55,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_transfer_parents,0.0133839713759,-0.0264195989828,0.0519510569077,104,44,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,excess_over_local_measured,0.122210572041,0.0467438413933,0.203594194587,104,64,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_addition,-0.0334766791215,-0.111162672314,0.0383834876708,104,45,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_calibrated_sum,-0.0453270002628,-0.0863921857223,-0.00689170035401,104,40,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,both,cell_cycle_advantage,-0.0711448415187,-0.109875424092,-0.0339760322796,104,38,wessels,norman
+screen_singles,Cell cycle and DNA repair,ridge,both,local_cell_cycle_advantage,-0.00447983140922,-0.0468959191992,0.0363675585149,104,47,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_transfer_parents,0.0843985583589,0.0334113964783,0.140655274956,104,61,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,original,excess_over_local_measured,0.0587516613071,0.00410566097697,0.115978548343,104,60,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_addition,0.0385421640757,-0.0337552098204,0.108371119243,104,60,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,original,gain_over_calibrated_sum,0.0266918429344,-0.0182133353359,0.0776487231035,104,56,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_transfer_parents,0.0132812201072,-0.0263883148654,0.0517717620479,104,44,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,excess_over_local_measured,0.124371132202,0.0511267648514,0.202250333002,104,71,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_addition,-0.032575174176,-0.109677901682,0.0388111093311,104,45,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0444254953173,-0.0852190822636,-0.00616206640996,104,40,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,both,cell_cycle_advantage,-0.0711173382517,-0.109839046651,-0.0339537570845,104,38,wessels,norman
+screen_singles,Cell cycle and DNA repair,ensemble,both,local_cell_cycle_advantage,-0.00549786735633,-0.0387628361344,0.025376238765,104,48,wessels,norman
+screen_singles,Degradation,ridge,original,gain_over_transfer_parents,0.0114472912494,-0.0113639665518,0.0345090847527,104,55,wessels,norman
+screen_singles,Degradation,ridge,original,excess_over_local_measured,0.543936389251,0.480912513279,0.60664905029,104,97,wessels,norman
+screen_singles,Degradation,ridge,original,gain_over_addition,-0.406000110224,-0.501976097778,-0.309120187018,104,20,wessels,norman
+screen_singles,Degradation,ridge,original,gain_over_calibrated_sum,0.00854555725145,-0.0189377382906,0.0368427357977,104,52,wessels,norman
+screen_singles,Degradation,ridge,cell_cycle,gain_over_transfer_parents,-0.0030618214953,-0.0305012862852,0.0257750996757,104,46,wessels,norman
+screen_singles,Degradation,ridge,cell_cycle,excess_over_local_measured,0.569747045658,0.505610031634,0.632137559137,104,97,wessels,norman
+screen_singles,Degradation,ridge,cell_cycle,gain_over_addition,-0.420509222969,-0.509539735743,-0.327137278613,104,19,wessels,norman
+screen_singles,Degradation,ridge,cell_cycle,gain_over_calibrated_sum,-0.0059635554932,-0.0411788476975,0.0304682961361,104,46,wessels,norman
+screen_singles,Degradation,ridge,both,cell_cycle_advantage,-0.0145091127447,-0.0464494482003,0.015222016587,104,50,wessels,norman
+screen_singles,Degradation,ridge,both,local_cell_cycle_advantage,0.0113015436624,-0.00569583968839,0.0292227781205,104,49,wessels,norman
+screen_singles,Degradation,ensemble,original,gain_over_transfer_parents,0.0114472912494,-0.0113639665518,0.0345090847527,104,55,wessels,norman
+screen_singles,Degradation,ensemble,original,excess_over_local_measured,0.529802174217,0.458690299693,0.600163013651,104,94,wessels,norman
+screen_singles,Degradation,ensemble,original,gain_over_addition,-0.406000110224,-0.501976097778,-0.309120187018,104,20,wessels,norman
+screen_singles,Degradation,ensemble,original,gain_over_calibrated_sum,0.00854555725145,-0.0189377382906,0.0368427357977,104,52,wessels,norman
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_transfer_parents,-0.0030618214953,-0.0305012862852,0.0257750996757,104,46,wessels,norman
+screen_singles,Degradation,ensemble,cell_cycle,excess_over_local_measured,0.558744231934,0.490966625267,0.625733229083,104,96,wessels,norman
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_addition,-0.420509222969,-0.509539735743,-0.327137278613,104,19,wessels,norman
+screen_singles,Degradation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0059635554932,-0.0411788476975,0.0304682961361,104,46,wessels,norman
+screen_singles,Degradation,ensemble,both,cell_cycle_advantage,-0.0145091127447,-0.0464494482003,0.015222016587,104,50,wessels,norman
+screen_singles,Degradation,ensemble,both,local_cell_cycle_advantage,0.0144329449722,0.000503177628976,0.0289669479837,104,53,wessels,norman
+screen_singles,Metabolism,ridge,original,gain_over_transfer_parents,0.0482445681971,0.0157844188602,0.0856636932801,104,52,wessels,norman
+screen_singles,Metabolism,ridge,original,excess_over_local_measured,0.179037875052,0.132335936458,0.228803630952,104,83,wessels,norman
+screen_singles,Metabolism,ridge,original,gain_over_addition,-0.127510885554,-0.188357922949,-0.0682845625979,104,27,wessels,norman
+screen_singles,Metabolism,ridge,original,gain_over_calibrated_sum,0.0496666253234,0.00164118722828,0.0981619655678,104,63,wessels,norman
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_transfer_parents,0.00337520668827,-0.0269124452973,0.0350128336044,104,46,wessels,norman
+screen_singles,Metabolism,ridge,cell_cycle,excess_over_local_measured,0.220417599898,0.169002155807,0.273541917061,104,87,wessels,norman
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_addition,-0.172380247062,-0.229549126987,-0.118626514006,104,21,wessels,norman
+screen_singles,Metabolism,ridge,cell_cycle,gain_over_calibrated_sum,0.0047972638145,-0.0402451472313,0.0472915379255,104,54,wessels,norman
+screen_singles,Metabolism,ridge,both,cell_cycle_advantage,-0.0448693615089,-0.0693191693499,-0.0214278910524,104,35,wessels,norman
+screen_singles,Metabolism,ridge,both,local_cell_cycle_advantage,-0.00348963666288,-0.0262950116189,0.0191130839256,104,51,wessels,norman
+screen_singles,Metabolism,ensemble,original,gain_over_transfer_parents,0.0484035998474,0.0159409860143,0.0857884999985,104,52,wessels,norman
+screen_singles,Metabolism,ensemble,original,excess_over_local_measured,0.194494867206,0.143769418052,0.246964586202,104,88,wessels,norman
+screen_singles,Metabolism,ensemble,original,gain_over_addition,-0.12663340085,-0.187427942811,-0.0674757642538,104,27,wessels,norman
+screen_singles,Metabolism,ensemble,original,gain_over_calibrated_sum,0.0505441100267,0.00253891711931,0.0990242039743,104,63,wessels,norman
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_transfer_parents,0.00366793996158,-0.0266031086996,0.0352833240578,104,46,wessels,norman
+screen_singles,Metabolism,ensemble,cell_cycle,excess_over_local_measured,0.2358083511,0.186159866416,0.288274581803,104,92,wessels,norman
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_addition,-0.171369060736,-0.228440854076,-0.117675194895,104,21,wessels,norman
+screen_singles,Metabolism,ensemble,cell_cycle,gain_over_calibrated_sum,0.00580845014089,-0.0391512793456,0.0482356182104,104,54,wessels,norman
+screen_singles,Metabolism,ensemble,both,cell_cycle_advantage,-0.0447356598858,-0.0692094718776,-0.0213116210419,104,35,wessels,norman
+screen_singles,Metabolism,ensemble,both,local_cell_cycle_advantage,-0.00342217599153,-0.0201266091181,0.013095382621,104,51,wessels,norman
+screen_singles,RNA and translation,ridge,original,gain_over_transfer_parents,0.0340408396736,0.00171240577023,0.0681641425119,104,53,wessels,norman
+screen_singles,RNA and translation,ridge,original,excess_over_local_measured,0.4125559727,0.34733788796,0.474822832156,104,95,wessels,norman
+screen_singles,RNA and translation,ridge,original,gain_over_addition,-0.305368901871,-0.366085178805,-0.24325331948,104,14,wessels,norman
+screen_singles,RNA and translation,ridge,original,gain_over_calibrated_sum,-0.026976664361,-0.058387526669,0.00606065570042,104,40,wessels,norman
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_transfer_parents,0.0086634932149,-0.0220073862801,0.0401060508439,104,54,wessels,norman
+screen_singles,RNA and translation,ridge,cell_cycle,excess_over_local_measured,0.434805807188,0.373242370441,0.495786975166,104,94,wessels,norman
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_addition,-0.33074624833,-0.392571559752,-0.267509267447,104,13,wessels,norman
+screen_singles,RNA and translation,ridge,cell_cycle,gain_over_calibrated_sum,-0.0523540108197,-0.0828752203052,-0.0199647911185,104,35,wessels,norman
+screen_singles,RNA and translation,ridge,both,cell_cycle_advantage,-0.0253773464587,-0.0525738118851,0.00278213526851,104,45,wessels,norman
+screen_singles,RNA and translation,ridge,both,local_cell_cycle_advantage,-0.00312751197043,-0.0223240701607,0.0162211942012,104,52,wessels,norman
+screen_singles,RNA and translation,ensemble,original,gain_over_transfer_parents,0.033738626294,0.0014138716033,0.0678821689602,104,53,wessels,norman
+screen_singles,RNA and translation,ensemble,original,excess_over_local_measured,0.414588186743,0.351539139157,0.475513862153,104,93,wessels,norman
+screen_singles,RNA and translation,ensemble,original,gain_over_addition,-0.305368901871,-0.366085178805,-0.24325331948,104,14,wessels,norman
+screen_singles,RNA and translation,ensemble,original,gain_over_calibrated_sum,-0.026976664361,-0.058387526669,0.00606065570042,104,40,wessels,norman
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_transfer_parents,0.00885164546094,-0.0217904376736,0.0402489564025,104,54,wessels,norman
+screen_singles,RNA and translation,ensemble,cell_cycle,excess_over_local_measured,0.440092719118,0.37922558757,0.499745787241,104,93,wessels,norman
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_addition,-0.330255882704,-0.392069147727,-0.267020449766,104,13,wessels,norman
+screen_singles,RNA and translation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.051863645194,-0.0823454816009,-0.0194163249407,104,35,wessels,norman
+screen_singles,RNA and translation,ensemble,both,cell_cycle_advantage,-0.024886980833,-0.0520578204931,0.00324422508379,104,45,wessels,norman
+screen_singles,RNA and translation,ensemble,both,local_cell_cycle_advantage,0.000617551542407,-0.0145562107078,0.0159780459392,104,51,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_transfer_parents,0.0967216712173,0.0652294870797,0.13050338663,104,74,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,original,excess_over_local_measured,0.654246189085,0.583189841993,0.723892567762,104,102,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_addition,-0.511172163818,-0.608532027717,-0.417822077486,104,15,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,original,gain_over_calibrated_sum,0.0562256241407,0.0219983210315,0.0925239642058,104,63,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_transfer_parents,0.0393895563533,0.0133388642685,0.0646767075074,104,65,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,excess_over_local_measured,0.695533486835,0.622435663389,0.765952051962,104,99,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_addition,-0.568504278682,-0.664382527408,-0.47424252223,104,14,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_calibrated_sum,-0.00110649072323,-0.0335209330069,0.0301853434976,104,59,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,both,cell_cycle_advantage,-0.0573321148639,-0.084377737808,-0.0317143417349,104,32,wessels,norman
+screen_singles,Respiration and mitochondria,ridge,both,local_cell_cycle_advantage,-0.0160448171137,-0.0349827096243,0.00245941515552,104,47,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_transfer_parents,0.103637849922,0.0726543327592,0.137000066259,104,74,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,original,excess_over_local_measured,0.640131207885,0.56707217698,0.712512954359,104,101,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_addition,-0.504255985114,-0.601318823856,-0.41109953567,104,15,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,original,gain_over_calibrated_sum,0.0631418028453,0.0291600535104,0.0991142019876,104,66,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_transfer_parents,0.0393895563533,0.0133388642685,0.0646767075074,104,65,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,excess_over_local_measured,0.691245234901,0.617188029203,0.76484421034,104,99,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_addition,-0.568504278682,-0.664382527408,-0.47424252223,104,14,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_calibrated_sum,-0.00110649072323,-0.0335209330069,0.0301853434976,104,59,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,both,cell_cycle_advantage,-0.0642482935685,-0.0910350696803,-0.0389044641176,104,31,wessels,norman
+screen_singles,Respiration and mitochondria,ensemble,both,local_cell_cycle_advantage,-0.0131342665524,-0.0273062944136,0.0013424253725,104,51,wessels,norman
+screen_singles,Stress response,ridge,original,gain_over_transfer_parents,0.0390812282055,0.00252973170767,0.0762716540797,104,52,wessels,norman
+screen_singles,Stress response,ridge,original,excess_over_local_measured,0.320390461397,0.225925620648,0.413529203692,104,82,wessels,norman
+screen_singles,Stress response,ridge,original,gain_over_addition,-0.257637875786,-0.311261346885,-0.204737597061,104,16,wessels,norman
+screen_singles,Stress response,ridge,original,gain_over_calibrated_sum,-0.0115497030313,-0.06876619815,0.0481840396453,104,41,wessels,norman
+screen_singles,Stress response,ridge,cell_cycle,gain_over_transfer_parents,0.0208206940716,-0.00473832560096,0.0460502633854,104,55,wessels,norman
+screen_singles,Stress response,ridge,cell_cycle,excess_over_local_measured,0.357474474712,0.257284947103,0.454781676792,104,84,wessels,norman
+screen_singles,Stress response,ridge,cell_cycle,gain_over_addition,-0.27589840992,-0.331249841986,-0.221732584996,104,17,wessels,norman
+screen_singles,Stress response,ridge,cell_cycle,gain_over_calibrated_sum,-0.0298102371652,-0.0773840088098,0.0227950887913,104,37,wessels,norman
+screen_singles,Stress response,ridge,both,cell_cycle_advantage,-0.0182605341339,-0.0556045669611,0.0194886273884,104,51,wessels,norman
+screen_singles,Stress response,ridge,both,local_cell_cycle_advantage,0.018823479181,-0.00510225289002,0.0416145615904,104,58,wessels,norman
+screen_singles,Stress response,ensemble,original,gain_over_transfer_parents,0.0369049924076,0.00073428838976,0.0739696614793,104,53,wessels,norman
+screen_singles,Stress response,ensemble,original,excess_over_local_measured,0.378671837281,0.310989876603,0.446067630071,104,88,wessels,norman
+screen_singles,Stress response,ensemble,original,gain_over_addition,-0.253697600022,-0.306624319131,-0.201186934471,104,16,wessels,norman
+screen_singles,Stress response,ensemble,original,gain_over_calibrated_sum,-0.00760942726705,-0.0642601668314,0.0520704414134,104,42,wessels,norman
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_transfer_parents,0.0222636385788,-0.00299785724616,0.0475059048847,104,56,wessels,norman
+screen_singles,Stress response,ensemble,cell_cycle,excess_over_local_measured,0.410826016099,0.336410985044,0.484696097019,104,88,wessels,norman
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_addition,-0.268338953851,-0.323156995272,-0.215279770385,104,17,wessels,norman
+screen_singles,Stress response,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0222507810958,-0.0693774335369,0.0304859715223,104,40,wessels,norman
+screen_singles,Stress response,ensemble,both,cell_cycle_advantage,-0.0146413538287,-0.0517713734946,0.0229951791735,104,53,wessels,norman
+screen_singles,Stress response,ensemble,both,local_cell_cycle_advantage,0.0175128249893,7.38752716156e-05,0.0346961202974,104,66,wessels,norman
+source_singles,All hidden programs,ridge,original,gain_over_transfer_parents,-0.0620346273863,-0.0864305746594,-0.034584160144,104,21,wessels,norman
+source_singles,All hidden programs,ridge,original,excess_over_local_measured,0.656990496199,0.611667605337,0.702906243873,104,104,wessels,norman
+source_singles,All hidden programs,ridge,original,gain_over_addition,-0.560608231389,-0.609476500574,-0.511910691673,104,4,wessels,norman
+source_singles,All hidden programs,ridge,original,gain_over_calibrated_sum,-0.0888616663709,-0.118207829308,-0.0588404318639,104,16,wessels,norman
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_transfer_parents,-0.0241759325658,-0.0489621787092,0.00161523643157,104,32,wessels,norman
+source_singles,All hidden programs,ridge,cell_cycle,excess_over_local_measured,0.616620475234,0.578126826379,0.656943833073,104,104,wessels,norman
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_addition,-0.522749536568,-0.566227677431,-0.478235029315,104,4,wessels,norman
+source_singles,All hidden programs,ridge,cell_cycle,gain_over_calibrated_sum,-0.0510029715504,-0.0768581374987,-0.0255048132313,104,33,wessels,norman
+source_singles,All hidden programs,ridge,both,cell_cycle_advantage,0.0378586948205,0.0162483311464,0.058554954347,104,69,wessels,norman
+source_singles,All hidden programs,ridge,both,local_cell_cycle_advantage,-0.00251132614452,-0.0185683540452,0.0140342740732,104,43,wessels,norman
+source_singles,All hidden programs,ensemble,original,gain_over_transfer_parents,-0.0599768423863,-0.084330493282,-0.0326918610462,104,21,wessels,norman
+source_singles,All hidden programs,ensemble,original,excess_over_local_measured,0.661665160668,0.617729398754,0.705816781221,104,104,wessels,norman
+source_singles,All hidden programs,ensemble,original,gain_over_addition,-0.556509709883,-0.605104783382,-0.50812996538,104,4,wessels,norman
+source_singles,All hidden programs,ensemble,original,gain_over_calibrated_sum,-0.0847631448658,-0.11403457688,-0.0549562190291,104,16,wessels,norman
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_transfer_parents,-0.0230454073747,-0.0478841609704,0.00272917382052,104,34,wessels,norman
+source_singles,All hidden programs,ensemble,cell_cycle,excess_over_local_measured,0.623434984507,0.585145501425,0.662672909784,104,104,wessels,norman
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_addition,-0.519578274872,-0.563046462236,-0.475038097821,104,4,wessels,norman
+source_singles,All hidden programs,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0478317098542,-0.0735483128066,-0.0223611519459,104,36,wessels,norman
+source_singles,All hidden programs,ensemble,both,cell_cycle_advantage,0.0369314350116,0.0154470330052,0.0575467681433,104,67,wessels,norman
+source_singles,All hidden programs,ensemble,both,local_cell_cycle_advantage,-0.00129874114986,-0.0139330761737,0.0116702110118,104,45,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_transfer_parents,-0.0559220934286,-0.129831066035,0.0239360267777,104,43,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,original,excess_over_local_measured,0.763906652869,0.668000186214,0.86054389585,104,98,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_addition,-0.67069292854,-0.779561839635,-0.555327062444,104,12,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,original,gain_over_calibrated_sum,-0.115482886303,-0.210003762413,-0.0274077784576,104,41,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_transfer_parents,0.172338264586,0.0830888582001,0.262131860158,104,71,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,excess_over_local_measured,0.531166463445,0.442732423904,0.614839209781,104,98,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_addition,-0.442432570526,-0.529745417784,-0.350075716325,104,15,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,cell_cycle,gain_over_calibrated_sum,0.112777471712,0.0295790210709,0.192647790362,104,64,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,both,cell_cycle_advantage,0.228260358014,0.154628679345,0.298486637149,104,77,wessels,norman
+source_singles,Cell cycle and DNA repair,ridge,both,local_cell_cycle_advantage,-0.00447983140922,-0.0468959191992,0.0363675585149,104,47,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_transfer_parents,-0.0550844097341,-0.128943736192,0.0247166493305,104,43,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,original,excess_over_local_measured,0.765166735904,0.664543227083,0.864296739956,104,97,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_addition,-0.667872910521,-0.776265593333,-0.55331760317,104,12,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,original,gain_over_calibrated_sum,-0.112662868284,-0.206722526162,-0.0246728408483,104,40,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_transfer_parents,0.173290432319,0.0836822281731,0.263090603975,104,71,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,excess_over_local_measured,0.531294026494,0.442833549581,0.61561449266,104,96,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_addition,-0.439498068468,-0.526372300636,-0.347337630315,104,15,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,cell_cycle,gain_over_calibrated_sum,0.115711973769,0.0325002113394,0.195226822778,104,64,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,both,cell_cycle_advantage,0.228374842053,0.155077736675,0.298449325113,104,77,wessels,norman
+source_singles,Cell cycle and DNA repair,ensemble,both,local_cell_cycle_advantage,-0.00549786735633,-0.0387628361344,0.025376238765,104,48,wessels,norman
+source_singles,Degradation,ridge,original,gain_over_transfer_parents,-0.177557023703,-0.197364969094,-0.157290850836,104,1,wessels,norman
+source_singles,Degradation,ridge,original,excess_over_local_measured,0.699790591574,0.62474616202,0.773886186903,104,98,wessels,norman
+source_singles,Degradation,ridge,original,gain_over_addition,-0.561854312547,-0.664275375663,-0.45334551333,104,19,wessels,norman
+source_singles,Degradation,ridge,original,gain_over_calibrated_sum,-0.189564189629,-0.215937476035,-0.163900673449,104,3,wessels,norman
+source_singles,Degradation,ridge,cell_cycle,gain_over_transfer_parents,-0.0848359036564,-0.10153450121,-0.0677370736401,104,14,wessels,norman
+source_singles,Degradation,ridge,cell_cycle,excess_over_local_measured,0.61837101519,0.551197402486,0.685735957714,104,97,wessels,norman
+source_singles,Degradation,ridge,cell_cycle,gain_over_addition,-0.4691331925,-0.564903116377,-0.368182414404,104,21,wessels,norman
+source_singles,Degradation,ridge,cell_cycle,gain_over_calibrated_sum,-0.0968430695825,-0.12028289566,-0.0730606902347,104,21,wessels,norman
+source_singles,Degradation,ridge,both,cell_cycle_advantage,0.0927211200463,0.0712736764588,0.113696021868,104,85,wessels,norman
+source_singles,Degradation,ridge,both,local_cell_cycle_advantage,0.0113015436624,-0.00569583968839,0.0292227781205,104,49,wessels,norman
+source_singles,Degradation,ensemble,original,gain_over_transfer_parents,-0.177557023703,-0.197364969094,-0.157290850836,104,1,wessels,norman
+source_singles,Degradation,ensemble,original,excess_over_local_measured,0.685656376539,0.602235812254,0.764410259915,104,96,wessels,norman
+source_singles,Degradation,ensemble,original,gain_over_addition,-0.561854312547,-0.664275375663,-0.45334551333,104,19,wessels,norman
+source_singles,Degradation,ensemble,original,gain_over_calibrated_sum,-0.189564189629,-0.215937476035,-0.163900673449,104,3,wessels,norman
+source_singles,Degradation,ensemble,cell_cycle,gain_over_transfer_parents,-0.0848359036564,-0.10153450121,-0.0677370736401,104,14,wessels,norman
+source_singles,Degradation,ensemble,cell_cycle,excess_over_local_measured,0.607368201465,0.534117423076,0.679236015885,104,97,wessels,norman
+source_singles,Degradation,ensemble,cell_cycle,gain_over_addition,-0.4691331925,-0.564903116377,-0.368182414404,104,21,wessels,norman
+source_singles,Degradation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0968430695825,-0.12028289566,-0.0730606902347,104,21,wessels,norman
+source_singles,Degradation,ensemble,both,cell_cycle_advantage,0.0927211200463,0.0712736764588,0.113696021868,104,85,wessels,norman
+source_singles,Degradation,ensemble,both,local_cell_cycle_advantage,0.0144329449722,0.000503177628976,0.0289669479837,104,53,wessels,norman
+source_singles,Metabolism,ridge,original,gain_over_transfer_parents,-0.0534959155637,-0.101931403288,-0.0021729614672,104,35,wessels,norman
+source_singles,Metabolism,ridge,original,excess_over_local_measured,0.515925510729,0.46547079804,0.566414846868,104,102,wessels,norman
+source_singles,Metabolism,ridge,original,gain_over_addition,-0.46439852123,-0.526345112347,-0.399060312103,104,6,wessels,norman
+source_singles,Metabolism,ridge,original,gain_over_calibrated_sum,-0.0388026284416,-0.0855729187757,0.0117128431328,104,39,wessels,norman
+source_singles,Metabolism,ridge,cell_cycle,gain_over_transfer_parents,-0.0888120242898,-0.122822222659,-0.0538394191198,104,26,wessels,norman
+source_singles,Metabolism,ridge,cell_cycle,excess_over_local_measured,0.547751982792,0.496196006204,0.598148289908,104,102,wessels,norman
+source_singles,Metabolism,ridge,cell_cycle,gain_over_addition,-0.499714629956,-0.555823568192,-0.445968945601,104,5,wessels,norman
+source_singles,Metabolism,ridge,cell_cycle,gain_over_calibrated_sum,-0.0741187371677,-0.119306201297,-0.0313283075519,104,42,wessels,norman
+source_singles,Metabolism,ridge,both,cell_cycle_advantage,-0.0353161087261,-0.08420219497,0.0129821083681,104,44,wessels,norman
+source_singles,Metabolism,ridge,both,local_cell_cycle_advantage,-0.00348963666288,-0.0262950116189,0.0191130839256,104,51,wessels,norman
+source_singles,Metabolism,ensemble,original,gain_over_transfer_parents,-0.0531472911616,-0.101549422358,-0.00183647172516,104,35,wessels,norman
+source_singles,Metabolism,ensemble,original,excess_over_local_measured,0.530400190765,0.476121982218,0.582877094952,104,102,wessels,norman
+source_singles,Metabolism,ensemble,original,gain_over_addition,-0.46253872441,-0.524502081661,-0.39718888036,104,6,wessels,norman
+source_singles,Metabolism,ensemble,original,gain_over_calibrated_sum,-0.0369428316208,-0.0836684334467,0.0135640175775,104,39,wessels,norman
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_transfer_parents,-0.0876887495984,-0.12168876952,-0.0527454101208,104,26,wessels,norman
+source_singles,Metabolism,ensemble,cell_cycle,excess_over_local_measured,0.561519473211,0.515218471668,0.611081323759,104,103,wessels,norman
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_addition,-0.497080182846,-0.553193065855,-0.443325894715,104,5,wessels,norman
+source_singles,Metabolism,ensemble,cell_cycle,gain_over_calibrated_sum,-0.0714842900576,-0.116610874387,-0.0287314696346,104,43,wessels,norman
+source_singles,Metabolism,ensemble,both,cell_cycle_advantage,-0.0345414584368,-0.083448322605,0.0137318201944,104,44,wessels,norman
+source_singles,Metabolism,ensemble,both,local_cell_cycle_advantage,-0.00342217599153,-0.0201266091181,0.013095382621,104,51,wessels,norman
+source_singles,RNA and translation,ridge,original,gain_over_transfer_parents,-0.086380119571,-0.102911827464,-0.0693421810708,104,11,wessels,norman
+source_singles,RNA and translation,ridge,original,excess_over_local_measured,0.564493128008,0.489841724254,0.635546328622,104,100,wessels,norman
+source_singles,RNA and translation,ridge,original,gain_over_addition,-0.457306057179,-0.521818551864,-0.38804898991,104,14,wessels,norman
+source_singles,RNA and translation,ridge,original,gain_over_calibrated_sum,-0.0834761159621,-0.111244276168,-0.0539463047523,104,22,wessels,norman
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_transfer_parents,-0.108966668789,-0.132702137702,-0.0840970403173,104,16,wessels,norman
+source_singles,RNA and translation,ridge,cell_cycle,excess_over_local_measured,0.583952165255,0.517179258198,0.647662656819,104,98,wessels,norman
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_addition,-0.479892606396,-0.544408082062,-0.411824578483,104,12,wessels,norman
+source_singles,RNA and translation,ridge,cell_cycle,gain_over_calibrated_sum,-0.10606266518,-0.137444970391,-0.0734549080562,104,26,wessels,norman
+source_singles,RNA and translation,ridge,both,cell_cycle_advantage,-0.0225865492175,-0.0428079255483,-0.00284744799487,104,44,wessels,norman
+source_singles,RNA and translation,ridge,both,local_cell_cycle_advantage,-0.00312751197043,-0.0223240701607,0.0162211942012,104,52,wessels,norman
+source_singles,RNA and translation,ensemble,original,gain_over_transfer_parents,-0.0866693144049,-0.103231742793,-0.0696165804694,104,11,wessels,norman
+source_singles,RNA and translation,ensemble,original,excess_over_local_measured,0.56652534205,0.494240228483,0.634968173118,104,100,wessels,norman
+source_singles,RNA and translation,ensemble,original,gain_over_addition,-0.457306057179,-0.521818551864,-0.38804898991,104,14,wessels,norman
+source_singles,RNA and translation,ensemble,original,gain_over_calibrated_sum,-0.0834761159621,-0.111244276168,-0.0539463047523,104,22,wessels,norman
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_transfer_parents,-0.10868934369,-0.132402329467,-0.0838178176058,104,16,wessels,norman
+source_singles,RNA and translation,ensemble,cell_cycle,excess_over_local_measured,0.589162922878,0.522647969488,0.651502002362,104,97,wessels,norman
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_addition,-0.479326086464,-0.543803373037,-0.411295970996,104,12,wessels,norman
+source_singles,RNA and translation,ensemble,cell_cycle,gain_over_calibrated_sum,-0.105496145248,-0.136857703827,-0.0729162198803,104,26,wessels,norman
+source_singles,RNA and translation,ensemble,both,cell_cycle_advantage,-0.0220200292855,-0.0422234558854,-0.00224518910267,104,44,wessels,norman
+source_singles,RNA and translation,ensemble,both,local_cell_cycle_advantage,0.000617551542407,-0.0145562107078,0.0159780459392,104,51,wessels,norman
+source_singles,Respiration and mitochondria,ridge,original,gain_over_transfer_parents,0.0428169645698,0.0248374903122,0.061258869249,104,71,wessels,norman
+source_singles,Respiration and mitochondria,ridge,original,excess_over_local_measured,0.642911831323,0.570982663701,0.711813684336,104,102,wessels,norman
+source_singles,Respiration and mitochondria,ridge,original,gain_over_addition,-0.499837806056,-0.59583519322,-0.402703441704,104,18,wessels,norman
+source_singles,Respiration and mitochondria,ridge,original,gain_over_calibrated_sum,0.090061763983,0.0631736350365,0.117207058905,104,77,wessels,norman
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_transfer_parents,-0.0437065842258,-0.0624655869646,-0.0261843864643,104,34,wessels,norman
+source_singles,Respiration and mitochondria,ridge,cell_cycle,excess_over_local_measured,0.713390563005,0.635354953022,0.788119114035,104,100,wessels,norman
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_addition,-0.586361354852,-0.686290703197,-0.488132056713,104,14,wessels,norman
+source_singles,Respiration and mitochondria,ridge,cell_cycle,gain_over_calibrated_sum,0.00353821518744,-0.0254774841196,0.0313600497257,104,61,wessels,norman
+source_singles,Respiration and mitochondria,ridge,both,cell_cycle_advantage,-0.0865235487956,-0.101311579629,-0.0720512049938,104,9,wessels,norman
+source_singles,Respiration and mitochondria,ridge,both,local_cell_cycle_advantage,-0.0160448171137,-0.0349827096243,0.00245941515552,104,47,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_transfer_parents,0.0561537301195,0.0383039568246,0.0744513530887,104,79,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,original,excess_over_local_measured,0.622376263278,0.549612409101,0.69457345977,104,100,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_addition,-0.486501040506,-0.582737122314,-0.389073293046,104,18,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,original,gain_over_calibrated_sum,0.103398529533,0.0757839751825,0.130833786071,104,79,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_transfer_parents,-0.0437065842258,-0.0624655869646,-0.0261843864643,104,34,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,excess_over_local_measured,0.709102311071,0.630482954157,0.786224337099,104,100,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_addition,-0.586361354852,-0.686290703197,-0.488132056713,104,14,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,cell_cycle,gain_over_calibrated_sum,0.00353821518744,-0.0254774841196,0.0313600497257,104,61,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,both,cell_cycle_advantage,-0.0998603143453,-0.114370000804,-0.0853696644285,104,7,wessels,norman
+source_singles,Respiration and mitochondria,ensemble,both,local_cell_cycle_advantage,-0.0131342665524,-0.0273062944136,0.0013424253725,104,51,wessels,norman
+source_singles,Stress response,ridge,original,gain_over_transfer_parents,-0.134306204217,-0.172939738456,-0.0931350340402,104,22,wessels,norman
+source_singles,Stress response,ridge,original,excess_over_local_measured,0.900407671901,0.803629780124,0.996030845512,104,98,wessels,norman
+source_singles,Stress response,ridge,original,gain_over_addition,-0.837655086291,-0.919092870155,-0.758681176676,104,1,wessels,norman
+source_singles,Stress response,ridge,original,gain_over_calibrated_sum,-0.370500548427,-0.451021505782,-0.293222155184,104,11,wessels,norman
+source_singles,Stress response,ridge,cell_cycle,gain_over_transfer_parents,-0.0826007577912,-0.117329317268,-0.0504445203896,104,33,wessels,norman
+source_singles,Stress response,ridge,cell_cycle,excess_over_local_measured,0.867525704656,0.761579953917,0.975616279634,104,98,wessels,norman
+source_singles,Stress response,ridge,cell_cycle,gain_over_addition,-0.785949639865,-0.887536629339,-0.693560966516,104,2,wessels,norman
+source_singles,Stress response,ridge,cell_cycle,gain_over_calibrated_sum,-0.318795102001,-0.415439130133,-0.232040159578,104,21,wessels,norman
+source_singles,Stress response,ridge,both,cell_cycle_advantage,0.0517054464261,-0.001045680825,0.100757813173,104,64,wessels,norman
+source_singles,Stress response,ridge,both,local_cell_cycle_advantage,0.018823479181,-0.00510225289002,0.0416145615904,104,58,wessels,norman
+source_singles,Stress response,ensemble,original,gain_over_transfer_parents,-0.137933352946,-0.176622678527,-0.0965960185999,104,22,wessels,norman
+source_singles,Stress response,ensemble,original,excess_over_local_measured,0.954171686768,0.876565486652,1.0310453033,104,103,wessels,norman
+source_singles,Stress response,ensemble,original,gain_over_addition,-0.829197449508,-0.909783807823,-0.751059533624,104,1,wessels,norman
+source_singles,Stress response,ensemble,original,gain_over_calibrated_sum,-0.362042911645,-0.442031976109,-0.284968179169,104,11,wessels,norman
+source_singles,Stress response,ensemble,cell_cycle,gain_over_transfer_parents,-0.0764108718693,-0.110705722212,-0.0445226640177,104,35,wessels,norman
+source_singles,Stress response,ensemble,cell_cycle,excess_over_local_measured,0.91016203068,0.822129944695,1.00180875222,104,100,wessels,norman
+source_singles,Stress response,ensemble,cell_cycle,gain_over_addition,-0.767674968432,-0.867648059078,-0.676552256518,104,2,wessels,norman
+source_singles,Stress response,ensemble,cell_cycle,gain_over_calibrated_sum,-0.300520430568,-0.396650020077,-0.214972646433,104,22,wessels,norman
+source_singles,Stress response,ensemble,both,cell_cycle_advantage,0.0615224810768,0.009050135105,0.109914300576,104,65,wessels,norman
+source_singles,Stress response,ensemble,both,local_cell_cycle_advantage,0.0175128249893,7.38752716156e-05,0.0346961202974,104,66,wessels,norman

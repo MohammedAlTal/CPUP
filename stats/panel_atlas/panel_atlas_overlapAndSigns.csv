@@ -1,0 +1,7 @@
+dataset,scope,panels,unique_marker_sets,panel_pairs,share_any_gene,jaccard_at_least_half,tf_up_sets,tf_down_sets,tf_with_both_signs
+combosciplex,all,782,782,305371,108827,9,511,168,148
+combosciplex,reported_usable,197,197,19306,10228,0,109,29,7
+norman,all,753,753,283128,77945,8,491,141,123
+norman,reported_usable,193,193,18528,6874,2,82,33,6
+wessels,all,824,823,339076,109340,10,533,173,155
+wessels,reported_usable,150,150,11175,3928,1,62,23,8

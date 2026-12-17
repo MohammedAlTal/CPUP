@@ -1,0 +1,22 @@
+# Do nonadditive RNA responses form reproducible program networks?
+
+This is a retrospective extension of the [gene-level retrieval study](model_notes_interactionRetrieval.md). The archived predictions and previously inspected screens are fixed. Initial independent audits found low marker coverage, sparse Wessels positives and high correlations even for unrelated readouts. The rules below document the analysis choices before the joint network run. They are exploratory, not a preregistration or an external validation.
+
+## Matching programs
+
+Use the same genes in both screens. Intersect the manual definitions by program name, the two gene universes and the two gene lists, then exclude screen targets and NDUFA4 from complex I. Require six shared genes and at least 40% of each supplied list so very small fragments cannot represent a program. Drop the overlapping MYC proxy, keeping its markers in the more specific panels. Verify disjointness. Do not use outcome-derived validation flags or choose edges by the sign of their result. Audit the original four panels separately. This is a new graph of eight matched RNA readouts.
+
+## Two distinct questions
+
+- **Literal event recovery.** Use the archived positive labels and the top 4% of gene–pair scores across all 1,000 genes within each screen. This call budget mirrors the training tail rate. Collapse duplicate held-out appearances by averaging signed scores first. Require the predicted sign to agree with the measured residual. Count pairs with at least one true signed hit in each of two programs. Report all measured positive co-occurrences too. Require five distinct joint recovered pairs per screen for minimal event support. This descriptive floor prevents one pair from defining a network.
+- **Continuous co-response.** Average the residuals D − A − B over each program. Average the ranker's signed scores separately. These are prioritization scores, not predicted effect sizes. An edge is the Spearman correlation across unique perturbation pairs between two program summaries. A positive edge indicates similar ordering of departures from addition. A negative edge indicates opposite ordering. Neither defines direct molecular regulation. Benchmark against the negative parent sum, gene-wise ridge and the singles-only classifier. Report mean absolute error over all 28 edges and per-program prediction agreement across pairs.
+
+## Reproduction checks
+
+One row represents a unique pair. Norman's 310 appearances reduce to 122 rows. The five overlapping splits are sensitivity checks. Wessels uses the 86 pairs with both array orientations. Orientation 1 shares the input singles. Orientation 2 uses separate singles and controls and is the main comparison. These are technical checks within the same experiment.
+
+For each edge compare Norman observations, both Wessels arrays, and both sets of held-out predictions. Report sign and minimum absolute strength, assigning zero if signs differ. Examine leave-one-parent-out sign stability, deletion of individual markers and subtraction of each row's non-panel median. Compare each Wessels program to itself between arrays. Cross the endpoints too, correlating program A in one array with program B in the other in both directions. A graph can reproduce without the same pairs driving it.
+
+Use 1,999 joint shuffles with seed 44806. Within the shared non-target universe, stratify genes by quartiles of mean control abundance rank and quartiles of mean single-response dispersion rank across screens. Reassign markers jointly for every matrix, preserving panel sizes, disjointness and bin composition. Compare the weakest same-sign correlation across the five matrices with each shuffle's maximum across 28 edges. This matched-marker diagnostic asks whether arbitrary programs produce a similarly strong pattern. It does not randomize perturbations or establish causal effects.
+
+For a stringent continuous candidate require the same sign and magnitude at least 0.30 in all five matrices, both crossed Wessels correlations in the same direction at magnitude at least 0.30, both node agreements across Wessels orientations and both endpoints' prediction agreements on Norman and Wessels orientation 2 at least 0.30, stable signs under parent and marker omission and background centering, and a maximum-statistic reference fraction at most 0.05. These thresholds are descriptive screens. Report all component checks even if no edge qualifies. Only a candidate also clearing the event support floor will be described as recovered at both levels.

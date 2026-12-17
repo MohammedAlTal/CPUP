@@ -1,0 +1,13 @@
+role,model,direction,n_pair_programs,n_observed,n_predicted,true_positives,false_positives,false_negatives,n_observed_pairs,n_true_positive_pairs,precision,recall
+primary,addition,above,3328,187,0,0,0,187,42,0,,0
+primary,calibrated,above,3328,187,23,20,3,167,42,4,0.869565217391304,0.106951871657754
+primary,nonlinear,above,3328,187,31,24,7,163,42,7,0.774193548387097,0.128342245989305
+primary,addition,below,3328,170,0,0,0,170,57,0,,0
+primary,calibrated,below,3328,170,7,3,4,167,57,3,0.428571428571429,0.0176470588235294
+primary,nonlinear,below,3328,170,10,6,4,164,57,6,0.6,0.0352941176470588
+sensitivity,addition,above,728,47,0,0,0,47,31,0,,0
+sensitivity,calibrated,above,728,47,1,0,1,47,31,0,0,0
+sensitivity,nonlinear,above,728,47,0,0,0,47,31,0,,0
+sensitivity,addition,below,728,30,0,0,0,30,25,0,,0
+sensitivity,calibrated,below,728,30,2,2,0,28,25,2,1,0.0666666666666667
+sensitivity,nonlinear,below,728,30,6,2,4,28,25,2,0.333333333333333,0.0666666666666667

@@ -1,0 +1,22 @@
+{
+  "protocol_commit": "8b20fc0964869c86d42c93e7dee64b5e22afbfdb",
+  "scale_evaluation_manifest_sha256": "e1291551c639be21c0d668b780b597a5068a9a533be57e3eef2551d2ccd55aad",
+  "half_measurement_manifest_sha256": "4db6d6237c2f1b69369d185a5263dcc5c7b324431342fc444b47c66dad46ed30",
+  "primary": "Seed 4480. Both halves strictly exceed all four original outer-training cutoffs in the original direction.",
+  "official_rank": "Confirmed nominated responses divided by 104 eligible pairs per program. Equal counts share competition rank. Display ties alphabetically.",
+  "resplits": "Seeds 4480 through 4489 reuse the same cells. At least eight successful partitions defines the split-stability sensitivity.",
+  "adaptive_cutoffs": "Within each half and seed, the four other archived folds supply each program/readout's 90th percentile absolute residual.",
+  "independent_discovery_check": "Across the 3328 eligible responses, discover in A and score in B, and vice versa, using adaptive cutoffs.",
+  "nominations": 192,
+  "confirmed": 79,
+  "programs": 32,
+  "output_sha256": {
+    "program-ranking.csv": "2dec96ad0520c58e2242711db8e824cf4f938536a3badbb62e72efe8c86b6ee9",
+    "candidate-adjudications.csv": "e09b5caef8fdbb652e1c44e5dc4e45f1de76a047958540dabe6394f5bb6a3a58",
+    "confirmed-responses.csv": "564aeb7028f74793e2ab501fc1552a727841e06b64c2a1bc3df2ee03258957f5",
+    "seed-program-counts.csv": "b453c3cb13f0251ae603f1e55ad31d86691d93c01147a2138020469727ff491a",
+    "candidate-seed-checks.csv.gz": "4bf3480db8dbe15f163fb9747c7c535a458f95877f12e50b9de96e1c40589b0a",
+    "half-cutoffs.csv.gz": "b454ca634096ef1dc82b0f5a6c80d334cacc7c173e5ac5aa8da34dd67e6892e8",
+    "reciprocal-check.csv": "5a1c489269f3f099865a754dbbb824d15a214cccc7e4d3f14486edf94d91c72c"
+  }
+}

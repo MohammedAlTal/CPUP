@@ -1,0 +1,7 @@
+panel_a,panel_b,label_a,label_b,pairs,rho,draws,cell_low,cell_high,cell_sign_fraction,parents,parent_min,parent_max,parent_sign_fraction,parent_sign_stable
+g1s_replication,mhci_loading,G1/S replication,MHC-I loading,104,-0.376090899392,300,-0.397622959565,-0.0588498879761,1,70,-0.407580283794,-0.322564389698,1,True
+g1s_replication,glycolytic_enzymes,G1/S replication,Glycolytic enzymes,104,0.38345246986,300,0.148940573989,0.422563480209,1,70,0.322704367301,0.41795912654,1,True
+g1s_replication,erythroid_output,G1/S replication,Erythroid output,104,-0.0500480102422,300,-0.17701856396,0.128093993385,0.643333333333,70,-0.113639363936,-0.00137449039022,1,True
+mhci_loading,glycolytic_enzymes,MHC-I loading,Glycolytic enzymes,104,-0.496276538995,300,-0.519877307159,-0.259357196202,1,70,-0.53710806271,-0.424258118701,1,True
+mhci_loading,erythroid_output,MHC-I loading,Erythroid output,104,0.0944414808492,300,-0.0449791955617,0.249614584445,0.903333333333,70,0.00636982065553,0.23593225084,1,True
+glycolytic_enzymes,erythroid_output,Glycolytic enzymes,Erythroid output,104,-0.309975461432,300,-0.407109249973,-0.16676357623,1,70,-0.469260918253,-0.217756375475,1,True

@@ -1,0 +1,40 @@
+{
+  "protocol_commit": "193ee6e9a8f9ba48aa5e172edc92223d14420080",
+  "program_id": "ribosome_biogenesis_nucleolar",
+  "input_sha256": {
+    "results/cohort_audit/external-pair-support.csv": "cbf1d771488791b0ec471cf8d0d6254d70f5d801d7bbc395284d2455ea6aef76",
+    "mkd/project/planning/external/med24-partner-design.md": "bfdff7e6fbc5b3e3053fe9794efe0ac2f5f3b211b5c1a6468d3156a7f3823329",
+    "results/med24_partners/source/guide-order-support.csv": "2d67cd9c288dd0f1653c85a3be36a6f80f585088f54279e37fcee97620379eba",
+    "results/knockdown_replication/measurement-manifest.json": "47a0c87d717672d9a32a41d7d2e78f590809b05c8041049292b416f0789c9f3d",
+    "results/knockdown_replication/pair-support.csv": "a541f31588d791e49967994d209d725caf254487f90517e28410ba798dc35971",
+    "results/knockdown_replication/full-residuals.csv.gz": "74b23854f0efdef0c6957f010b06b67db2934568a1fbde30de5d4fa4f7f490c3",
+    "results/knockdown_replication/half-residuals.csv.gz": "499a1b46d0e374e6eba7ef2c3f04f9d81c076d3a05289a822cfef9ac1c72884b",
+    "results/knockdown_replication/guide-order-residuals.csv.gz": "cc76d71da2c5b300933ef67790a7b418010d78e322b9fc247d124a80f6ee459b",
+    "results/knockdown_replication/evaluation-manifest.json": "9d4cda030446b686a93e0ed98fb4c4b45936348d958b1d95a2eb031fc0838ef5",
+    "results/knockdown_replication/event-cutoffs.csv": "5c1919045b8ea7c5eeaf563cd5724e1f75fbb433676ee155be150454c86f0876"
+  },
+  "counts": {
+    "assayed": 16,
+    "pooled_eligible": 15,
+    "order_eligible": 11,
+    "pooled_above": 3,
+    "pooled_above_among_order_eligible": 1,
+    "all_orders_above": 0,
+    "strict_above": 0,
+    "pooled_below": 0,
+    "pooled_below_among_order_eligible": 0,
+    "all_orders_below": 0,
+    "strict_below": 0,
+    "pooled_log_above_addition_among_pooled_eligible": 15,
+    "pooled_log_above_addition_among_order_eligible": 11,
+    "pooled_log_smaller_decline_among_pooled_eligible": 15,
+    "pooled_log_smaller_decline_among_order_eligible": 11,
+    "positive_all_16_order_measurements": 8
+  },
+  "output_sha256": {
+    "pair-comparison.csv": "c5816a858df9f09362519a9c24fd1bf4e2b3d0ac4467678de3a4bb29922f79e1",
+    "order-views.csv": "6a2e905e477d6f0ce2f77b4ebd5140a4341dc9f4963de0ec2fc0999bc646e71e",
+    "pooled-views.csv": "4094d82f3bce5aedb7d45f1cd5b645f5e2efe914f730724501b1089cd658e068",
+    "mixed-half-views.csv": "ce53716d8d4262a0d6bcfdbbb0ac3017d1747bd5aa63ad298ffc6b474ed6ea0e"
+  }
+}

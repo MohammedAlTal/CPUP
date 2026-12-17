@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "figure": "pair-forecasts",
+      "source_tables": [
+        "results/v1_test/model-metrics.csv",
+        "results/v1_test/paired-comparisons.csv",
+        "results/v1_freeze/development/paired-comparisons.csv",
+        "results/v1_freeze/weights.csv"
+      ]
+    },
+    {
+      "page": 2,
+      "figure": "pair-relationships",
+      "source_tables": [
+        "results/v1_test/predictions-and-outcomes.csv",
+        "results/v1_test/program-relationships.csv"
+      ]
+    },
+    {
+      "page": 3,
+      "figure": "representation-networks",
+      "source_tables": [
+        "results/scgpt/program-relationships.csv"
+      ]
+    },
+    {
+      "page": 4,
+      "figure": "g1s-replication",
+      "source_tables": [
+        "results/scgpt/program-relationships.csv",
+        "results/scgpt/target-shifts.csv",
+        "results/scgpt/program-metrics.csv"
+      ]
+    },
+    {
+      "page": 5,
+      "figure": "mhci-loading",
+      "source_tables": [
+        "results/scgpt/program-relationships.csv",
+        "results/scgpt/target-shifts.csv",
+        "results/scgpt/program-metrics.csv"
+      ]
+    },
+    {
+      "page": 6,
+      "figure": "glycolytic-enzymes",
+      "source_tables": [
+        "results/scgpt/program-relationships.csv",
+        "results/scgpt/target-shifts.csv",
+        "results/scgpt/program-metrics.csv"
+      ]
+    },
+    {
+      "page": 7,
+      "figure": "erythroid-output",
+      "source_tables": [
+        "results/scgpt/program-relationships.csv",
+        "results/scgpt/target-shifts.csv",
+        "results/scgpt/program-metrics.csv"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "results/v1_test/model-metrics.csv": "b72d45c1a1bf4a398692e73a1eeb5c2df6479123bf47107653f9bd339e8eb79f",
+    "results/v1_test/paired-comparisons.csv": "bbd3ae6b51028bbda4a5e4ec7fec623868835d9523936d43f79244fc7b4dee5e",
+    "results/v1_freeze/development/paired-comparisons.csv": "310c9bd88e479a53f4b81cce84673351cb62495c7cf6b55702337288acdf3c4e",
+    "results/v1_freeze/weights.csv": "1ca2e29c0e6983dae18a26d64d476e48f06e81fa231544807280e09724a88f3a",
+    "results/v1_test/predictions-and-outcomes.csv": "bdd976677496737ce52c3af210eac642c293ddda2cb64b0d4c44f60227e6ee76",
+    "results/v1_test/program-relationships.csv": "b5d298f5cb109ae8ba5f6280eed94d6dff1d12708f28e860f5cc0e62b2c696e9",
+    "results/scgpt/program-relationships.csv": "429eff6bc333b8b16b1f65d502274788cf3f7d8d2c4dc6bb2e69ba7f3d5a29f1",
+    "results/scgpt/target-shifts.csv": "14f3508dae396e05e471d8aec0aa6889fa3d8cec759ff496e42e24a33ea63cfc",
+    "results/scgpt/program-metrics.csv": "a84231bc899961efd19385eba2f842529cf8e5330bd9dab103784b447dd16be5"
+  },
+  "sha256": {
+    "erythroid-output.png": "e88d466f5d99669115b865d3e95b6f5ded3f503d0357bda7b382fbad5c6f8218",
+    "erythroid-output.svg": "77501b429c70794c87cb363e0e9aa36d7c363ec4d2c90c7d565a90344a04cb16",
+    "figure-atlas.pdf": "a8812a6fc0cbec624f5d783202146dbd5e145de056621121e71e05661331437c",
+    "g1s-replication.png": "4ee9ba26e8777190abfd21e6375f9ce6a42331ef3193a53c76ae9da22f708bce",
+    "g1s-replication.svg": "908cd9e0c51d216125e8dab40d53021639f65d417b6829e01c08472262b24eab",
+    "glycolytic-enzymes.png": "f214b5db5692e46d28d8a23b16cb2e33f487fff6f7b64e8cbc133f7d72a7f457",
+    "glycolytic-enzymes.svg": "06bf8eb2c9c319049cb850c3f0aae9d373f6ca1a290a6f2b5d0f7970e2c274eb",
+    "mhci-loading.png": "c6301a9b8585c65805d7424e0b81f00bde31017b2d2cf90282a0799ac4582863",
+    "mhci-loading.svg": "3e5bb06812acdfda12fb16eaa67e812d4e957e19065d256c0481ff7caae47c82",
+    "pair-forecasts.png": "33dbe82a0d0924c8c95ecc38813c09f5f1bebfe3f46be3a34d7ac1dbb71dfda3",
+    "pair-forecasts.svg": "9844be636d436b30b51645155b8063f579d7dd3a9750bc3474fd76f663460748",
+    "pair-relationships.png": "79c9565d75e8054a1e1dbb92f5a821389b78c3330c20fb97858689495e7cffed",
+    "pair-relationships.svg": "82ff318fb283d7f7f2d7a18367b7c2c9a5f36beb703f0ce1c76ea6d380fc4de1",
+    "representation-networks.png": "cdb8271437db6d57fad510dff6fe439d0e66f21a2404af3d6099ba4d01d130b4",
+    "representation-networks.svg": "a3e74b58d20abcfc6c1a38eb75f399596c4dea5a07a6ddb82e8333ae273b5277"
+  },
+  "png_dpi": 400,
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  }
+}

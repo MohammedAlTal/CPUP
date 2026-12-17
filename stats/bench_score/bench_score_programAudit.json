@@ -1,0 +1,28 @@
+{
+  "source_article": "https://doi.org/10.1038/s41592-025-02772-6",
+  "public_archive": "https://doi.org/10.5281/zenodo.16092690",
+  "public_rds_sha256": {
+    "double_perturbation_results_parameters.RDS": "79bfcf19c5458a6298c8f14f924e615c458f3db124c64104736ed6c790b89136",
+    "double_perturbation_results_predictions.RDS": "299c94fd03890fc225bfd5ac33124723a50406945f7e30e6b0f18fc6006c6257"
+  },
+  "hgnc_snapshot": "https://storage.googleapis.com/public-download-files/hgnc/archive/archive/quarterly/tsv/hgnc_complete_set_2025-10-07.tsv",
+  "hgnc_snapshot_sha256": "30c2a235934e0f2ec579cb5a7158b8df0091a6674793341d08b8ea9e42e797e5",
+  "projected_profile_sha256": "1d519b1ac96f777a86350b71750409389fbe6c2680a9da26c2d0913941053965",
+  "frozen_memberships_sha256": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+  "endpoint_freeze_sha256": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+  "previous_symbol_crosswalk_sha256": "c5ddc27baf47c5408b47692d009636e7d86d2750577f19d434e2e95eb5bfc0e8",
+  "projection": "Equal-weight arithmetic mean of the matched markers in the published expression profile, minus the same mean in the published control.",
+  "selection": "No expression column imputed. The two sensitivity sets use only controls and the 100 training singles. Full-cohort variability is a retrospective coverage diagnostic.",
+  "native_metric": "Absolute difference between the forecast and observed program shift in the authors' processed expression units.",
+  "primary_metric": "Absolute program error divided by RMS program shift among the 100 training singles (minimum 0.05), averaged equally across programs and scored pair-split rows.",
+  "fit": "62 training doubles in each of the five original splits; standardized residual ridge with unpenalized intercept, fixed ridge penalty 0.1.",
+  "comparison": "Eight methods read from stored predictions; the ninth author comparator, no change, reconstructed exactly from the observed control. Two CPUP program models fitted separately per split.",
+  "uncertainty": "4000 bootstrap resamples of unique unordered perturbation pairs, retaining split appearances; positive gain favors the named method. Fixed forecasts and shared parents limit independence.",
+  "original_frozen_programs": 32,
+  "memberships": 787,
+  "unique_genes": 749,
+  "unique_hgnc_previous_symbols": 36,
+  "unique_genes_variable_in_controls_and_singles": 712,
+  "unique_genes_zero_across_all_public_conditions": 37,
+  "n_unique_test_pairs": 122
+}

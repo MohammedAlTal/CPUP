@@ -1,0 +1,6 @@
+scope,panel_id,n_pairs,n_programs,n_comparisons,mae_log2,standardized_mae
+overall,all_primary,104,4,416,,0.523628506993202
+program,g1s_replication,104,1,104,0.121495111022985,0.654748229478836
+program,mhci_loading,104,1,104,0.19404430872796,0.600968463911555
+program,glycolytic_enzymes,104,1,104,0.106779098139607,0.473360601721105
+program,erythroid_output,104,1,104,0.248225163105216,0.36543673286131

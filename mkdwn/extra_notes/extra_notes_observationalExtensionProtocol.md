@@ -1,0 +1,11 @@
+# External expression checks
+
+This supplement uses local A549 ComboSciPlex and subsampled Stephenson PBMC files. The five main figures and their models are already frozen. Screen labels, archive layouts and gene identifiers have been inspected to establish feasibility. The following rules precede any examination of expression by condition.
+
+## Drug wells
+
+Take every ComboSciPlex double with both single drugs present by name and an available vehicle condition. Expect seven pairs and three exclusive wells per condition. Use the raw count layer, pool within well, divide by that well’s total UMIs, then take log₂(CPM + 0.05) and average the frozen markers. Map gene IDs after removing Ensembl version suffixes, requiring a unique feature for every member of a primary program. Record coverage for all 32 panels. Give each well equal weight. Report the double shift and both single shifts relative to the mean vehicle score, and their signed difference (double minus the sum of singles). Check how far the difference moves after omitting one well from one of its four conditions at a time. Those extrema describe sensitivity and do not supply confidence limits. Dose and exposure agreement cannot be established from the local file. These are descriptive departures for name-matched conditions.
+
+## Immune donors
+
+Audit site, status, collection day and number of donors and cells using aggregate counts only. Compare the preselected glycolytic enzyme program in CD14-positive monocytes at the recorded D0 visit, separately for sites with at least five donors in each of the Healthy and Covid groups. Require at least 20 annotated monocytes per donor, all nine markers uniquely mapped, and finite nonnegative per-cell expression with evidence of normalized log values. If these criteria fail, release the coverage/eligibility audit only. Use the archived expression scale, average the nine markers per cell, average cells per donor, and report group medians and their difference within site. Retain donor identifiers only in memory and release no donor-level scores or identifiers. These observational comparisons measure a transcriptional state in a cell type. No paired gene perturbations or drug-treatment outcomes are available in this cohort.

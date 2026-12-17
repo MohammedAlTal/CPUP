@@ -1,0 +1,24 @@
+{
+  "held_targets": 70,
+  "development_pairs": 104,
+  "prediction_contexts": 208,
+  "programs": 32,
+  "panels_per_fold": 7,
+  "genes_per_panel": 10,
+  "selected_genes_per_fold": 70,
+  "random_draws": 499,
+  "identity_draw": 0,
+  "random_seed_entropy": [
+    4480,
+    20261216
+  ],
+  "seed_draw_indices": [
+    1,
+    499
+  ],
+  "gene_axis": "stable gene ID, sorted",
+  "shuffle": "gene priority sampled once per draw and shared across folds",
+  "priority_bank_sha256_le_int32": "a62dab3a61df1850770296691ba35c4f8dda12cdb0c0f575c6facb8bced91bad",
+  "max_biological_prediction_difference": 0.0,
+  "max_biological_loss_difference": 0.0
+}

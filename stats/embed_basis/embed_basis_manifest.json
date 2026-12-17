@@ -1,0 +1,86 @@
+{
+  "version": "norman-rna-pca-pilot-v1",
+  "provenance": {
+    "matrix_sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120",
+    "vocabulary_sha256": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f",
+    "cells_sha256": "9ce5907dfd893a697291204f1e6791a715a19239db244a952d7e69ff146260c2",
+    "genes_sha256": "473dfdd1317604184c97ebb0865763f7916f16fca544a3892f75b11e7d933ec3",
+    "geo_sha256": {
+      "features": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+      "barcodes": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+      "guides": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+      "matrix": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+    },
+    "review_sha256": {
+      "single-and-control-counts.csv.gz": "d3d5cc9eb9a89d511f9b9d369dee87c8f0fd2d03e0aca8e5ab57566d436df19f",
+      "panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c"
+    },
+    "vocabulary_url": "https://huggingface.co/wanglab/scGPT-human/resolve/a24c237737a40f3720f75abb555489e9fe753be6/vocab.json",
+    "geo_features": 33694,
+    "vocabulary_entries": 60697,
+    "common_genes": 29852,
+    "ambiguous_geo_feature_rows": 68,
+    "cells": 7720,
+    "nonzero_counts": 22961952,
+    "sample_seed": 4483,
+    "fold_seed": 4484,
+    "score": "pyucell 0.8.0, CPU, 1500 maximum rank, average ties, one worker"
+  },
+  "observations": "Norman single activations and S control cells only.",
+  "endpoint": "Lane-matched shift in mean per-cell UCell score on the shared gene background.",
+  "prediction": "Ridge readout of 32 centered expression PCs, grouped by held-out gene target.",
+  "scale": "Library-normalize shared-gene counts to 10,000 per cell and apply log1p before PCA.",
+  "validation": "Five outer target folds; tune ridge in three training-only target folds.",
+  "inner_selection": "Minimize squared error, equally weighting programs and held-out targets.",
+  "ridge_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "pca_seed": 4485,
+  "table_rows": {
+    "cells": 7720,
+    "genes": 29852,
+    "marker_coverage": 21,
+    "ucell_scores": 7720,
+    "cell_predictions": 9220,
+    "outer_fits": 5,
+    "inner_fits": 15,
+    "ridge_validation": 1260,
+    "readout_parameters": 640,
+    "inner_target_folds": 420,
+    "target_shifts": 420,
+    "program_metrics": 4,
+    "program_relationships": 6,
+    "half_shifts": 840
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.9",
+    "scikit-learn": "1.8.0",
+    "pyucell": "0.8.0"
+  },
+  "python": "3.13.9",
+  "sha256": {
+    "cell-predictions.csv.gz": "9a517fb289a09bab1e6eeac9b5ad20f743cec19c0971f8b3647d4b6a62f37983",
+    "cells.csv": "9ce5907dfd893a697291204f1e6791a715a19239db244a952d7e69ff146260c2",
+    "figures/program-readout.png": "fd43ca9505f7be9b65bd601c56c3cd60b27298ac6541e9e2155cb8d57b93c2e9",
+    "figures/program-readout.svg": "2aec2e975cc30392f9c252f969609349cbf9d698adc1f8856b81fcdf0c313df2",
+    "figures/program-relationships.png": "5324ce633b0a03f68018012e866a9a04830980e0f193bb8b33b8685b5cf382a0",
+    "figures/program-relationships.svg": "55ffa7c44edb646f4b793b2d004f01fdb7f6476f61f9b5e690575b9c7f604755",
+    "genes.csv.gz": "3f29ed3b697fa1b7f809dfe987a93368dd387b2fde1d27a703443efa47498491",
+    "half-shifts.csv": "0dd32ae7af2bf4ece76b2760628aac89b5ca835f1507a95bb1805bd3ac85d610",
+    "inner-fits.csv": "73414876beb62487c3900798b1f1420000ef69193844b86971d3158ff79b902f",
+    "inner-target-folds.csv": "bd26b2e39b6e34fba18f0fdb75e528266bd4b1cea966256cd178bf8780450da9",
+    "marker-coverage.csv": "28dc9f55f9c934df658d7ba5d38d99e371dcf507e1275d48bb701b4a40eb9a1d",
+    "outer-fits.csv": "f5f600270b71dc251db9c08877a99d7b138b435293c1790dfbcb26f876edf1c8",
+    "program-metrics.csv": "36963a1e2557203d2c9ad7925a2b991ff424ddebec79d93ea7af29e86ca2cc6b",
+    "program-relationships.csv": "78ebd40854ad758bfae7823102f9ff6458a037f204589b32e1a3269941078d38",
+    "readout-parameters.csv": "c3c297cd3cb60cd5cd6804b4e2f76e0aa0f742afa5669fbd2dcd7751f81e5249",
+    "ridge-validation.csv": "3114e9122e15a543122799fb808d6cbbfb669063e1f394f4b2115ddc9d592bba",
+    "target-shifts.csv": "2576631938ca4086531f631dbdb3c1935e2737abcfe4d56bb9e109208b799659",
+    "ucell-scores.csv.gz": "e7648a83682a827bb04f785bde4b74d5e88d6632f0b14c73c2e7623aed4309f4"
+  }
+}

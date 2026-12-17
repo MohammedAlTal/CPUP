@@ -1,0 +1,7 @@
+panel_a,panel_b,rho,mean_split_estimate
+g1s_replication,mhci_loading,-0.376090899392,-0.086679589982
+g1s_replication,glycolytic_enzymes,0.38345246986,0.149753173319
+g1s_replication,erythroid_output,-0.0500480102422,-0.0123855021572
+mhci_loading,glycolytic_enzymes,-0.496276538995,-0.222017028315
+mhci_loading,erythroid_output,0.0944414808492,0.0859837836038
+glycolytic_enzymes,erythroid_output,-0.309975461432,-0.231081699766

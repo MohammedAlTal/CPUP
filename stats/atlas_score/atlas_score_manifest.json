@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "ALL_panels_validated.csv": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+    "pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "predictions.csv": "1ae660a5ce7f9d089a2ca7cac1e218ffbbbbb6c28cb612b5c15c96b2f3d33473",
+    "norman-screen.csv": "641794c232200e89f40635c4759f29cfe4b7458ef52598403282f50a8b5e7fb4"
+  },
+  "output_sha256": {
+    "family-errors.csv": "3b14c02ce63b3937ce1f6f96f83a554a2b11203e3850f5f3f800f1c782710a22",
+    "family-errors.png": "7badb7af62fa13d1e0c42d135d4e3544176b976bb0db42a0627859eda7e35fc7",
+    "family-errors.svg": "68f6920d9771409a73d37182a0e6e0ebbbbeb59f070b1d4b8a72dd8fbc13d4f7",
+    "program-errors.csv": "1eb4fceac835ee95483ef9ba36d6531425ef3f4b9f2d8b0206c7c7690eb1c45c"
+  },
+  "programs": 745,
+  "development_pairs": 104,
+  "design": "Fixed ridge 0.1, measured development doubles, ten swapped single splits, original folds",
+  "selection": "At least four eligible S-screened genes, ignoring all response-dependent quality flags",
+  "maximum_primary_discrepancy": 3.086420008457935e-14
+}

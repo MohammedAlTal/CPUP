@@ -1,0 +1,14 @@
+{
+  "freeze_commit": "0979f5fa6bdd1ca5cfb40d9e6a2e6d4726905f62",
+  "fit_receipt_sha256": "7dab1329c190b2cb126c855155b8ec9e1e5c7d308c2ea6450206ba5c0363a813",
+  "outcome_sha256": "7deff9f20dd02cc9b11ada01d4fcefc98e3cba8f57882be0c763e72b85770dd8",
+  "controls": {
+    "n_cells": 2425,
+    "barcode_sha256": "8e6241d9ccf8ce0afc423a54aff63ff4399def3e0499a6ea577dce05724803ab"
+  },
+  "historical_pairs": 27,
+  "double_cells": 5916,
+  "shared_anchors": 32,
+  "family_endpoints": 659,
+  "prior_v1_anchor_measurements_verified": 54
+}

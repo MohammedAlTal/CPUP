@@ -1,0 +1,13 @@
+{
+  "design_commit": "9ea024b87d7fdff4604ca2d5bda82aa8b54c4f0a",
+  "input_sha256": {
+    "marker-contributions.csv": "200b10423684db9c36eb3b1d5588ef560cfd427233dadce0bf3d87ae87e30a03",
+    "program-views.csv": "dec370635e3b071a753d177620977d97edcd91305c08fe97d1603d0baca528aa"
+  },
+  "output_sha256": {
+    "marker-drivers.csv": "02528b564467745078a5047316d7f187c5a5da865cfef797aefb9d5768a826ed",
+    "marker-omissions.csv": "7f7d52d74ec5c97a9a84c43f5287b5e4db73bf7fe40fc204e3d65533c0341536",
+    "event-summary.csv": "40e161ec484516318020c8db82c8f6f7025947d25ba5b4075aed4949bb4e5337",
+    "readout-leaders.csv": "9fe04d75106bedda3095d2471ca0248319312c121b966f4789f7daacdfb6bb5a"
+  }
+}

@@ -1,0 +1,353 @@
+method,label,program_id,n_splits,n_evaluations,standardized_mae,native_mae,single_scale,control_single_variable,heldout_variable_all_five,rank_within_program
+cpup_ridge,CPUP program ridge,aminoacyl_trna_synthetases,5,310,0.0501625566825,0.00250812783413,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,aminoacyl_trna_synthetases,5,310,0.0513191804989,0.00256595902495,0.05,True,True,2
+additive_model,Addition,aminoacyl_trna_synthetases,5,310,0.0566791408725,0.00283395704363,0.05,True,True,3
+geneformer,Geneformer,aminoacyl_trna_synthetases,5,310,0.0746338190395,0.00373169095198,0.05,True,True,4
+scbert,scBERT,aminoacyl_trna_synthetases,5,310,0.0768177683075,0.00384088841537,0.05,True,True,5
+uce,UCE,aminoacyl_trna_synthetases,5,310,0.0768338177233,0.00384169088616,0.05,True,True,6
+scgpt,scGPT,aminoacyl_trna_synthetases,5,310,0.0817466875709,0.00408733437854,0.05,True,True,7
+gears,GEARS,aminoacyl_trna_synthetases,5,310,0.09456162383,0.0047280811915,0.05,True,True,8
+no_change,No change,aminoacyl_trna_synthetases,5,310,0.120157777326,0.00600788886629,0.05,True,True,9
+scfoundation,scFoundation,aminoacyl_trna_synthetases,5,310,0.27610251358,0.013805125679,0.05,True,True,10
+cpa,CPA,aminoacyl_trna_synthetases,5,310,0.60331546205,0.0301657731025,0.05,True,True,11
+cpup_ridge,CPUP program ridge,atf4_integrated_stress,5,310,0.255532981016,0.0127766490508,0.05,True,True,1
+additive_model,Addition,atf4_integrated_stress,5,310,0.320538452972,0.0160269226486,0.05,True,True,2
+cpup_calibrated_sum,CPUP calibrated sum,atf4_integrated_stress,5,310,0.327854672444,0.0163927336222,0.05,True,True,3
+geneformer,Geneformer,atf4_integrated_stress,5,310,0.393999722459,0.0196999861229,0.05,True,True,4
+scbert,scBERT,atf4_integrated_stress,5,310,0.488727685859,0.024436384293,0.05,True,True,5
+uce,UCE,atf4_integrated_stress,5,310,0.488786593579,0.0244393296789,0.05,True,True,6
+scgpt,scGPT,atf4_integrated_stress,5,310,0.500706621804,0.0250353310902,0.05,True,True,7
+gears,GEARS,atf4_integrated_stress,5,310,0.647898207379,0.032394910369,0.05,True,True,8
+no_change,No change,atf4_integrated_stress,5,310,0.691996709843,0.0345998354922,0.05,True,True,9
+scfoundation,scFoundation,atf4_integrated_stress,5,310,2.84814830642,0.142407415321,0.05,True,True,10
+cpa,CPA,atf4_integrated_stress,5,310,3.58398773096,0.179199386548,0.05,True,True,11
+cpup_ridge,CPUP program ridge,cellcycle_G2M,5,310,0.425426614455,0.0212713307227,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,cellcycle_G2M,5,310,0.45377755796,0.022688877898,0.05,True,True,2
+additive_model,Addition,cellcycle_G2M,5,310,0.503378743913,0.0251689371956,0.05,True,True,3
+geneformer,Geneformer,cellcycle_G2M,5,310,0.605573693515,0.0302786846758,0.05,True,True,4
+scbert,scBERT,cellcycle_G2M,5,310,0.61131555983,0.0305657779915,0.05,True,True,5
+uce,UCE,cellcycle_G2M,5,310,0.611417716493,0.0305708858246,0.05,True,True,6
+scgpt,scGPT,cellcycle_G2M,5,310,0.627197869212,0.0313598934606,0.05,True,True,7
+gears,GEARS,cellcycle_G2M,5,310,0.708214044079,0.0354107022039,0.05,True,True,8
+no_change,No change,cellcycle_G2M,5,310,1.01450416469,0.0507252082343,0.05,True,True,9
+scfoundation,scFoundation,cellcycle_G2M,5,310,2.55576305814,0.127788152907,0.05,True,True,10
+cpa,CPA,cellcycle_G2M,5,310,5.14675654843,0.257337827421,0.05,True,True,11
+cpup_ridge,CPUP program ridge,cellcycle_S,5,310,0.422232716648,0.02156767781,0.0510800725751,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,cellcycle_S,5,310,0.429488731759,0.0219383155884,0.0510800725751,True,True,2
+additive_model,Addition,cellcycle_S,5,310,0.478712498743,0.0244526691784,0.0510800725751,True,True,3
+geneformer,Geneformer,cellcycle_S,5,310,0.60663100462,0.0309867557423,0.0510800725751,True,True,4
+scbert,scBERT,cellcycle_S,5,310,0.629299984688,0.0321446888894,0.0510800725751,True,True,5
+uce,UCE,cellcycle_S,5,310,0.629498797131,0.0321548442434,0.0510800725751,True,True,6
+scgpt,scGPT,cellcycle_S,5,310,0.66361099102,0.033897297583,0.0510800725751,True,True,7
+gears,GEARS,cellcycle_S,5,310,0.692308421455,0.0353631644123,0.0510800725751,True,True,8
+no_change,No change,cellcycle_S,5,310,1.08541520119,0.0554430872508,0.0510800725751,True,True,9
+scfoundation,scFoundation,cellcycle_S,5,310,2.40213746272,0.122701355931,0.0510800725751,True,True,10
+cpa,CPA,cellcycle_S,5,310,4.79618091381,0.244989269161,0.0510800725751,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,cholesterol_biosynthesis_srebp2,5,310,0.259278427678,0.0129639213839,0.05,True,True,1
+cpup_ridge,CPUP program ridge,cholesterol_biosynthesis_srebp2,5,310,0.263044702501,0.0131522351251,0.05,True,True,2
+additive_model,Addition,cholesterol_biosynthesis_srebp2,5,310,0.306226325715,0.0153113162857,0.05,True,True,3
+geneformer,Geneformer,cholesterol_biosynthesis_srebp2,5,310,0.408394720361,0.0204197360181,0.05,True,True,4
+uce,UCE,cholesterol_biosynthesis_srebp2,5,310,0.537765238228,0.0268882619114,0.05,True,True,5
+scbert,scBERT,cholesterol_biosynthesis_srebp2,5,310,0.537805455346,0.0268902727673,0.05,True,True,6
+scgpt,scGPT,cholesterol_biosynthesis_srebp2,5,310,0.547341881483,0.0273670940741,0.05,True,True,7
+gears,GEARS,cholesterol_biosynthesis_srebp2,5,310,0.633646318036,0.0316823159018,0.05,True,True,8
+no_change,No change,cholesterol_biosynthesis_srebp2,5,310,0.703623998069,0.0351811999034,0.05,True,True,9
+scfoundation,scFoundation,cholesterol_biosynthesis_srebp2,5,310,2.44052394445,0.122026197223,0.05,True,True,10
+cpa,CPA,cholesterol_biosynthesis_srebp2,5,310,4.56287718493,0.228143859247,0.05,True,True,11
+cpup_ridge,CPUP program ridge,chromosome_condensation_cohesion,5,310,0.390490383904,0.0195245191952,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,chromosome_condensation_cohesion,5,310,0.394624630744,0.0197312315372,0.05,True,True,2
+additive_model,Addition,chromosome_condensation_cohesion,5,310,0.438846411906,0.0219423205953,0.05,True,True,3
+geneformer,Geneformer,chromosome_condensation_cohesion,5,310,0.5342942042,0.02671471021,0.05,True,True,4
+scbert,scBERT,chromosome_condensation_cohesion,5,310,0.548281986854,0.0274140993427,0.05,True,True,5
+uce,UCE,chromosome_condensation_cohesion,5,310,0.548432112718,0.0274216056359,0.05,True,True,6
+scgpt,scGPT,chromosome_condensation_cohesion,5,310,0.575500327269,0.0287750163635,0.05,True,True,7
+gears,GEARS,chromosome_condensation_cohesion,5,310,0.65583206111,0.0327916030555,0.05,True,True,8
+no_change,No change,chromosome_condensation_cohesion,5,310,0.899824389724,0.0449912194862,0.05,True,True,9
+scfoundation,scFoundation,chromosome_condensation_cohesion,5,310,2.33606208808,0.116803104404,0.05,True,True,10
+cpa,CPA,chromosome_condensation_cohesion,5,310,5.22523169816,0.261261584908,0.05,True,True,11
+additive_model,Addition,cytosolic_ribosomal_proteins,5,310,0.647891544941,0.0358936380171,0.0554006890465,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,cytosolic_ribosomal_proteins,5,310,0.684381577681,0.0379152109743,0.0554006890465,True,True,2
+cpup_ridge,CPUP program ridge,cytosolic_ribosomal_proteins,5,310,0.699892575488,0.0387745309405,0.0554006890465,True,True,3
+geneformer,Geneformer,cytosolic_ribosomal_proteins,5,310,0.944346004194,0.0523174193307,0.0554006890465,True,True,4
+gears,GEARS,cytosolic_ribosomal_proteins,5,310,1.10937115026,0.0614599261325,0.0554006890465,True,True,5
+uce,UCE,cytosolic_ribosomal_proteins,5,310,1.16267352181,0.0644129142443,0.0554006890465,True,True,6
+scbert,scBERT,cytosolic_ribosomal_proteins,5,310,1.16290242856,0.0644255958358,0.0554006890465,True,True,7
+no_change,No change,cytosolic_ribosomal_proteins,5,310,1.20236278119,0.0666117265618,0.0554006890465,True,True,8
+scfoundation,scFoundation,cytosolic_ribosomal_proteins,5,310,1.23816170576,0.0685950116499,0.0554006890465,True,True,9
+scgpt,scGPT,cytosolic_ribosomal_proteins,5,310,2.09890727608,0.116280909339,0.0554006890465,True,True,10
+cpa,CPA,cytosolic_ribosomal_proteins,5,310,5.82495348093,0.322706436508,0.0554006890465,True,True,11
+cpup_ridge,CPUP program ridge,dna_replication_fork,5,310,0.382216813337,0.0191108406668,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,dna_replication_fork,5,310,0.393771695564,0.0196885847782,0.05,True,True,2
+additive_model,Addition,dna_replication_fork,5,310,0.458879964679,0.0229439982339,0.05,True,True,3
+geneformer,Geneformer,dna_replication_fork,5,310,0.555477878269,0.0277738939135,0.05,True,True,4
+scbert,scBERT,dna_replication_fork,5,310,0.571429876868,0.0285714938434,0.05,True,True,5
+uce,UCE,dna_replication_fork,5,310,0.571623240575,0.0285811620287,0.05,True,True,6
+scgpt,scGPT,dna_replication_fork,5,310,0.606836703795,0.0303418351897,0.05,True,True,7
+gears,GEARS,dna_replication_fork,5,310,0.637534090572,0.0318767045286,0.05,True,True,8
+no_change,No change,dna_replication_fork,5,310,1.06722376554,0.0533611882771,0.05,True,True,9
+scfoundation,scFoundation,dna_replication_fork,5,310,2.50013813561,0.125006906781,0.05,True,True,10
+cpa,CPA,dna_replication_fork,5,310,4.70584959944,0.235292479972,0.05,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,fatty_acid_lipogenesis_srebp1,5,310,0.283443034453,0.0141721517226,0.05,True,True,1
+cpup_ridge,CPUP program ridge,fatty_acid_lipogenesis_srebp1,5,310,0.292321508342,0.0146160754171,0.05,True,True,2
+additive_model,Addition,fatty_acid_lipogenesis_srebp1,5,310,0.327027679776,0.0163513839888,0.05,True,True,3
+geneformer,Geneformer,fatty_acid_lipogenesis_srebp1,5,310,0.438094614675,0.0219047307338,0.05,True,True,4
+no_change,No change,fatty_acid_lipogenesis_srebp1,5,310,0.545440431107,0.0272720215554,0.05,True,True,5
+uce,UCE,fatty_acid_lipogenesis_srebp1,5,310,0.546456052627,0.0273228026314,0.05,True,True,6
+scbert,scBERT,fatty_acid_lipogenesis_srebp1,5,310,0.546553364516,0.0273276682258,0.05,True,True,7
+scgpt,scGPT,fatty_acid_lipogenesis_srebp1,5,310,0.586652040602,0.0293326020301,0.05,True,True,8
+gears,GEARS,fatty_acid_lipogenesis_srebp1,5,310,0.695753696969,0.0347876848485,0.05,True,True,9
+scfoundation,scFoundation,fatty_acid_lipogenesis_srebp1,5,310,2.29461192945,0.114730596473,0.05,True,True,10
+cpa,CPA,fatty_acid_lipogenesis_srebp1,5,310,5.01304541486,0.250652270743,0.05,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,g1s_replication,5,310,0.515247470352,0.0301392693167,0.0584947448575,True,True,1
+cpup_ridge,CPUP program ridge,g1s_replication,5,310,0.528553699097,0.0309176137721,0.0584947448575,True,True,2
+additive_model,Addition,g1s_replication,5,310,0.561424487474,0.0328403821515,0.0584947448575,True,True,3
+geneformer,Geneformer,g1s_replication,5,310,0.7008034363,0.0409933182016,0.0584947448575,True,True,4
+scbert,scBERT,g1s_replication,5,310,0.706029304311,0.0412990040176,0.0584947448575,True,True,5
+uce,UCE,g1s_replication,5,310,0.706229903177,0.0413107379971,0.0584947448575,True,True,6
+scgpt,scGPT,g1s_replication,5,310,0.761648252376,0.0445524201939,0.0584947448575,True,True,7
+gears,GEARS,g1s_replication,5,310,0.77432467852,0.0452939245069,0.0584947448575,True,True,8
+no_change,No change,g1s_replication,5,310,1.10242077753,0.0644858221073,0.0584947448575,True,True,9
+scfoundation,scFoundation,g1s_replication,5,310,2.1952868496,0.128412744157,0.0584947448575,True,True,10
+cpa,CPA,g1s_replication,5,310,4.86897804419,0.284809628411,0.0584947448575,True,True,11
+cpup_ridge,CPUP program ridge,general_transcription_machinery,5,310,0.246369395489,0.0123184697745,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,general_transcription_machinery,5,310,0.263338878102,0.0131669439051,0.05,True,True,2
+additive_model,Addition,general_transcription_machinery,5,310,0.304783028271,0.0152391514135,0.05,True,True,3
+geneformer,Geneformer,general_transcription_machinery,5,310,0.403873475631,0.0201936737815,0.05,True,True,4
+gears,GEARS,general_transcription_machinery,5,310,0.428554792556,0.0214277396278,0.05,True,True,5
+scbert,scBERT,general_transcription_machinery,5,310,0.445124241213,0.0222562120607,0.05,True,True,6
+uce,UCE,general_transcription_machinery,5,310,0.445236171351,0.0222618085675,0.05,True,True,7
+scgpt,scGPT,general_transcription_machinery,5,310,0.450247435662,0.0225123717831,0.05,True,True,8
+no_change,No change,general_transcription_machinery,5,310,0.785739752561,0.0392869876281,0.05,True,True,9
+scfoundation,scFoundation,general_transcription_machinery,5,310,1.67141219818,0.0835706099092,0.05,True,True,10
+cpa,CPA,general_transcription_machinery,5,310,5.1154370568,0.25577185284,0.05,True,True,11
+cpup_ridge,CPUP program ridge,glycolytic_enzymes,5,310,0.361744647874,0.0491824141219,0.135958926859,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,glycolytic_enzymes,5,310,0.381334355115,0.0518458096958,0.135958926859,True,True,2
+additive_model,Addition,glycolytic_enzymes,5,310,0.423892284651,0.0576319401249,0.135958926859,True,True,3
+gears,GEARS,glycolytic_enzymes,5,310,0.583554969289,0.0793395073877,0.135958926859,True,True,4
+geneformer,Geneformer,glycolytic_enzymes,5,310,0.583764969496,0.0793680587904,0.135958926859,True,True,5
+scfoundation,scFoundation,glycolytic_enzymes,5,310,0.61513545217,0.0836331559499,0.135958926859,True,True,6
+scbert,scBERT,glycolytic_enzymes,5,310,0.662331170991,0.0900498352331,0.135958926859,True,True,7
+uce,UCE,glycolytic_enzymes,5,310,0.662431398845,0.0900634621046,0.135958926859,True,True,8
+scgpt,scGPT,glycolytic_enzymes,5,310,0.744923544185,0.101279005659,0.135958926859,True,True,9
+no_change,No change,glycolytic_enzymes,5,310,1.22157243519,0.166083677369,0.135958926859,True,True,10
+cpa,CPA,glycolytic_enzymes,5,310,1.94476934826,0.264408753577,0.135958926859,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,homologous_recombination_fanconi,5,310,0.188016070545,0.00940080352725,0.05,True,True,1
+cpup_ridge,CPUP program ridge,homologous_recombination_fanconi,5,310,0.189607015665,0.00948035078325,0.05,True,True,2
+additive_model,Addition,homologous_recombination_fanconi,5,310,0.205761400725,0.0102880700362,0.05,True,True,3
+scbert,scBERT,homologous_recombination_fanconi,5,310,0.239563172769,0.0119781586385,0.05,True,True,4
+uce,UCE,homologous_recombination_fanconi,5,310,0.239624982956,0.0119812491478,0.05,True,True,5
+scgpt,scGPT,homologous_recombination_fanconi,5,310,0.242258531665,0.0121129265833,0.05,True,True,6
+geneformer,Geneformer,homologous_recombination_fanconi,5,310,0.24918728324,0.012459364162,0.05,True,True,7
+no_change,No change,homologous_recombination_fanconi,5,310,0.370668241579,0.018533412079,0.05,True,True,8
+gears,GEARS,homologous_recombination_fanconi,5,310,0.453966911182,0.0226983455591,0.05,True,True,9
+scfoundation,scFoundation,homologous_recombination_fanconi,5,310,2.28320884021,0.114160442011,0.05,True,True,10
+cpa,CPA,homologous_recombination_fanconi,5,310,3.2438856239,0.162194281195,0.05,True,True,11
+cpup_ridge,CPUP program ridge,kinetochore_spindle_checkpoint,5,310,0.401211402157,0.0200605701079,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,kinetochore_spindle_checkpoint,5,310,0.423409791833,0.0211704895916,0.05,True,True,2
+additive_model,Addition,kinetochore_spindle_checkpoint,5,310,0.490211855777,0.0245105927889,0.05,True,True,3
+geneformer,Geneformer,kinetochore_spindle_checkpoint,5,310,0.600147412195,0.0300073706097,0.05,True,True,4
+scbert,scBERT,kinetochore_spindle_checkpoint,5,310,0.627364266953,0.0313682133476,0.05,True,True,5
+uce,UCE,kinetochore_spindle_checkpoint,5,310,0.627460803515,0.0313730401758,0.05,True,True,6
+scgpt,scGPT,kinetochore_spindle_checkpoint,5,310,0.64534557537,0.0322672787685,0.05,True,True,7
+gears,GEARS,kinetochore_spindle_checkpoint,5,310,0.703428981232,0.0351714490616,0.05,True,True,8
+no_change,No change,kinetochore_spindle_checkpoint,5,310,1.08593205997,0.0542966029985,0.05,True,True,9
+scfoundation,scFoundation,kinetochore_spindle_checkpoint,5,310,2.51735689251,0.125867844625,0.05,True,True,10
+cpa,CPA,kinetochore_spindle_checkpoint,5,310,4.82708295365,0.241354147683,0.05,True,True,11
+additive_model,Addition,lysosome_vatpase_tfeb,5,310,0.382593128547,0.0191296564273,0.05,True,True,1
+cpup_ridge,CPUP program ridge,lysosome_vatpase_tfeb,5,310,0.392507471089,0.0196253735545,0.05,True,True,2
+cpup_calibrated_sum,CPUP calibrated sum,lysosome_vatpase_tfeb,5,310,0.395090889178,0.0197545444589,0.05,True,True,3
+geneformer,Geneformer,lysosome_vatpase_tfeb,5,310,0.492121994669,0.0246060997334,0.05,True,True,4
+uce,UCE,lysosome_vatpase_tfeb,5,310,0.658552284683,0.0329276142341,0.05,True,True,5
+scbert,scBERT,lysosome_vatpase_tfeb,5,310,0.658623477187,0.0329311738593,0.05,True,True,6
+gears,GEARS,lysosome_vatpase_tfeb,5,310,0.67744188797,0.0338720943985,0.05,True,True,7
+scgpt,scGPT,lysosome_vatpase_tfeb,5,310,0.692643735807,0.0346321867903,0.05,True,True,8
+no_change,No change,lysosome_vatpase_tfeb,5,310,0.764720167218,0.0382360083609,0.05,True,True,9
+scfoundation,scFoundation,lysosome_vatpase_tfeb,5,310,1.74076719511,0.0870383597554,0.05,True,True,10
+cpa,CPA,lysosome_vatpase_tfeb,5,310,4.3163929331,0.215819646655,0.05,True,True,11
+cpup_ridge,CPUP program ridge,mcm_prereplication_complex,5,310,0.4566676961,0.022833384805,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,mcm_prereplication_complex,5,310,0.461176591976,0.0230588295988,0.05,True,True,2
+additive_model,Addition,mcm_prereplication_complex,5,310,0.480894871477,0.0240447435738,0.05,True,True,3
+scbert,scBERT,mcm_prereplication_complex,5,310,0.587249781018,0.0293624890509,0.05,True,True,4
+uce,UCE,mcm_prereplication_complex,5,310,0.587357301153,0.0293678650577,0.05,True,True,5
+geneformer,Geneformer,mcm_prereplication_complex,5,310,0.592801844471,0.0296400922235,0.05,True,True,6
+scgpt,scGPT,mcm_prereplication_complex,5,310,0.628753299992,0.0314376649996,0.05,True,True,7
+gears,GEARS,mcm_prereplication_complex,5,310,0.696441871556,0.0348220935778,0.05,True,True,8
+no_change,No change,mcm_prereplication_complex,5,310,0.873089842043,0.0436544921022,0.05,True,True,9
+scfoundation,scFoundation,mcm_prereplication_complex,5,310,2.59344611031,0.129672305516,0.05,True,True,10
+cpa,CPA,mcm_prereplication_complex,5,310,5.10404655898,0.255202327949,0.05,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,mitochondrial_biogenesis,5,310,0.294789310219,0.0147394655109,0.05,True,True,1
+cpup_ridge,CPUP program ridge,mitochondrial_biogenesis,5,310,0.298183373182,0.0149091686591,0.05,True,True,2
+additive_model,Addition,mitochondrial_biogenesis,5,310,0.355674749098,0.0177837374549,0.05,True,True,3
+scgpt,scGPT,mitochondrial_biogenesis,5,310,0.468593069918,0.0234296534959,0.05,True,True,4
+gears,GEARS,mitochondrial_biogenesis,5,310,0.476774228333,0.0238387114166,0.05,True,True,5
+geneformer,Geneformer,mitochondrial_biogenesis,5,310,0.478012837569,0.0239006418785,0.05,True,True,6
+scbert,scBERT,mitochondrial_biogenesis,5,310,0.481099440298,0.0240549720149,0.05,True,True,7
+uce,UCE,mitochondrial_biogenesis,5,310,0.481193365901,0.024059668295,0.05,True,True,8
+no_change,No change,mitochondrial_biogenesis,5,310,0.900352044708,0.0450176022354,0.05,True,True,9
+scfoundation,scFoundation,mitochondrial_biogenesis,5,310,2.02538218423,0.101269109212,0.05,True,True,10
+cpa,CPA,mitochondrial_biogenesis,5,310,4.13789769229,0.206894884615,0.05,True,True,11
+cpup_ridge,CPUP program ridge,mitochondrial_ribosome,5,310,0.348067758067,0.0271318727158,0.0779499740698,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,mitochondrial_ribosome,5,310,0.371618923289,0.0289676854342,0.0779499740698,True,True,2
+additive_model,Addition,mitochondrial_ribosome,5,310,0.425924684514,0.0332008181136,0.0779499740698,True,True,3
+gears,GEARS,mitochondrial_ribosome,5,310,0.569075895255,0.0443594512789,0.0779499740698,True,True,4
+geneformer,Geneformer,mitochondrial_ribosome,5,310,0.581277400033,0.0453105582599,0.0779499740698,True,True,5
+scbert,scBERT,mitochondrial_ribosome,5,310,0.660469798244,0.051483603647,0.0779499740698,True,True,6
+uce,UCE,mitochondrial_ribosome,5,310,0.660630096851,0.0514960989192,0.0779499740698,True,True,7
+scgpt,scGPT,mitochondrial_ribosome,5,310,0.693848296067,0.0540854566868,0.0779499740698,True,True,8
+scfoundation,scFoundation,mitochondrial_ribosome,5,310,0.739974147577,0.0576809656159,0.0779499740698,True,True,9
+no_change,No change,mitochondrial_ribosome,5,310,1.25868170205,0.0981142060365,0.0779499740698,True,True,10
+cpa,CPA,mitochondrial_ribosome,5,310,3.93584659987,0.306799140402,0.0779499740698,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,nrf2_antioxidant_targets,5,310,0.227714681634,0.0113857340817,0.05,True,True,1
+cpup_ridge,CPUP program ridge,nrf2_antioxidant_targets,5,310,0.22911871891,0.0114559359455,0.05,True,True,2
+additive_model,Addition,nrf2_antioxidant_targets,5,310,0.239516254064,0.0119758127032,0.05,True,True,3
+geneformer,Geneformer,nrf2_antioxidant_targets,5,310,0.33034225584,0.016517112792,0.05,True,True,4
+scbert,scBERT,nrf2_antioxidant_targets,5,310,0.366908857088,0.0183454428544,0.05,True,True,5
+uce,UCE,nrf2_antioxidant_targets,5,310,0.366973700392,0.0183486850196,0.05,True,True,6
+scgpt,scGPT,nrf2_antioxidant_targets,5,310,0.403101608007,0.0201550804003,0.05,True,True,7
+gears,GEARS,nrf2_antioxidant_targets,5,310,0.570485282038,0.0285242641019,0.05,True,True,8
+no_change,No change,nrf2_antioxidant_targets,5,310,0.588659112302,0.0294329556151,0.05,True,True,9
+scfoundation,scFoundation,nrf2_antioxidant_targets,5,310,2.40720255289,0.120360127645,0.05,True,True,10
+cpa,CPA,nrf2_antioxidant_targets,5,310,3.70657872894,0.185328936447,0.05,True,True,11
+cpup_ridge,CPUP program ridge,oxphos_complex_I,5,310,0.319887935852,0.021948119606,0.0686119016885,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,oxphos_complex_I,5,310,0.324935429425,0.0222944377388,0.0686119016885,True,True,2
+additive_model,Addition,oxphos_complex_I,5,310,0.43942274326,0.0301496300603,0.0686119016885,True,True,3
+geneformer,Geneformer,oxphos_complex_I,5,310,0.544351559861,0.0373489957092,0.0686119016885,True,True,4
+scbert,scBERT,oxphos_complex_I,5,310,0.690883319084,0.0474028183672,0.0686119016885,True,True,5
+uce,UCE,oxphos_complex_I,5,310,0.691137033787,0.0474202262155,0.0686119016885,True,True,6
+gears,GEARS,oxphos_complex_I,5,310,0.692282174938,0.0474987965275,0.0686119016885,True,True,7
+scgpt,scGPT,oxphos_complex_I,5,310,0.696102579861,0.0477609217745,0.0686119016885,True,True,8
+scfoundation,scFoundation,oxphos_complex_I,5,310,0.836342246579,0.0573830320002,0.0686119016885,True,True,9
+no_change,No change,oxphos_complex_I,5,310,1.04616565842,0.0717794153057,0.0686119016885,True,True,10
+cpa,CPA,oxphos_complex_I,5,310,3.74210761394,0.256753119716,0.0686119016885,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,oxphos_complex_III_IV_V,5,310,0.409942639993,0.0241047533599,0.0588003076731,True,True,1
+cpup_ridge,CPUP program ridge,oxphos_complex_III_IV_V,5,310,0.413364773079,0.0243059758383,0.0588003076731,True,True,2
+additive_model,Addition,oxphos_complex_III_IV_V,5,310,0.510058278307,0.0299915836956,0.0588003076731,True,True,3
+geneformer,Geneformer,oxphos_complex_III_IV_V,5,310,0.615292995152,0.036179417424,0.0588003076731,True,True,4
+scbert,scBERT,oxphos_complex_III_IV_V,5,310,0.820727929999,0.0482590547998,0.0588003076731,True,True,5
+uce,UCE,oxphos_complex_III_IV_V,5,310,0.820962710993,0.0482728599945,0.0588003076731,True,True,6
+scgpt,scGPT,oxphos_complex_III_IV_V,5,310,0.825761342709,0.0485550210158,0.0588003076731,True,True,7
+gears,GEARS,oxphos_complex_III_IV_V,5,310,0.92425827254,0.0543466707948,0.0588003076731,True,True,8
+no_change,No change,oxphos_complex_III_IV_V,5,310,1.00467259375,0.0590750576229,0.0588003076731,True,True,9
+scfoundation,scFoundation,oxphos_complex_III_IV_V,5,310,1.85156629349,0.108872667734,0.0588003076731,True,True,10
+cpa,CPA,oxphos_complex_III_IV_V,5,310,2.40319444806,0.141308572944,0.0588003076731,True,True,11
+additive_model,Addition,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+cpup_calibrated_sum,CPUP calibrated sum,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+cpup_ridge,CPUP program ridge,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+geneformer,Geneformer,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+no_change,No change,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+scbert,scBERT,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+uce,UCE,oxphos_complex_V,5,310,0,0,0.05,False,False,1
+gears,GEARS,oxphos_complex_V,5,310,2.20540643604e-40,1.10270321802e-41,0.05,False,False,8
+scfoundation,scFoundation,oxphos_complex_V,5,310,1.17523977859e-39,5.87619889294e-41,0.05,False,False,9
+cpa,CPA,oxphos_complex_V,5,310,0.0657194882551,0.00328597441276,0.05,False,False,10
+scgpt,scGPT,oxphos_complex_V,5,310,0.0681196442998,0.00340598221499,0.05,False,False,11
+cpup_calibrated_sum,CPUP calibrated sum,pentose_phosphate_nadph,5,310,0.43663017198,0.021831508599,0.05,True,True,1
+cpup_ridge,CPUP program ridge,pentose_phosphate_nadph,5,310,0.465319241023,0.0232659620512,0.05,True,True,2
+additive_model,Addition,pentose_phosphate_nadph,5,310,0.561119441544,0.0280559720772,0.05,True,True,3
+geneformer,Geneformer,pentose_phosphate_nadph,5,310,0.714973633414,0.0357486816707,0.05,True,True,4
+uce,UCE,pentose_phosphate_nadph,5,310,0.988916944352,0.0494458472176,0.05,True,True,5
+scbert,scBERT,pentose_phosphate_nadph,5,310,0.989085075516,0.0494542537758,0.05,True,True,6
+scgpt,scGPT,pentose_phosphate_nadph,5,310,1.0193083682,0.0509654184102,0.05,True,True,7
+no_change,No change,pentose_phosphate_nadph,5,310,1.04906952477,0.0524534762386,0.05,True,True,8
+gears,GEARS,pentose_phosphate_nadph,5,310,1.22650858528,0.0613254292638,0.05,True,True,9
+scfoundation,scFoundation,pentose_phosphate_nadph,5,310,2.07500313415,0.103750156707,0.05,True,True,10
+cpa,CPA,pentose_phosphate_nadph,5,310,5.12125985184,0.256062992592,0.05,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,proteasome_core,5,310,0.2782751709,0.0254526042861,0.0914655957404,True,True,1
+cpup_ridge,CPUP program ridge,proteasome_core,5,310,0.279129038344,0.0255307037806,0.0914655957404,True,True,2
+additive_model,Addition,proteasome_core,5,310,0.456747245136,0.0417766588791,0.0914655957404,True,True,3
+geneformer,Geneformer,proteasome_core,5,310,0.523018809162,0.0478382269634,0.0914655957404,True,True,4
+gears,GEARS,proteasome_core,5,310,0.613430833741,0.0561078166537,0.0914655957404,True,True,5
+scbert,scBERT,proteasome_core,5,310,0.649692407915,0.0594245031379,0.0914655957404,True,True,6
+uce,UCE,proteasome_core,5,310,0.649867138328,0.0594404849593,0.0914655957404,True,True,7
+scgpt,scGPT,proteasome_core,5,310,0.676992551479,0.0619215270328,0.0914655957404,True,True,8
+scfoundation,scFoundation,proteasome_core,5,310,0.684634894187,0.0626205384615,0.0914655957404,True,True,9
+no_change,No change,proteasome_core,5,310,1.15448229859,0.105595411212,0.0914655957404,True,True,10
+cpa,CPA,proteasome_core,5,310,3.43544989111,0.314225470927,0.0914655957404,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,purine_synthesis,5,310,0.476508699014,0.0238254349507,0.05,True,True,1
+cpup_ridge,CPUP program ridge,purine_synthesis,5,310,0.481674399804,0.0240837199902,0.05,True,True,2
+additive_model,Addition,purine_synthesis,5,310,0.512139273712,0.0256069636856,0.05,True,True,3
+geneformer,Geneformer,purine_synthesis,5,310,0.664852738336,0.0332426369168,0.05,True,True,4
+uce,UCE,purine_synthesis,5,310,0.740501062148,0.0370250531074,0.05,True,True,5
+scbert,scBERT,purine_synthesis,5,310,0.740577927085,0.0370288963542,0.05,True,True,6
+gears,GEARS,purine_synthesis,5,310,0.74880839781,0.0374404198905,0.05,True,True,7
+scgpt,scGPT,purine_synthesis,5,310,0.777063291692,0.0388531645846,0.05,True,True,8
+no_change,No change,purine_synthesis,5,310,1.35039581894,0.0675197909468,0.05,True,True,9
+scfoundation,scFoundation,purine_synthesis,5,310,2.12808813121,0.106404406561,0.05,True,True,10
+cpa,CPA,purine_synthesis,5,310,4.80306022797,0.240153011399,0.05,True,True,11
+cpup_ridge,CPUP program ridge,pyrimidine_dntp_synthesis,5,310,0.426660605978,0.0343334100078,0.0804700727622,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,pyrimidine_dntp_synthesis,5,310,0.450247720681,0.0362314668442,0.0804700727622,True,True,2
+additive_model,Addition,pyrimidine_dntp_synthesis,5,310,0.506371681136,0.0407477660257,0.0804700727622,True,True,3
+gears,GEARS,pyrimidine_dntp_synthesis,5,310,0.580809589605,0.0467377899365,0.0804700727622,True,True,4
+geneformer,Geneformer,pyrimidine_dntp_synthesis,5,310,0.617096355534,0.0496577886311,0.0804700727622,True,True,5
+scbert,scBERT,pyrimidine_dntp_synthesis,5,310,0.644435527801,0.0518577738127,0.0804700727622,True,True,6
+uce,UCE,pyrimidine_dntp_synthesis,5,310,0.644510277462,0.0518637889234,0.0804700727622,True,True,7
+scgpt,scGPT,pyrimidine_dntp_synthesis,5,310,0.674888637079,0.0543083377321,0.0804700727622,True,True,8
+scfoundation,scFoundation,pyrimidine_dntp_synthesis,5,310,1.08446273891,0.0872667955082,0.0804700727622,True,True,9
+no_change,No change,pyrimidine_dntp_synthesis,5,310,1.16788969831,0.0939801690014,0.0804700727622,True,True,10
+cpa,CPA,pyrimidine_dntp_synthesis,5,310,3.54195818849,0.285021633148,0.0804700727622,True,True,11
+cpup_ridge,CPUP program ridge,ribosome_biogenesis_nucleolar,5,310,0.422543033216,0.0324035911575,0.0766870794458,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,ribosome_biogenesis_nucleolar,5,310,0.427304085922,0.0327687023846,0.0766870794458,True,True,2
+additive_model,Addition,ribosome_biogenesis_nucleolar,5,310,0.460390460228,0.0353059997996,0.0766870794458,True,True,3
+gears,GEARS,ribosome_biogenesis_nucleolar,5,310,0.619111455567,0.0474778493789,0.0766870794458,True,True,4
+geneformer,Geneformer,ribosome_biogenesis_nucleolar,5,310,0.646703418699,0.0495937964477,0.0766870794458,True,True,5
+scbert,scBERT,ribosome_biogenesis_nucleolar,5,310,0.696646816351,0.0534238097512,0.0766870794458,True,True,6
+uce,UCE,ribosome_biogenesis_nucleolar,5,310,0.696726868294,0.0534299487009,0.0766870794458,True,True,7
+scgpt,scGPT,ribosome_biogenesis_nucleolar,5,310,0.741443072795,0.056859103828,0.0766870794458,True,True,8
+no_change,No change,ribosome_biogenesis_nucleolar,5,310,1.32403306821,0.101536229091,0.0766870794458,True,True,9
+scfoundation,scFoundation,ribosome_biogenesis_nucleolar,5,310,1.33927369318,0.102704988109,0.0766870794458,True,True,10
+cpa,CPA,ribosome_biogenesis_nucleolar,5,310,3.60286265002,0.276293014274,0.0766870794458,True,True,11
+cpup_ridge,CPUP program ridge,serine_glycine_one_carbon,5,310,0.430094318989,0.0215047159494,0.05,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,serine_glycine_one_carbon,5,310,0.446670489095,0.0223335244547,0.05,True,True,2
+additive_model,Addition,serine_glycine_one_carbon,5,310,0.484628307903,0.0242314153952,0.05,True,True,3
+geneformer,Geneformer,serine_glycine_one_carbon,5,310,0.638739663912,0.0319369831956,0.05,True,True,4
+uce,UCE,serine_glycine_one_carbon,5,310,0.734718457405,0.0367359228703,0.05,True,True,5
+scbert,scBERT,serine_glycine_one_carbon,5,310,0.734782160905,0.0367391080452,0.05,True,True,6
+gears,GEARS,serine_glycine_one_carbon,5,310,0.77393408427,0.0386967042135,0.05,True,True,7
+scgpt,scGPT,serine_glycine_one_carbon,5,310,0.808185530031,0.0404092765016,0.05,True,True,8
+no_change,No change,serine_glycine_one_carbon,5,310,1.27093172725,0.0635465863623,0.05,True,True,9
+scfoundation,scFoundation,serine_glycine_one_carbon,5,310,2.18953855994,0.109476927997,0.05,True,True,10
+cpa,CPA,serine_glycine_one_carbon,5,310,5.33499586841,0.266749793421,0.05,True,True,11
+cpup_ridge,CPUP program ridge,spliceosome_core,5,310,0.385537034963,0.0307222176182,0.0796868130222,True,True,1
+cpup_calibrated_sum,CPUP calibrated sum,spliceosome_core,5,310,0.412435703559,0.0328656867932,0.0796868130222,True,True,2
+additive_model,Addition,spliceosome_core,5,310,0.46144679434,0.0367712244203,0.0796868130222,True,True,3
+scfoundation,scFoundation,spliceosome_core,5,310,0.574497840577,0.0457799020038,0.0796868130222,True,True,4
+gears,GEARS,spliceosome_core,5,310,0.576154063969,0.0459118811675,0.0796868130222,True,True,5
+geneformer,Geneformer,spliceosome_core,5,310,0.596839034751,0.0475602005666,0.0796868130222,True,True,6
+scbert,scBERT,spliceosome_core,5,310,0.638750172782,0.0508999655864,0.0796868130222,True,True,7
+uce,UCE,spliceosome_core,5,310,0.638886595092,0.0509108366455,0.0796868130222,True,True,8
+scgpt,scGPT,spliceosome_core,5,310,0.71211023595,0.0567457952233,0.0796868130222,True,True,9
+no_change,No change,spliceosome_core,5,310,1.23839499842,0.0986837506868,0.0796868130222,True,True,10
+cpa,CPA,spliceosome_core,5,310,3.23553388344,0.257829383597,0.0796868130222,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,tca_cycle,5,310,0.251347075775,0.0125673537887,0.05,True,True,1
+cpup_ridge,CPUP program ridge,tca_cycle,5,310,0.256264690488,0.0128132345244,0.05,True,True,2
+additive_model,Addition,tca_cycle,5,310,0.305973395618,0.0152986697809,0.05,True,True,3
+geneformer,Geneformer,tca_cycle,5,310,0.427124292085,0.0213562146042,0.05,True,True,4
+scbert,scBERT,tca_cycle,5,310,0.483239968504,0.0241619984252,0.05,True,True,5
+uce,UCE,tca_cycle,5,310,0.483302624122,0.0241651312061,0.05,True,True,6
+scgpt,scGPT,tca_cycle,5,310,0.509061939126,0.0254530969563,0.05,True,True,7
+gears,GEARS,tca_cycle,5,310,0.564908565526,0.0282454282763,0.05,True,True,8
+no_change,No change,tca_cycle,5,310,0.830248459793,0.0415124229897,0.05,True,True,9
+scfoundation,scFoundation,tca_cycle,5,310,1.9594842415,0.0979742120748,0.05,True,True,10
+cpa,CPA,tca_cycle,5,310,5.12947569058,0.256473784529,0.05,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,translation_initiation_elongation,5,310,0.433175900039,0.0238384300321,0.0550317550674,True,True,1
+cpup_ridge,CPUP program ridge,translation_initiation_elongation,5,310,0.440185437204,0.0242241771644,0.0550317550674,True,True,2
+additive_model,Addition,translation_initiation_elongation,5,310,0.475571070903,0.0261715106911,0.0550317550674,True,True,3
+gears,GEARS,translation_initiation_elongation,5,310,0.681500041602,0.0375041433679,0.0550317550674,True,True,4
+geneformer,Geneformer,translation_initiation_elongation,5,310,0.692165692516,0.0380910928566,0.0550317550674,True,True,5
+uce,UCE,translation_initiation_elongation,5,310,0.781693533942,0.0430179670977,0.0550317550674,True,True,6
+scbert,scBERT,translation_initiation_elongation,5,310,0.78186936203,0.0430276432259,0.0550317550674,True,True,7
+scfoundation,scFoundation,translation_initiation_elongation,5,310,0.837445585097,0.0460861003213,0.0550317550674,True,True,8
+scgpt,scGPT,translation_initiation_elongation,5,310,0.893719258135,0.0491829393127,0.0550317550674,True,True,9
+no_change,No change,translation_initiation_elongation,5,310,1.35203623666,0.0744049270182,0.0550317550674,True,True,10
+cpa,CPA,translation_initiation_elongation,5,310,4.72675904352,0.260121845945,0.0550317550674,True,True,11
+cpup_calibrated_sum,CPUP calibrated sum,unfolded_protein_response,5,310,0.332991002676,0.0166495501338,0.05,True,True,1
+cpup_ridge,CPUP program ridge,unfolded_protein_response,5,310,0.337029527704,0.0168514763852,0.05,True,True,2
+additive_model,Addition,unfolded_protein_response,5,310,0.354902624738,0.0177451312369,0.05,True,True,3
+geneformer,Geneformer,unfolded_protein_response,5,310,0.554436669057,0.0277218334528,0.05,True,True,4
+gears,GEARS,unfolded_protein_response,5,310,0.651523290241,0.0325761645121,0.05,True,True,5
+scbert,scBERT,unfolded_protein_response,5,310,0.691530442818,0.0345765221409,0.05,True,True,6
+uce,UCE,unfolded_protein_response,5,310,0.691579267542,0.0345789633771,0.05,True,True,7
+scgpt,scGPT,unfolded_protein_response,5,310,0.702829506335,0.0351414753168,0.05,True,True,8
+no_change,No change,unfolded_protein_response,5,310,0.799329944318,0.0399664972159,0.05,True,True,9
+scfoundation,scFoundation,unfolded_protein_response,5,310,1.53935244629,0.0769676223143,0.05,True,True,10
+cpa,CPA,unfolded_protein_response,5,310,5.00294190753,0.250147095377,0.05,True,True,11

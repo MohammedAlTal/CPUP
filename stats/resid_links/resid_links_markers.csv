@@ -1,0 +1,629 @@
+symbol,stratum,program
+ABRACL,6,
+ACTB,15,
+ACTG1,15,
+ACTN4,0,
+AK2,6,
+ALYREF,3,
+ANAPC11,8,
+ANAPC16,1,
+ANAPC5,0,
+ANP32A,5,
+ANP32B,15,
+ANP32E,3,
+AP2M1,0,
+AP2S1,10,
+APRT,10,
+ARF1,9,
+ARPC1B,11,
+ARPC2,11,
+ARPC3,10,
+ARPC5,7,
+ATOX1,10,
+ATP6V0B,10,
+ATP6V0E1,7,
+ATP6V1F,5,
+ATP6V1G1,9,
+AUP1,1,
+AURKAIP1,11,
+B2M,15,
+BANF1,4,
+BLOC1S1,0,
+BOLA3,2,
+BRD4,0,
+BRK1,9,
+BSG,11,
+BTF3,12,
+BZW1,0,
+C11orf58,4,
+C12orf57,3,
+C19orf53,4,
+C1QBP,7,
+C1orf43,5,
+C4orf3,0,
+C4orf48,11,
+CACYBP,11,
+CALM1,7,
+CALM2,10,
+CALM3,6,
+CALR,11,
+CANX,6,
+CAP1,11,
+CAPNS1,0,
+CAPZA1,4,
+CBX3,7,
+CCDC85B,3,
+CCNI,9,
+CCT2,7,
+CCT3,10,
+CCT4,5,
+CCT5,6,
+CCT6A,5,
+CCT7,2,
+CCT8,10,
+CD63,15,
+CD99,3,
+CDC42,1,
+CENPF,7,
+CENPW,3,
+CFL1,15,
+CHCHD2,14,
+CKS2,2,
+CLIC1,15,
+CLTA,4,
+CNBP,5,
+CNOT7,0,
+COMMD6,11,
+COMT,11,
+COX17,6,
+COX20,2,
+COX4I1,12,Complexes III/IV
+COX5A,14,Complexes III/IV
+COX5B,13,Complexes III/IV
+COX6A1,9,Complexes III/IV
+COX6B1,12,Complexes III/IV
+COX6C,12,Complexes III/IV
+COX7A2,13,Complexes III/IV
+COX7A2L,1,
+COX7B,10,Complexes III/IV
+COX7C,12,Complexes III/IV
+COX8A,14,Complexes III/IV
+CSDE1,4,
+CSNK1A1,0,
+CSNK2B,6,
+CST3,11,
+CSTB,11,
+CUTA,9,
+CYBA,11,
+CYC1,6,Complexes III/IV
+CYCS,11,
+DBI,11,
+DCXR,1,
+DDX17,5,
+DDX21,7,
+DDX46,6,Spliceosome
+DDX5,4,
+DEK,7,
+DHFR,2,
+DNAJA1,5,Chaperones
+DNAJC1,2,
+DNAJC7,1,
+DNAJC8,1,
+DNMT1,2,
+DNPH1,6,
+DSTN,2,
+DTYMK,3,
+DUT,11,
+DYNLL1,10,
+EDF1,8,
+EEF1A1,14,Translation factors
+EEF1B2,15,Translation factors
+EEF1D,10,Translation factors
+EEF2,15,Translation factors
+EI24,10,
+EID1,5,
+EIF1,15,
+EIF1AX,11,Translation factors
+EIF2S2,10,Translation factors
+EIF2S3,1,Translation factors
+EIF3A,4,Translation factors
+EIF3E,10,Translation factors
+EIF3F,6,Translation factors
+EIF3G,0,Translation factors
+EIF3H,9,Translation factors
+EIF3I,5,Translation factors
+EIF3K,10,Translation factors
+EIF3L,6,Translation factors
+EIF3M,0,Translation factors
+EIF4B,1,
+EIF4EBP1,3,
+EIF4G1,1,Translation factors
+EIF4G2,6,
+EIF4H,0,Translation factors
+EIF5,5,Translation factors
+EIF5B,11,Translation factors
+EMP3,3,
+ENO1,15,Glycolysis
+ENSA,4,
+ENY2,9,
+ERGIC3,0,
+ERH,10,
+ERP29,11,
+ESD,0,
+ETFB,1,
+FAU,12,
+FDPS,2,
+FKBP8,4,
+FTH1,15,
+FTL,15,
+FUS,9,
+GADD45GIP1,10,
+GAPDH,14,Glycolysis
+GHITM,1,
+GLO1,6,
+GLRX5,1,
+GNAS,10,
+GNG5,9,
+GPSM3,3,
+GPX4,13,
+GSTO1,2,
+GSTP1,14,
+GTF2I,0,
+GTF3A,7,
+GTF3C6,7,
+GTSF1,6,
+GUK1,11,
+HDDC2,6,
+HDGF,6,
+HEBP2,3,
+HIGD2A,4,
+HINT1,15,
+HMGA1,11,
+HMGB1,15,
+HMGB2,11,
+HMGN1,14,
+HMGN2,15,
+HMGN3,9,
+HNRNPA1,15,
+HNRNPA2B1,15,
+HNRNPA3,11,
+HNRNPAB,7,
+HNRNPC,9,
+HNRNPD,11,
+HNRNPDL,7,
+HNRNPF,0,
+HNRNPH1,1,
+HNRNPK,9,
+HNRNPM,10,
+HNRNPR,0,
+HNRNPU,10,
+HSBP1,4,
+HSP90AA1,15,Chaperones
+HSP90AB1,15,Chaperones
+HSP90B1,11,
+HSPA8,11,Chaperones
+HSPA9,2,
+HSPB1,11,Chaperones
+HSPB11,2,
+HSPD1,11,Chaperones
+HSPE1,15,Chaperones
+ILF2,1,
+ILF3,0,
+JTB,10,
+KHDRBS1,5,
+KIF5B,1,
+KPNB1,6,
+KRT10,7,
+KTN1,4,
+LAMTOR1,1,
+LAMTOR2,6,
+LAMTOR4,5,
+LAMTOR5,5,
+LAPTM5,3,
+LCP1,7,
+LDHA,11,Glycolysis
+LDHB,11,
+LMAN2,1,
+LSM2,6,Spliceosome
+LSM3,10,Spliceosome
+LSM5,10,Spliceosome
+LUC7L3,0,
+MAGOH,1,
+MAZ,2,
+MDH2,10,
+MEF2C,3,
+MGST2,1,
+MORF4L1,4,
+MPG,0,
+MRFAP1,4,
+MRPL18,6,
+MRPL20,6,
+MRPL3,1,
+MRPL33,5,
+MRPL37,7,
+MRPL41,10,
+MRPL52,6,
+MRPL57,1,
+MRPS18C,1,
+MRPS21,4,
+MRPS34,7,
+MT-ATP6,14,
+MT-CO1,13,
+MT-CO2,13,
+MT-CO3,14,
+MT-CYB,14,
+MT-ND1,13,
+MT-ND2,14,
+MT-ND3,13,
+MT-ND4,13,
+MT-ND4L,7,
+MT-ND5,13,
+MTDH,9,
+MTPN,0,
+MYBL2,3,
+MYDGF,0,
+MYL12A,11,
+MYL12B,6,
+MYL6,15,
+MZT2A,7,
+MZT2B,10,
+NACA,12,
+NAP1L1,14,
+NASP,7,
+NDUFA1,9,Complex I
+NDUFA11,4,Complex I
+NDUFA12,2,Complex I
+NDUFA2,4,Complex I
+NDUFA3,4,Complex I
+NDUFA4,13,
+NDUFA6,2,Complex I
+NDUFAB1,9,
+NDUFAF3,1,
+NDUFB1,9,Complex I
+NDUFB10,10,Complex I
+NDUFB11,8,Complex I
+NDUFB2,10,Complex I
+NDUFB3,6,Complex I
+NDUFB4,9,Complex I
+NDUFB5,0,Complex I
+NDUFB7,8,Complex I
+NDUFB8,1,Complex I
+NDUFB9,10,Complex I
+NDUFC1,10,Complex I
+NDUFC2,10,Complex I
+NDUFS3,1,Complex I
+NDUFS5,14,Complex I
+NDUFS6,10,Complex I
+NDUFS7,5,Complex I
+NDUFS8,6,Complex I
+NDUFV2,4,Complex I
+NEDD8,8,
+NENF,6,
+NHP2,7,
+NME1,11,
+NME4,11,
+NONO,1,
+NOP10,9,
+NPM1,15,
+NSA2,4,
+NUCKS1,15,
+NUDC,2,
+OAZ1,14,
+ODC1,3,
+OST4,10,
+OSTC,0,
+PA2G4,11,
+PABPC1,14,
+PABPC4,7,
+PAIP2,0,
+PAK2,0,
+PAPOLA,0,
+PARK7,10,
+PARP1,9,
+PCBP1,4,
+PCBP2,8,
+PDCD5,6,
+PDIA6,6,
+PEBP1,11,
+PFDN2,6,
+PFDN5,10,
+PFN1,14,
+PGAM1,10,
+PGK1,6,Glycolysis
+PGP,1,
+PHPT1,7,
+PKM,7,Glycolysis
+PNISR,5,
+PNN,1,
+POLD2,2,
+POLE4,0,
+POLR2I,1,
+POLR2J,0,
+POLR2L,10,
+POMP,10,
+PPA1,11,
+PPDPF,6,
+PPIA,14,
+PPIB,6,
+PPIG,0,
+PPIH,7,
+PPM1G,6,
+PPP1CA,6,
+PPP1CC,0,
+PPP1R14B,11,
+PRDX1,15,
+PRDX2,7,
+PRDX4,2,
+PRDX5,6,
+PRDX6,9,
+PRELID1,11,
+PRKDC,6,
+PRPF38B,0,
+PRPF40A,5,
+PRR13,10,
+PRRC2C,9,
+PSMA1,0,Proteasome
+PSMA4,11,Proteasome
+PSMA5,1,Proteasome
+PSMA7,15,Proteasome
+PSMB1,10,Proteasome
+PSMB2,5,Proteasome
+PSMB3,11,Proteasome
+PSMB4,0,Proteasome
+PSMB5,5,Proteasome
+PSMC3,3,Proteasome
+PSMD4,0,Proteasome
+PSMD7,1,Proteasome
+PSMD8,6,Proteasome
+PTBP1,1,
+PTGES3,10,
+PTMA,15,
+PTTG1,3,
+PYCARD,7,
+QPRT,2,
+RABL6,0,
+RAC1,9,
+RAD23A,2,
+RAN,15,
+RANBP1,15,
+RBM25,0,
+RBM39,5,
+RBM8A,5,
+RBMX,6,
+RBX1,8,
+RGS10,3,
+RHEB,5,
+RHOA,8,
+RNASEH2C,1,
+RNF7,0,
+RNPS1,1,
+ROMO1,4,
+RPL10,13,Ribosomal proteins
+RPL10A,14,Ribosomal proteins
+RPL11,12,Ribosomal proteins
+RPL12,15,Ribosomal proteins
+RPL13,12,Ribosomal proteins
+RPL13A,13,Ribosomal proteins
+RPL14,14,Ribosomal proteins
+RPL15,12,Ribosomal proteins
+RPL18,12,Ribosomal proteins
+RPL18A,12,Ribosomal proteins
+RPL19,12,Ribosomal proteins
+RPL21,13,Ribosomal proteins
+RPL22,12,Ribosomal proteins
+RPL23,13,Ribosomal proteins
+RPL23A,13,Ribosomal proteins
+RPL24,12,Ribosomal proteins
+RPL26,14,Ribosomal proteins
+RPL27,13,Ribosomal proteins
+RPL27A,12,Ribosomal proteins
+RPL28,13,Ribosomal proteins
+RPL29,12,Ribosomal proteins
+RPL3,15,Ribosomal proteins
+RPL30,12,Ribosomal proteins
+RPL31,13,Ribosomal proteins
+RPL32,13,Ribosomal proteins
+RPL34,13,Ribosomal proteins
+RPL35,13,Ribosomal proteins
+RPL35A,12,Ribosomal proteins
+RPL36,12,Ribosomal proteins
+RPL36A,10,Ribosomal proteins
+RPL36AL,8,
+RPL37,12,Ribosomal proteins
+RPL37A,13,Ribosomal proteins
+RPL38,12,Ribosomal proteins
+RPL39,12,Ribosomal proteins
+RPL4,12,Ribosomal proteins
+RPL41,12,Ribosomal proteins
+RPL5,13,Ribosomal proteins
+RPL7,14,Ribosomal proteins
+RPL7A,13,Ribosomal proteins
+RPL7L1,0,
+RPL8,12,Ribosomal proteins
+RPL9,12,Ribosomal proteins
+RPLP0,15,Ribosomal proteins
+RPLP1,13,Ribosomal proteins
+RPLP2,12,Ribosomal proteins
+RPN2,0,
+RPS10,12,Ribosomal proteins
+RPS11,12,Ribosomal proteins
+RPS12,14,Ribosomal proteins
+RPS13,12,Ribosomal proteins
+RPS14,12,Ribosomal proteins
+RPS15,12,Ribosomal proteins
+RPS15A,12,Ribosomal proteins
+RPS16,13,Ribosomal proteins
+RPS17,9,Ribosomal proteins
+RPS18,14,Ribosomal proteins
+RPS19,12,Ribosomal proteins
+RPS2,15,Ribosomal proteins
+RPS20,12,Ribosomal proteins
+RPS21,14,Ribosomal proteins
+RPS23,13,Ribosomal proteins
+RPS24,12,Ribosomal proteins
+RPS25,12,Ribosomal proteins
+RPS26,15,Ribosomal proteins
+RPS27,12,Ribosomal proteins
+RPS27A,12,Ribosomal proteins
+RPS27L,2,
+RPS28,12,Ribosomal proteins
+RPS29,13,Ribosomal proteins
+RPS3,14,Ribosomal proteins
+RPS3A,12,Ribosomal proteins
+RPS4X,14,Ribosomal proteins
+RPS5,13,Ribosomal proteins
+RPS6,15,Ribosomal proteins
+RPS7,12,Ribosomal proteins
+RPS8,13,Ribosomal proteins
+RPS9,14,Ribosomal proteins
+RPSA,15,Ribosomal proteins
+RSL1D1,2,
+RSL24D1,0,
+RTN4,7,
+RWDD1,2,
+S100A11,11,
+SAP18,4,
+SCAF11,5,
+SDF2L1,7,
+SDHC,1,
+SEC11A,5,
+SEC61B,9,
+SEC61G,10,
+SEC62,0,
+SERBP1,15,
+SERF2,13,
+SERP1,10,
+SF1,0,
+SF3B2,1,Spliceosome
+SF3B5,5,Spliceosome
+SF3B6,8,
+SFPQ,9,
+SH3BGRL3,7,
+SIVA1,7,
+SKP1,9,
+SLC25A1,2,
+SLC25A3,8,
+SLC25A5,10,
+SLC25A6,9,
+SLIRP,11,
+SMC4,6,
+SMYD3,3,
+SNF8,1,
+SNRNP25,3,
+SNRPA1,3,Spliceosome
+SNRPB,11,Spliceosome
+SNRPC,11,Spliceosome
+SNRPD1,11,Spliceosome
+SNRPD2,10,Spliceosome
+SNRPE,15,Spliceosome
+SNRPF,11,Spliceosome
+SNRPG,15,Spliceosome
+SNU13,10,
+SNX3,9,
+SOD1,10,
+SON,10,
+SPCS1,4,
+SPCS2,1,
+SRM,7,
+SRP14,12,
+SRP72,1,
+SRP9,9,
+SRRM1,9,
+SRRM2,4,
+SRSF10,0,
+SRSF11,5,
+SRSF2,10,
+SRSF3,11,
+SRSF5,0,
+SRSF7,11,
+SRSF9,10,
+SSB,6,
+SSBP1,5,
+SSR2,4,
+SSR3,1,
+SSR4,5,
+SSU72,5,
+ST13,8,
+STMN1,15,
+STOML2,6,
+STUB1,0,
+SUB1,13,
+SUMO1,4,
+SUMO2,12,
+SUMO3,6,
+SYNCRIP,6,
+TAGLN2,11,
+TALDO1,7,
+TBCA,8,
+TCEA1,0,
+TCP1,7,
+THOC2,0,
+THOC7,0,
+THRAP3,0,
+TIMM13,10,
+TIMM8B,5,
+TKT,3,
+TMA7,12,
+TMBIM6,5,
+TMCO1,5,
+TMED9,1,
+TMEM160,2,
+TMEM167A,0,
+TMEM258,9,
+TMEM50A,0,
+TMSB10,15,
+TNNT1,3,
+TOMM20,8,
+TOMM22,6,
+TOMM7,13,
+TPI1,10,Glycolysis
+TPM3,10,
+TPR,5,
+TPT1,14,
+TRA2B,1,
+TRMT112,5,
+TUBA1B,15,
+TUBA1C,1,
+TUBB,11,
+TUBB4B,7,
+TUFM,2,
+TXN,15,
+TXNDC17,1,
+TXNL4A,5,
+TYMS,3,
+U2SURP,4,
+UBA52,12,
+UBB,14,
+UBE2D2,1,
+UBE2D3,4,
+UBE2I,6,
+UBE2L3,9,
+UBE2M,1,
+UBE2S,11,
+UBE2V2,0,
+UBL5,13,
+UFC1,5,
+UQCC2,7,
+UQCR10,8,Complexes III/IV
+UQCR11,8,Complexes III/IV
+UQCRB,12,Complexes III/IV
+UQCRC1,0,Complexes III/IV
+UQCRFS1,5,Complexes III/IV
+UQCRH,12,Complexes III/IV
+UQCRQ,14,Complexes III/IV
+VAMP8,11,
+VAPA,0,
+VDAC1,7,
+VDAC2,5,
+VDAC3,0,
+VIM,3,
+WASF2,0,
+XRCC5,5,
+YBX1,14,
+YWHAB,8,
+YWHAE,4,
+YWHAQ,1,
+YWHAZ,8,
+ZC3H15,7,
+ZNF207,5,
+ZNF706,5,

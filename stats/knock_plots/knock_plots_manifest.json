@@ -1,0 +1,41 @@
+{
+  "input_sha256": {
+    "results/replication_controls/control-scores.csv": "1ec8773a6b9552db426595fb23f083acc3364771b20cbeaad0f6df28d2e024c2",
+    "results/development_addition/development-addition.csv": "1f4f41cdcd15d746361c93d162f12c20a14b3199e9db72839ebcbaf3c0f03d55",
+    "results/development_addition/development-marker-effects.csv": "7c9d68e57e1eb7c5aec56116ca0d4829e6cc263831df14685d2190c6310fb603",
+    "results/v1_freeze/development-predictions.csv": "d1d1f951decf9fb7b15b3c2272cc085897feaa2b17048c3879f04553ab67c47f",
+    "results/v1_test/model-metrics.csv": "b72d45c1a1bf4a398692e73a1eeb5c2df6479123bf47107653f9bd339e8eb79f",
+    "results/graph_guided/contrasts.csv": "2ed4ce66a5c3fc8ed6c083d46da6cef39cafaec2ce8d8308680e72280776ccac",
+    "results/graph_guided/relationships.csv": "4347af83b20cbe8227bfed847bcbe0c1207c0661eff8ab5dd03910967bf2cabe",
+    "results/wessels_replication/ensemble.csv": "7a2818802e0bea8ac6fe77791e7bb371d243ae0c781cf3b890ad463a2cfaabfd",
+    "results/wessels_replication/contrasts.csv": "c741ffd80a347177422698a10a289be11446c2fbecd1412142027445755d90f7",
+    "results/wessels_replication/relationships.csv": "71cf6e2143a981b69ad33db07d8ea5c626afac4fcd62b357c0735c9efd4e2635",
+    "results/sherlock_comparison/scores.csv": "e9c19064645e9a760370c2984c4f1a32de0e41f3f562dbdeaea576f6a4042524",
+    "results/sherlock_comparison/reported-runs.csv": "19fa72f95323283aa652b04c4930555d9006f36bbd954b16a79226a26c78f13f",
+    "results/sherlock_comparison/pair-diagnostics.csv": "54e10cbac9e0a3f9189b90eb0755a05cea191a9fd503be8d79624ad581ab5cd8",
+    "results/published_benchmark/ranking.csv": "eb8463e2861d6cc88e1f7e6e4378c3bca84a9e8a885c56bf26e2c7cd77b124d9",
+    "results/published_benchmark/diagnostics.csv": "cdf7f87d257c5df7e822509b2daddb66ea3f78f3ec1a2a6c10b68e57e76bd8e4",
+    "results/published_benchmark/split-ranking.csv": "cb33cff9615b8806ade2fc95683650428220d9dd80a52668877a3511df569a8d",
+    "results/published_benchmark/contrasts.csv": "2c7cf4c7b0af690fe7b7082c57234df24373a992b2187adbb22a185e09e8ba6d",
+    "results/published_benchmark/interaction-curves.csv": "bc55e2ff4850d8e9b46bc54905c98bbc7849fbe31b5fe2f9a19a85c6ac05dfd4"
+  },
+  "output_sha256": {
+    "calibration.png": "b28f6df4652764aeecd70ccdf6284940c29a62500730a784fdef3175a2066723",
+    "calibration.svg": "6a6ba6ddc22375c85fb75068179f9dd6a1ec41ea69780e27e7a6ecb5395ff391",
+    "index.html": "4291614f9456672882955f605fa61f28bfb8ce9dd81064a311572d3e329674ac",
+    "norman-network.png": "230f9824ae57e719d9f911da896163e6ca1d362aaee6b7cc3c04bdef155af26d",
+    "norman-network.svg": "6348596b96e8faa2e7b47bd91e5ddd2ff5ae61fb8cbd7420b9b1cad0e729db45",
+    "relationships.png": "54db383c14c1557a736da1a9622d7238115b3d3f45c41fd6015d50828916b769",
+    "relationships.svg": "c04a8899566ba26e880bde09577479306abb86bf3e2d9157924e7b8b05f2abd7",
+    "replication.png": "f568a093ba3eb4e4d2cd208d11889552e6288232ed260d1ed31ab68d495c0b89",
+    "replication.svg": "308d45e59e0077919530948f33f256aa2bb7bdc577de47f2757e55e1865183f9",
+    "retrieval.png": "c086deab7f16f2df92568ad9ce0f5d99d5169c4fe877dc9c0569306b7d982583",
+    "retrieval.svg": "efcde558fc135fabafb0ab29d5c7542f709e365a0eab88e5cc2313ca17d45cca",
+    "scorecard.png": "69b6ee0ad4877cb5ab2095ed45b7ab68686953da0862688ea4ec7bbc39bead66",
+    "scorecard.svg": "06571f83b3c071996e55948bbe2a411d046a4aa81b22f388ca271973efc4d944",
+    "sherlock.png": "7d270042b127dcf8465eae0b7c97a75c2e57b28a62f443ea331f8d1832d79808",
+    "sherlock.svg": "39a400cf695d86b856eab4bf26ea75860fc64206e1952cb3ea0d3a09c0c3590f",
+    "wessels-network.png": "e9fd9ef7a1471e4cde2881d918d52fb0ca7bb3f4ca738163b8ae3921bfbac9ea",
+    "wessels-network.svg": "35e8f626d307f0d507301b2b0eaaaf129acaf28766717d6bb316af3f84b43b0b"
+  }
+}

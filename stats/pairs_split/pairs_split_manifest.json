@@ -1,0 +1,96 @@
+{
+  "version": "norman-pairs-v1",
+  "status": "frozen",
+  "dataset": "GSE133344 filtered K562 CRISPRa",
+  "panel_version": "k562-review-v1",
+  "signed_panel_sha256": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+  "selection": "Singlet with passing guide coverage, assigned guide identity and positive total expression UMIs.",
+  "partition": "Sort unordered eligible gene tuples, permute with NumPy default_rng(4480), first ceil(n/5) to test.",
+  "fold_assignment": "Sort development tuples, permute with default_rng(4481), divide using array_split in five folds numbered 1 to 5.",
+  "control_hash_convention": "SHA-256 of sorted UTF-8 barcodes with a newline after every barcode, per S/D/T pool.",
+  "source_files": {
+    "features": {
+      "sha256": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_genes.tsv.gz",
+      "bytes": 264791
+    },
+    "barcodes": {
+      "sha256": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_barcodes.tsv.gz",
+      "bytes": 429928
+    },
+    "guides": {
+      "sha256": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_cell_identities.csv.gz",
+      "bytes": 1956905
+    },
+    "matrix": {
+      "sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_matrix.mtx.gz",
+      "bytes": 1130430845
+    }
+  },
+  "matrix": {
+    "n_features": 33694,
+    "n_barcodes": 111668,
+    "n_entries": 362199631,
+    "total_umis": 1637823858
+  },
+  "control_pools": {
+    "S": {
+      "n_cells": 2425,
+      "barcode_sha256": "232342d2cf9896aa754fa7f306b1be189d2fd88b37e075e2faf16ffa4350a2d3"
+    },
+    "D": {
+      "n_cells": 2425,
+      "barcode_sha256": "aaedb20ae1fb5826f3783b79a4cf573e5ac8bc405b7dea3f374e76c86349fce0"
+    },
+    "T": {
+      "n_cells": 2425,
+      "barcode_sha256": "8e6241d9ccf8ce0afc423a54aff63ff4399def3e0499a6ea577dce05724803ab"
+    }
+  },
+  "minimum_pair_cells": 30,
+  "minimum_single_cells_per_parent": 30,
+  "test_fraction": 0.2,
+  "test_seed": 4480,
+  "development_folds": 5,
+  "fold_seed": 4481,
+  "candidate_pairs": 131,
+  "eligible_pairs": 131,
+  "pair_counts": {
+    "development": 104,
+    "test": 27
+  },
+  "retained_double_cells": {
+    "development": 28281,
+    "test": 5916
+  },
+  "target_membership_counts": {
+    "development_only": 36,
+    "both": 34,
+    "neither": 32,
+    "test_only": 3
+  },
+  "development_fold_counts": {
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "4": 21,
+    "5": 20
+  },
+  "guide_qc_cells": 91168,
+  "guide_qc_zero_library_cells": 0,
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  },
+  "output_sha256": {
+    "figures/target-coverage.png": "55923bfa06e08dd19dd66f70adffc2ccd674ff69307920bacaa50baa467f929c",
+    "figures/target-coverage.svg": "287e2bd5eb0207b63b67271f2741576b97d84cb527ef6f22d4563453b136137d",
+    "pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "target-coverage.csv": "7e92a80e1f1ef24405e95fdd746fc3cfe9ec06bfdafe22933dcf6ca042a96802"
+  }
+}

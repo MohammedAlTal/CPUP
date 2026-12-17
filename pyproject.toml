@@ -1,0 +1,107 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "cpup_build_wheel"
+backend-path = ["ships/local_tools"]
+
+[project]
+name = "cpup"
+version = "1.0.0"
+description = "Cell Programs Under Perturbations: program response prediction in paired activation and knockdown screens"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*.txt"]
+authors = [{name = "Mohammed Al-Tal"}, {name = "Chunni Ji"}]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<4", "matplotlib>=3.8,<4", "networkx>=3.2,<4"]
+
+[project.optional-dependencies]
+retrieval = ["scipy>=1.11,<2", "scikit-learn==1.8.0", "threadpoolctl>=3,<4", "h5py>=3.10,<4", "openpyxl>=3.1,<4"]
+cohorts = ["h5py>=3.10,<4", "scipy>=1.11,<2"]
+pca = ["scipy>=1.11,<2", "scikit-learn>=1.5,<2", "pyucell==0.8.0", "threadpoolctl>=3,<4"]
+scgpt = ["scipy>=1.11,<2", "scikit-learn>=1.5,<2", "threadpoolctl>=3,<4", "torch>=2.5,<3"]
+
+[project.scripts]
+cpup-study = "cpup_run_study:main"
+cpup-panel-coverage = "cpup.panel_coverage_cli:panel_coverage_cli"
+cpup-prepare-review = "cpup.prepare_review_cli:prepare_review_cli"
+cpup-single-responses = "cpup.single_response_cli:single_response_cli"
+cpup-program-correlations = "cpup.program_graph_cli:program_graph_cli"
+cpup-freeze-pairs = "cpup.pair_split_cli:pair_split_cli"
+cpup-development-addition = "cpup.development_addition_cli:development_addition_cli"
+cpup-development-ridge = "cpup.development_ridge_cli:development_ridge_cli"
+cpup-ensemble-v1 = "cpup.ensemble_v1_cli:ensemble_v1_cli"
+cpup-rna-pca = "cpup.rna_pca_cli:rna_pca_cli"
+cpup-scgpt = "cpup.scgpt_cli:scgpt_cli"
+cpup-masking = "cpup.masking_cli:masking_cli"
+cpup-graph-guided = "cpup.graph_cli:graph_cli"
+cpup-publication-figures = "cpup.publication_figures_cli:publication_figures_cli"
+cpup-expansion-review = "cpup.expansion_review_cli:expansion_review_cli"
+cpup-parent-half-residuals = "cpup.parent_half_residual_cli:parent_half_residual_cli"
+cpup-parent-half-training = "cpup.parent_half_training_cli:parent_half_training_cli"
+cpup-cohort-audit = "cpup.cohort_audit_cli:cohort_audit_cli"
+cpup-panel-registry = "cpup.panel_registry_cli:panel_registry_cli"
+cpup-registry-forecasts = "cpup.registry_forecast_cli:registry_forecast_cli"
+cpup-edge-stability = "cpup.edge_stability_cli:edge_stability_cli"
+cpup-wessels-singles = "cpup.wessels_single_cli:wessels_single_cli"
+cpup-shared-program-scores = "cpup.shared_programs.score_shared_programs:main"
+cpup-variance-measurements = "cpup.variance_measure_cli:variance_measure_cli"
+cpup-variance-model = "cpup.variance_model_cli:variance_model_cli"
+
+cpup-wessels-replication = "cpup.wessels_replication_cli:wessels_replication_cli"
+cpup-benchmark-expression = "cpup.benchmark_cli:benchmark_cli"
+cpup-benchmark-interactions = "cpup.benchmark_interactions:benchmark_interactions"
+cpup-sherlock-comparison = "cpup.sherlock_cli:sherlock_cli"
+cpup-replication-controls = "cpup.replication_diagnostics:replication_diagnostics"
+cpup-replication-atlas = "cpup.replication_atlas:replication_atlas"
+cpup-retrieval = "cpup.retrieval_cli:retrieval_cli"
+cpup-retrieval-figures = "cpup.retrieval_figures:retrieval_figures"
+cpup-residual-networks = "cpup.departure_cli:departure_cli"
+cpup-residual-figures = "cpup.departure_figures:departure_figures"
+cpup-network-errors = "cpup.error_cli:error_cli"
+cpup-network-error-figures = "cpup.error_figures:error_figures"
+
+# Keep historical command names for existing release notebooks and callers.
+cdse-panel-coverage = "cdse_panel.panel_coverage_cli:panel_coverage_cli"
+cdse-prepare-review = "cdse_panel.prepare_review_cli:prepare_review_cli"
+cdse-single-responses = "cdse_panel.single_response_cli:single_response_cli"
+cdse-program-correlations = "cdse_panel.program_graph_cli:program_graph_cli"
+cdse-freeze-pairs = "cdse_panel.pair_split_cli:pair_split_cli"
+cdse-development-addition = "cdse_panel.development_addition_cli:development_addition_cli"
+cdse-development-ridge = "cdse_panel.development_ridge_cli:development_ridge_cli"
+cdse-ensemble-v1 = "cdse_panel.ensemble_v1_cli:ensemble_v1_cli"
+cdse-rna-pca = "cdse_panel.rna_pca_cli:rna_pca_cli"
+cdse-scgpt = "cdse_panel.scgpt_cli:scgpt_cli"
+cdse-masking = "cdse_panel.masking_cli:masking_cli"
+cdse-graph-guided = "cdse_panel.graph_cli:graph_cli"
+cdse-publication-figures = "cdse_panel.publication_figures_cli:publication_figures_cli"
+cdse-expansion-review = "cdse_panel.expansion_review_cli:expansion_review_cli"
+cdse-parent-half-residuals = "cdse_panel.parent_half_residual_cli:parent_half_residual_cli"
+cdse-parent-half-training = "cdse_panel.parent_half_training_cli:parent_half_training_cli"
+cdse-cohort-audit = "cdse_panel.cohort_audit_cli:cohort_audit_cli"
+cdse-panel-registry = "cdse_panel.panel_registry_cli:panel_registry_cli"
+cdse-registry-forecasts = "cdse_panel.registry_forecast_cli:registry_forecast_cli"
+cdse-edge-stability = "cdse_panel.edge_stability_cli:edge_stability_cli"
+cdse-wessels-singles = "cdse_panel.wessels_single_cli:wessels_single_cli"
+cdse-shared-program-scores = "cdse_panel.shared_programs.score_shared_programs:main"
+cdse-variance-measurements = "cdse_panel.variance_measure_cli:variance_measure_cli"
+cdse-variance-model = "cdse_panel.variance_model_cli:variance_model_cli"
+
+cdse-wessels-replication = "cdse_panel.wessels_replication_cli:wessels_replication_cli"
+cdse-benchmark-expression = "cdse_panel.benchmark_cli:benchmark_cli"
+cdse-benchmark-interactions = "cdse_panel.benchmark_interactions:benchmark_interactions"
+cdse-sherlock-comparison = "cdse_panel.sherlock_cli:sherlock_cli"
+cdse-replication-controls = "cdse_panel.replication_diagnostics:replication_diagnostics"
+cdse-replication-atlas = "cdse_panel.replication_atlas:replication_atlas"
+cdse-retrieval = "cdse_panel.retrieval_cli:retrieval_cli"
+cdse-retrieval-figures = "cdse_panel.retrieval_figures:retrieval_figures"
+cdse-residual-networks = "cdse_panel.departure_cli:departure_cli"
+cdse-residual-figures = "cdse_panel.departure_figures:departure_figures"
+cdse-network-errors = "cdse_panel.error_cli:error_cli"
+cdse-network-error-figures = "cdse_panel.error_figures:error_figures"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["cpup_run_study"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

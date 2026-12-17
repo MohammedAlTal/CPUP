@@ -1,0 +1,31 @@
+{
+  "geo": "GSE213957",
+  "input_sha256": {
+    "GSE213957_THP1-CaRPool-seq_and_GSE213957_HEX293FTstabRNA.tar.gz": "0e13c092c8128cd71406ce24c6d92a662651125cbbd886fd5af038eec86c199f",
+    "GSE213957_THP1-CaRPool-seq.metadata.tsv.gz": "878b3ad4a86f65e20494baf1761753ce72f28f708186c7ea96b710952e1f0c79",
+    "WesselsSatija2023.h5ad": "5da0485aed81b23bda57b4a7b4510a394682d54911416db89b4846ff6dd34732"
+  },
+  "annotation_check": {
+    "sha256": "878b3ad4a86f65e20494baf1761753ce72f28f708186c7ea96b710952e1f0c79",
+    "matched_barcodes": 30707,
+    "matched_fields": {
+      "nCount_RNA": "ncounts",
+      "nFeature_RNA": "ngenes",
+      "Guide.Class": "Guide.Class",
+      "GenePair": "perturbation",
+      "TenX.Lane": "10X_lane",
+      "CRISPR.Array": "CRISPRcas13_Array"
+    }
+  },
+  "feature_counts": {
+    "human": 20631,
+    "engineered": 8,
+    "guide_capture": 413
+  },
+  "reconstruction": "Gene Expression detected in at least 3 GEO barcodes within each lane before cell selection",
+  "cells_verified": 30707,
+  "nonzero_entries_verified": 90716135,
+  "unequal_count_entries": 0,
+  "unequal_ncounts": 0,
+  "unequal_ngenes": 0
+}

@@ -1,0 +1,31 @@
+panel_id,endpoint_group
+aminoacyl_trna_synthetases,RNA and translation
+atf4_integrated_stress,Stress response
+cellcycle_G2M,Cell cycle and DNA repair
+cellcycle_S,Cell cycle and DNA repair
+cholesterol_biosynthesis_srebp2,Metabolism
+chromosome_condensation_cohesion,Cell cycle and DNA repair
+cytosolic_ribosomal_proteins,RNA and translation
+dna_replication_fork,Cell cycle and DNA repair
+fatty_acid_lipogenesis_srebp1,Metabolism
+general_transcription_machinery,RNA and translation
+homologous_recombination_fanconi,Cell cycle and DNA repair
+kinetochore_spindle_checkpoint,Cell cycle and DNA repair
+lysosome_vatpase_tfeb,Degradation
+mcm_prereplication_complex,Cell cycle and DNA repair
+mitochondrial_biogenesis,Respiration and mitochondria
+mitochondrial_ribosome,RNA and translation
+nrf2_antioxidant_targets,Stress response
+oxphos_complex_I,Respiration and mitochondria
+oxphos_complex_III_IV_V,Respiration and mitochondria
+oxphos_complex_V,Respiration and mitochondria
+pentose_phosphate_nadph,Metabolism
+proteasome_core,Degradation
+purine_synthesis,Metabolism
+pyrimidine_dntp_synthesis,Metabolism
+ribosome_biogenesis_nucleolar,RNA and translation
+serine_glycine_one_carbon,Metabolism
+spliceosome_core,RNA and translation
+tca_cycle,Respiration and mitochondria
+translation_initiation_elongation,RNA and translation
+unfolded_protein_response,Stress response

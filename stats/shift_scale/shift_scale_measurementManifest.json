@@ -1,0 +1,46 @@
+{
+  "protocol_commit": "3b74c87d9c9fc94c61d88aef3558e30320b6e6af",
+  "input_sha256": {
+    "mkd/project/planning/models/additive-scale-protocol.md": "77b3e523ef89eaf612c6ad023df627cc3cc12c788dda807f6dc5acf95fb05aa9",
+    "results/program_ablation/manifest.json": "de3051b501bb725feff5c521e9e061ed61fa69155d936baca23f4370b320c4fc",
+    "results/shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030"
+  },
+  "prior_normalized_measurements": "Frozen program ablation and pair-split metadata verified by development_forecasts.",
+  "selected_rna": {
+    "selected_cells": {
+      "D_control": {
+        "n_cells": 2425,
+        "barcode_sha256": "aaedb20ae1fb5826f3783b79a4cf573e5ac8bc405b7dea3f374e76c86349fce0"
+      },
+      "S_control": {
+        "n_cells": 2425,
+        "barcode_sha256": "232342d2cf9896aa754fa7f306b1be189d2fd88b37e075e2faf16ffa4350a2d3"
+      },
+      "development": {
+        "n_cells": 28281,
+        "barcode_sha256": "25f4f04bc4f2eaf38cd538643a412fe4e678ce6ee21a64cfe82499e5e70bb041"
+      },
+      "single": {
+        "n_cells": 47269,
+        "barcode_sha256": "fd82a44ede1389d76f9a85fa37f053baa3ae6159adb6740e007acddf01c4e69c"
+      }
+    },
+    "stable_id_marker_count": 808,
+    "condition_lane_counts_sha256": "d86fc0eeece3c3567e48a20998caab4355c2cd2df13523149840b29463a68d15"
+  },
+  "offset_cpm": 0.05,
+  "scales": "RMS of the 105 single-activation shifts. Log scale floor 0.05; CPM scale positive, unfloored.",
+  "comparison": "Apply each null to each marker, clamp predicted CPM levels at zero, then compute the weighted average. All RNA scores are native; divide by the matching scale to compare normalized errors.",
+  "archive": "Rows are condition IDs per screen arm, columns are frozen stable gene IDs. Every observed pseudobulk CPM and matching control CPM uses the condition's library-weighted lane composition. Arrays contain development pairs, supported singles and their matched control means.",
+  "archive_checks_max_abs_difference": {
+    "log_scale": 4.85722573273506e-16,
+    "observed_log": 2.6645352591003757e-15,
+    "unbounded_log_null_log": 2.6645352591003757e-15
+  },
+  "output_sha256": {
+    "program-forecasts.csv": "33c84cfa705eb4cecfba77f695a47d850c3737b0a0deaa4ac4b086f75ac12a00",
+    "boundary-markers.csv": "2b0176cb6d4fd2cf85a8a3515a18dcff89c691f6d20a91b271c619ff3eeeb541",
+    "boundary-summary.csv": "ec8b93aaf9bb54fe9d6d396aac2b96fce7750d491a8f978370166bc36a81ee53",
+    "marker-cpm.npz": "8458460aeaa84113e4278cd532a1136e6ae54cfa7eac6f8fadd9ff8d5eedd112"
+  }
+}

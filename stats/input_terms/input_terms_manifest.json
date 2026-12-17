@@ -1,0 +1,105 @@
+{
+  "panel_manifest_sha256": "9e1b315d1b73e1f11b348a94adb8dd320ea053b45679f69157510871ed67e3e7",
+  "prefit_git_commit": "0814989ced07503bea6ab84d6dbe05f9c6ae0a23",
+  "pair_manifest_sha256": "b82d16f4f9b58cdd4860937d7f0203e8a085bb6fb6b8eb277aaca588f946ec0a",
+  "panel_file_sha256": {
+    "markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b"
+  },
+  "rna_source": "norman_2019_raw.h5ad",
+  "selected_rna": {
+    "selected_cells": {
+      "D_control": {
+        "n_cells": 2425,
+        "barcode_sha256": "aaedb20ae1fb5826f3783b79a4cf573e5ac8bc405b7dea3f374e76c86349fce0"
+      },
+      "S_control": {
+        "n_cells": 2425,
+        "barcode_sha256": "232342d2cf9896aa754fa7f306b1be189d2fd88b37e075e2faf16ffa4350a2d3"
+      },
+      "development": {
+        "n_cells": 28281,
+        "barcode_sha256": "25f4f04bc4f2eaf38cd538643a412fe4e678ce6ee21a64cfe82499e5e70bb041"
+      },
+      "single": {
+        "n_cells": 47269,
+        "barcode_sha256": "fd82a44ede1389d76f9a85fa37f053baa3ae6159adb6740e007acddf01c4e69c"
+      }
+    },
+    "stable_id_marker_count": 808,
+    "condition_lane_counts_sha256": "d86fc0eeece3c3567e48a20998caab4355c2cd2df13523149840b29463a68d15"
+  },
+  "cell_counts": {
+    "D_control": 2425,
+    "S_control": 2425,
+    "development": 28281,
+    "single": 47269
+  },
+  "development_pairs": 104,
+  "development_target_singles": 105,
+  "pairs_by_fold": {
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "4": 21,
+    "5": 20
+  },
+  "endpoints_by_role": {
+    "primary": 32,
+    "sensitivity": 7
+  },
+  "measurement": "Equal-weight marker log2 CPM shift, 0.05 CPM pseudocount and library-weighted lane references; singles use S, development doubles D.",
+  "scale": "Per-program max(0.05, RMS of 105 single-target shifts). Parent and observed scores in measurements and OOF predictions use these scale units.",
+  "regression": "One per program and training fold. Regress observed-minus-addition on train-fold z-scores (ddof 0); unpenalized intercept, mean squared loss plus 0.1 times sum of squared slopes.",
+  "assessment": "Raw addition and four fixed feature models. For each role separately, mean standardized absolute error over programs within pair and then over all pairs.",
+  "interval": "Fixed OOF losses; 10,000 paired pair bootstrap draws, percentile 95%, seed 4480. No panel resampling, tuning, refits or multiplicity correction. Shared parents may induce dependence.",
+  "parent_sensitivity": "Omit every pair incident on one parent and compare fixed OOF losses. These influence summaries use predictions from the same original fits.",
+  "reference_checks": {
+    "same_marker_legacy_double_and_full_ridge_max_native_difference": {
+      "g1s_replication": 1.2212453270876722e-15,
+      "glycolytic_enzymes": 9.43689570931383e-16
+    },
+    "same_marker_shared_single_max_native_difference": {
+      "aminoacyl_trna_synthetases": 4.85722573273506e-16,
+      "ap1_immediate_early": 4.996003610813204e-16,
+      "apoptosis_regulators": 5.134781488891349e-16,
+      "atf4_integrated_stress": 5.10702591327572e-15,
+      "chromosome_condensation_cohesion": 4.718447854656915e-16,
+      "cytosolic_ribosomal_proteins": 3.3306690738754696e-16,
+      "dna_replication_fork": 7.216449660063518e-16,
+      "fatty_acid_lipogenesis_srebp1": 5.273559366969494e-16,
+      "g1s_replication": 4.996003610813204e-16,
+      "glycolytic_enzymes": 5.551115123125783e-16,
+      "heat_shock_response_hsf1": 6.106226635438361e-16,
+      "homologous_recombination_fanconi": 9.992007221626409e-16,
+      "hypoxia_hif1_targets": 5.273559366969494e-16,
+      "iron_heme_homeostasis": 6.661338147750939e-16,
+      "lysosome_vatpase_tfeb": 5.551115123125783e-16,
+      "mitochondrial_biogenesis": 4.996003610813204e-16,
+      "mitochondrial_ribosome": 2.7200464103316335e-15,
+      "myc_targets_core": 6.661338147750939e-16,
+      "nfkb_targets": 4.718447854656915e-16,
+      "oxphos_complex_I": 6.938893903907228e-16,
+      "oxphos_complex_III_IV_V": 5.412337245047638e-16,
+      "proteasome_core": 8.326672684688674e-16,
+      "purine_synthesis": 6.661338147750939e-16,
+      "pyrimidine_dntp_synthesis": 5.551115123125783e-16,
+      "ribosome_biogenesis_nucleolar": 1.3322676295501878e-15,
+      "serine_glycine_one_carbon": 5.551115123125783e-16,
+      "spliceosome_core": 9.992007221626409e-16,
+      "translation_initiation_elongation": 5.273559366969494e-16,
+      "unfolded_protein_response": 4.996003610813204e-16
+    }
+  },
+  "output_sha256": {
+    "model-metrics.csv": "73cb8301dc07a3a7e15e04a83b5d745d2705f898d1f2af57ab6026668c6da31e",
+    "program-metrics.csv": "a17590f6c959607b8b4fc64842e2d55b16ec117dd65747e1922d1773d1d3ac98",
+    "pair-errors.csv": "3c4068cbf1297cf31a12e357c51135101fd108cd515a8d8b1335f7b67f39f3dc",
+    "paired-contrasts.csv": "21c1719362ff4a28151f8930a1b664c1f88aa094a397bb910380a8aa396e80a5",
+    "parent-omission.csv": "efbb7956d58877cecf85f57baf7ebd9f573463db153dfa60a98b7b64e05ce7c9",
+    "measurements.csv": "2564cfd0be63d95ddc89756501d590ae20a7d6c1a690e20a8edcacc27aac52c0",
+    "single-scores.csv": "486ad2b0e0d0082fd4b6c91d1db0ef4bcf0a7937074ccd096ade235528730599",
+    "oof-predictions.csv": "a28a6bd7054c71c523633befb953f874c37522e6a3b86e52bf24bf88f0dfd224",
+    "fold-fits.csv": "d6508acf03f4f2f1ec0cc131b687dc22a6478a8baeb971e9bd164ab42fba8f91"
+  }
+}

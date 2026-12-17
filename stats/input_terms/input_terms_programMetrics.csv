@@ -1,0 +1,196 @@
+role,program_id,endpoint_label,model,pairs,scale,mae,native_mae,rmse
+primary,aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,addition,104,0.0994454641454149,0.83290104088378,0.0828282305978867,1.08612551085584
+primary,aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,sum,104,0.0994454641454149,0.705134699327534,0.0701224474596642,0.907668418574179
+primary,aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,sum_difference,104,0.0994454641454149,0.709898755324341,0.0705962112194814,0.883550444156463
+primary,aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,sum_difference_product,104,0.0994454641454149,0.719484297881627,0.0715494499481764,0.895305755090572
+primary,aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,sum_product,104,0.0994454641454149,0.714822464146095,0.0710858517285776,0.930590850036176
+primary,atf4_integrated_stress,Integrated stress response transcripts,addition,104,0.322882980189537,0.654651863836594,0.211375944782194,0.864979869638442
+primary,atf4_integrated_stress,Integrated stress response transcripts,sum,104,0.322882980189537,0.482749023922975,0.15587144352784,0.714578515388207
+primary,atf4_integrated_stress,Integrated stress response transcripts,sum_difference,104,0.322882980189537,0.450965637685911,0.145609129059102,0.664296409940146
+primary,atf4_integrated_stress,Integrated stress response transcripts,sum_difference_product,104,0.322882980189537,0.442061159736235,0.142734024681679,0.63816489576744
+primary,atf4_integrated_stress,Integrated stress response transcripts,sum_product,104,0.322882980189537,0.485900944335294,0.15688914498389,0.728190343901503
+primary,cellcycle_G2M,G2/M phase markers,addition,104,0.146756420210979,0.785439734633349,0.115268323746252,1.16914766920941
+primary,cellcycle_G2M,G2/M phase markers,sum,104,0.146756420210979,0.701596037874255,0.102963722952632,1.08704877224877
+primary,cellcycle_G2M,G2/M phase markers,sum_difference,104,0.146756420210979,0.721096770245029,0.105825580626859,1.08420192912159
+primary,cellcycle_G2M,G2/M phase markers,sum_difference_product,104,0.146756420210979,0.731699798082713,0.107381643035715,1.10192113189027
+primary,cellcycle_G2M,G2/M phase markers,sum_product,104,0.146756420210979,0.711809622859828,0.104462632122635,1.09907038472677
+primary,cellcycle_S,S-phase markers,addition,104,0.173611843835581,0.522594804047956,0.09072864750966,0.715808928410632
+primary,cellcycle_S,S-phase markers,sum,104,0.173611843835581,0.468874428011817,0.0814021539744852,0.645892211880596
+primary,cellcycle_S,S-phase markers,sum_difference,104,0.173611843835581,0.47216060393651,0.0819726730359391,0.64739326620383
+primary,cellcycle_S,S-phase markers,sum_difference_product,104,0.173611843835581,0.481051667481591,0.08351626697166,0.656813731453673
+primary,cellcycle_S,S-phase markers,sum_product,104,0.173611843835581,0.473994035459332,0.0822909784631626,0.651310721699578
+primary,cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,addition,104,0.154298169913292,0.612867027066886,0.0945642606766207,0.755697279783756
+primary,cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,sum,104,0.154298169913292,0.577695514604857,0.089137360670647,0.725255690688902
+primary,cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,sum_difference,104,0.154298169913292,0.588215250657548,0.0907605366915481,0.743847842977546
+primary,cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,sum_difference_product,104,0.154298169913292,0.598344522465287,0.0923234647940367,0.758853208349165
+primary,cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,sum_product,104,0.154298169913292,0.591902142428567,0.0913294173444848,0.747688212558674
+primary,chromosome_condensation_cohesion,Condensin and cohesin transcripts,addition,104,0.134089874774802,0.715560558063845,0.0959494256245685,1.03138705875098
+primary,chromosome_condensation_cohesion,Condensin and cohesin transcripts,sum,104,0.134089874774802,0.639860192575797,0.0857987730958694,0.957325827578563
+primary,chromosome_condensation_cohesion,Condensin and cohesin transcripts,sum_difference,104,0.134089874774802,0.633530781764809,0.0849500631928257,0.938032505801269
+primary,chromosome_condensation_cohesion,Condensin and cohesin transcripts,sum_difference_product,104,0.134089874774802,0.638022993897796,0.0855524233551998,0.941704623838695
+primary,chromosome_condensation_cohesion,Condensin and cohesin transcripts,sum_product,104,0.134089874774802,0.64473056011642,0.0864518400694988,0.961930107363596
+primary,cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,addition,104,0.0595929968536203,0.637420715553299,0.0379858106964002,0.994992527598271
+primary,cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,sum,104,0.0595929968536203,0.620074873042617,0.0369521199582377,0.93227174900252
+primary,cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,sum_difference,104,0.0595929968536203,0.625192502032445,0.0372570948065265,0.923523759989548
+primary,cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,sum_difference_product,104,0.0595929968536203,0.633973359915592,0.037780372442729,0.94101088158477
+primary,cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,sum_product,104,0.0595929968536203,0.627525076204975,0.0373960998918509,0.950525323538481
+primary,dna_replication_fork,DNA replication machinery transcripts,addition,104,0.186371217043411,0.556560433634877,0.103726845374741,0.79787595891499
+primary,dna_replication_fork,DNA replication machinery transcripts,sum,104,0.186371217043411,0.490214341319271,0.0913618434038066,0.731963860973473
+primary,dna_replication_fork,DNA replication machinery transcripts,sum_difference,104,0.186371217043411,0.49354897686223,0.091983323488344,0.730842685821006
+primary,dna_replication_fork,DNA replication machinery transcripts,sum_difference_product,104,0.186371217043411,0.497547924795149,0.0927286122814953,0.732968347579793
+primary,dna_replication_fork,DNA replication machinery transcripts,sum_product,104,0.186371217043411,0.493737693858056,0.0920184949045329,0.734231668832901
+primary,fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,addition,104,0.130413611612879,0.810121091276792,0.105650817357173,1.32361443042453
+primary,fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,sum,104,0.130413611612879,0.81740407267931,0.106600617265185,1.32872809783167
+primary,fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,sum_difference,104,0.130413611612879,0.844005335571258,0.110069784032388,1.32799837626385
+primary,fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,sum_difference_product,104,0.130413611612879,0.826668901013391,0.107808876989206,1.31540624873117
+primary,fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,sum_product,104,0.130413611612879,0.804716880592623,0.104946034723934,1.30453988082642
+primary,g1s_replication,G1/S replication markers,addition,104,0.185560045148488,0.654748229478836,0.121495111022985,0.887734656566046
+primary,g1s_replication,G1/S replication markers,sum,104,0.185560045148488,0.580799829331241,0.107773242552939,0.835612460721412
+primary,g1s_replication,G1/S replication markers,sum_difference,104,0.185560045148488,0.585784999216238,0.108698290901872,0.819070188297467
+primary,g1s_replication,G1/S replication markers,sum_difference_product,104,0.185560045148488,0.594696967118545,0.110351996068186,0.823780121078374
+primary,g1s_replication,G1/S replication markers,sum_product,104,0.185560045148488,0.586267511394155,0.108787825883391,0.840195908507503
+primary,general_transcription_machinery,Pol II and initiation factors,addition,104,0.0878847945631734,0.564942264154612,0.0496498348252821,0.745598455802325
+primary,general_transcription_machinery,Pol II and initiation factors,sum,104,0.0878847945631734,0.536384831660012,0.0471400707372425,0.706764206997681
+primary,general_transcription_machinery,Pol II and initiation factors,sum_difference,104,0.0878847945631734,0.52782279328865,0.0463875977539333,0.692807828753615
+primary,general_transcription_machinery,Pol II and initiation factors,sum_difference_product,104,0.0878847945631734,0.518343444959327,0.045554507173418,0.68404876506375
+primary,general_transcription_machinery,Pol II and initiation factors,sum_product,104,0.0878847945631734,0.54038286274885,0.0474914368781422,0.709914213377685
+primary,glycolytic_enzymes,Glycolytic enzyme transcripts,addition,104,0.225576648650872,0.473360601721106,0.106779098139607,0.601718599511516
+primary,glycolytic_enzymes,Glycolytic enzyme transcripts,sum,104,0.225576648650872,0.336278550758636,0.0758565884933053,0.465308388912657
+primary,glycolytic_enzymes,Glycolytic enzyme transcripts,sum_difference,104,0.225576648650872,0.352814661599832,0.0795867489585817,0.479204128387176
+primary,glycolytic_enzymes,Glycolytic enzyme transcripts,sum_difference_product,104,0.225576648650872,0.343464398706581,0.0774775479911176,0.457593324527513
+primary,glycolytic_enzymes,Glycolytic enzyme transcripts,sum_product,104,0.225576648650872,0.335723852052215,0.0757314614180999,0.46713640604333
+primary,homologous_recombination_fanconi,DNA repair pathway transcripts,addition,104,0.129451129034527,0.859677608631635,0.111286237043068,1.13480227401267
+primary,homologous_recombination_fanconi,DNA repair pathway transcripts,sum,104,0.129451129034527,0.744245031638055,0.0963433596238836,0.99098039848668
+primary,homologous_recombination_fanconi,DNA repair pathway transcripts,sum_difference,104,0.129451129034527,0.72083813650401,0.0933133106215887,0.992769740145452
+primary,homologous_recombination_fanconi,DNA repair pathway transcripts,sum_difference_product,104,0.129451129034527,0.721659893033765,0.0934196879321569,0.993958154983091
+primary,homologous_recombination_fanconi,DNA repair pathway transcripts,sum_product,104,0.129451129034527,0.749008160440344,0.0969599520250767,0.999391292756863
+primary,kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,addition,104,0.169345974735333,0.603830116040309,0.102256199575396,0.913672194293032
+primary,kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,sum,104,0.169345974735333,0.536676891160623,0.0908840712515242,0.805312334587936
+primary,kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,sum_difference,104,0.169345974735333,0.513804326607635,0.0870106945126016,0.792767824559792
+primary,kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,sum_difference_product,104,0.169345974735333,0.521187114205788,0.0882609398746746,0.801534224682626
+primary,kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,sum_product,104,0.169345974735333,0.545163178030258,0.0923211897733461,0.815058985072819
+primary,lysosome_vatpase_tfeb,Lysosomal machinery,addition,104,0.179408765289458,0.567160849688613,0.101753627763154,0.734288332584472
+primary,lysosome_vatpase_tfeb,Lysosomal machinery,sum,104,0.179408765289458,0.566758296397574,0.101681406174246,0.740226853258118
+primary,lysosome_vatpase_tfeb,Lysosomal machinery,sum_difference,104,0.179408765289458,0.537502301958082,0.0964326243345411,0.717589195099308
+primary,lysosome_vatpase_tfeb,Lysosomal machinery,sum_difference_product,104,0.179408765289458,0.545650277046423,0.0978944424847495,0.745590165980929
+primary,lysosome_vatpase_tfeb,Lysosomal machinery,sum_product,104,0.179408765289458,0.562065995938105,0.100839566342445,0.769084176190692
+primary,mcm_prereplication_complex,Replication origin licensing,addition,104,0.135713780031832,0.707360362532072,0.0959985486439145,0.938966818783283
+primary,mcm_prereplication_complex,Replication origin licensing,sum,104,0.135713780031832,0.634668106243746,0.0861332077639831,0.826377186871284
+primary,mcm_prereplication_complex,Replication origin licensing,sum_difference,104,0.135713780031832,0.644305304695711,0.0874411083948163,0.838434553830207
+primary,mcm_prereplication_complex,Replication origin licensing,sum_difference_product,104,0.135713780031832,0.641559477569294,0.0870684618161763,0.841599339393584
+primary,mcm_prereplication_complex,Replication origin licensing,sum_product,104,0.135713780031832,0.632664442230952,0.0858612829468931,0.834113884152693
+primary,mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,addition,104,0.149369301510485,0.833091500906115,0.124438295584668,1.11423956841805
+primary,mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,sum,104,0.149369301510485,0.697128742101311,0.104129633270556,0.906756547288769
+primary,mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,sum_difference,104,0.149369301510485,0.714801520676643,0.106769403862102,0.9295309503928
+primary,mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,sum_difference_product,104,0.149369301510485,0.683247761951086,0.102056240961236,0.900825929577445
+primary,mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,sum_product,104,0.149369301510485,0.680657234031531,0.101669295615348,0.900380808293848
+primary,mitochondrial_ribosome,Mitochondrial ribosome transcripts,addition,104,0.176101607231531,0.428254704769604,0.0754163418143922,0.559598764337202
+primary,mitochondrial_ribosome,Mitochondrial ribosome transcripts,sum,104,0.176101607231531,0.33307416529026,0.0586548958349155,0.419924177610383
+primary,mitochondrial_ribosome,Mitochondrial ribosome transcripts,sum_difference,104,0.176101607231531,0.329517726270989,0.0580286012076009,0.416172128789731
+primary,mitochondrial_ribosome,Mitochondrial ribosome transcripts,sum_difference_product,104,0.176101607231531,0.320536422179651,0.0564469791220812,0.401671462593909
+primary,mitochondrial_ribosome,Mitochondrial ribosome transcripts,sum_product,104,0.176101607231531,0.333140021722138,0.0586664932584158,0.419334904801585
+primary,nrf2_antioxidant_targets,Glutathione and redox defense,addition,104,0.16973963463569,1.05877280113391,0.179715708426676,1.55199254345464
+primary,nrf2_antioxidant_targets,Glutathione and redox defense,sum,104,0.16973963463569,0.954412389397776,0.162001610268154,1.37990987258004
+primary,nrf2_antioxidant_targets,Glutathione and redox defense,sum_difference,104,0.16973963463569,0.95685839513995,0.162416794389148,1.37974896646155
+primary,nrf2_antioxidant_targets,Glutathione and redox defense,sum_difference_product,104,0.16973963463569,0.96949538541211,0.164561792500839,1.3758762153369
+primary,nrf2_antioxidant_targets,Glutathione and redox defense,sum_product,104,0.16973963463569,0.968920116527189,0.164464146570495,1.37009010570084
+primary,oxphos_complex_I,Complex I subunit transcripts,addition,104,0.116758232547287,0.450321868711173,0.0525787854681078,0.59288344121382
+primary,oxphos_complex_I,Complex I subunit transcripts,sum,104,0.116758232547287,0.33208653481344,0.0387738368575702,0.422339190396251
+primary,oxphos_complex_I,Complex I subunit transcripts,sum_difference,104,0.116758232547287,0.336334983258461,0.0392698781890791,0.427463295463372
+primary,oxphos_complex_I,Complex I subunit transcripts,sum_difference_product,104,0.116758232547287,0.335418605300024,0.0391628835183067,0.429561478948734
+primary,oxphos_complex_I,Complex I subunit transcripts,sum_product,104,0.116758232547287,0.33533948267135,0.0391536453000282,0.423573888774322
+primary,oxphos_complex_III_IV_V,Respiratory complexes III/IV,addition,104,0.0864764167474661,0.532466271794423,0.0460457752236641,0.665691174246894
+primary,oxphos_complex_III_IV_V,Respiratory complexes III/IV,sum,104,0.0864764167474661,0.360173987695526,0.0311465558615551,0.44903180890224
+primary,oxphos_complex_III_IV_V,Respiratory complexes III/IV,sum_difference,104,0.0864764167474661,0.363830730714852,0.0314627778948326,0.460114712551274
+primary,oxphos_complex_III_IV_V,Respiratory complexes III/IV,sum_difference_product,104,0.0864764167474661,0.372375163049387,0.0322016697862644,0.477197038556109
+primary,oxphos_complex_III_IV_V,Respiratory complexes III/IV,sum_product,104,0.0864764167474661,0.36485062907064,0.0315509750500879,0.459369530440746
+primary,oxphos_complex_V,ATP synthase subunits,addition,104,0.0995410482265216,0.580595467303866,0.057793081410994,0.710441937411653
+primary,oxphos_complex_V,ATP synthase subunits,sum,104,0.0995410482265216,0.38694864048964,0.0385172732841662,0.490382951620885
+primary,oxphos_complex_V,ATP synthase subunits,sum_difference,104,0.0995410482265216,0.397893878324263,0.0396067737313132,0.504311939322494
+primary,oxphos_complex_V,ATP synthase subunits,sum_difference_product,104,0.0995410482265216,0.406455842219816,0.0404590405923542,0.519243366541154
+primary,oxphos_complex_V,ATP synthase subunits,sum_product,104,0.0995410482265216,0.389933779383826,0.0388144171387952,0.496795762946746
+primary,pentose_phosphate_nadph,Pentose phosphate enzymes,addition,104,0.15296453007469,0.721358094284431,0.110342201907792,1.00480300338417
+primary,pentose_phosphate_nadph,Pentose phosphate enzymes,sum,104,0.15296453007469,0.518163665403863,0.0792606615802809,0.694300164938388
+primary,pentose_phosphate_nadph,Pentose phosphate enzymes,sum_difference,104,0.15296453007469,0.517166110080411,0.0791080709990056,0.681548020825447
+primary,pentose_phosphate_nadph,Pentose phosphate enzymes,sum_difference_product,104,0.15296453007469,0.539593923131585,0.0825387308829815,0.780368718849767
+primary,pentose_phosphate_nadph,Pentose phosphate enzymes,sum_product,104,0.15296453007469,0.544528251116062,0.0832935080443612,0.821146874728922
+primary,proteasome_core,Proteasome subunit transcripts,addition,104,0.206576541218417,0.485686150878391,0.100331365166144,0.605937172162892
+primary,proteasome_core,Proteasome subunit transcripts,sum,104,0.206576541218417,0.29612816810137,0.0611731327237271,0.37320599202241
+primary,proteasome_core,Proteasome subunit transcripts,sum_difference,104,0.206576541218417,0.300278582353863,0.0620305109446306,0.377699311303621
+primary,proteasome_core,Proteasome subunit transcripts,sum_difference_product,104,0.206576541218417,0.294723908336321,0.0608830455984909,0.375178241079309
+primary,proteasome_core,Proteasome subunit transcripts,sum_product,104,0.206576541218417,0.291012454120269,0.0601163462236484,0.372896245115397
+primary,purine_synthesis,Purine synthesis transcripts,addition,104,0.197255828410975,0.635208272318336,0.125298533969657,0.84450845482957
+primary,purine_synthesis,Purine synthesis transcripts,sum,104,0.197255828410975,0.604036779577233,0.119149775346204,0.826603161919795
+primary,purine_synthesis,Purine synthesis transcripts,sum_difference,104,0.197255828410975,0.590396607873372,0.116459171977092,0.819888324614597
+primary,purine_synthesis,Purine synthesis transcripts,sum_difference_product,104,0.197255828410975,0.578926254207935,0.114196577862649,0.820816231995106
+primary,purine_synthesis,Purine synthesis transcripts,sum_product,104,0.197255828410975,0.611670212930982,0.120655514566018,0.847093673908452
+primary,pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,addition,104,0.166908010043003,0.54241773306911,0.0905338644386021,0.726746148823954
+primary,pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,sum,104,0.166908010043003,0.461902499557498,0.0770952270350313,0.64358574639743
+primary,pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,sum_difference,104,0.166908010043003,0.45597508944201,0.0761058948079463,0.633149029121072
+primary,pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,sum_difference_product,104,0.166908010043003,0.458577239238686,0.0765402144523433,0.632185661745375
+primary,pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,sum_product,104,0.166908010043003,0.463455281707489,0.0773543988137166,0.64483780727472
+primary,ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,addition,104,0.219820491037847,0.474233629503062,0.104246269304023,0.620828787929508
+primary,ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,sum,104,0.219820491037847,0.455282991244858,0.100080530696624,0.57407074577026
+primary,ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,sum_difference,104,0.219820491037847,0.446389293726918,0.0981255137410888,0.556268866109849
+primary,ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,sum_difference_product,104,0.219820491037847,0.43591106133142,0.0958221835507017,0.544498259812516
+primary,ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,sum_product,104,0.219820491037847,0.458079547387726,0.100695271041165,0.579273167722365
+primary,serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,addition,104,0.199410004211813,0.536876661243569,0.107058577279804,0.708148550368732
+primary,serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,sum,104,0.199410004211813,0.527141909773932,0.105117370448243,0.695219478220415
+primary,serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,sum_difference,104,0.199410004211813,0.52174725588435,0.1040416224934,0.689276000111765
+primary,serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,sum_difference_product,104,0.199410004211813,0.514780917828377,0.102652464992318,0.684242112966019
+primary,serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,sum_product,104,0.199410004211813,0.531688538805153,0.106024013762508,0.699390106239663
+primary,spliceosome_core,Spliceosome component transcripts,addition,104,0.129707820846482,0.444373848286757,0.0576387635024406,0.572085948477803
+primary,spliceosome_core,Spliceosome component transcripts,sum,104,0.129707820846482,0.39730088810835,0.0515330324169062,0.485248086732905
+primary,spliceosome_core,Spliceosome component transcripts,sum_difference,104,0.129707820846482,0.387866983116131,0.0503093811582928,0.463755224800253
+primary,spliceosome_core,Spliceosome component transcripts,sum_difference_product,104,0.129707820846482,0.360670375297971,0.0467817684237828,0.439441373200282
+primary,spliceosome_core,Spliceosome component transcripts,sum_product,104,0.129707820846482,0.393478878492754,0.0510372878784129,0.486000184534138
+primary,tca_cycle,TCA cycle machinery,addition,104,0.107855298339488,0.458144907375033,0.0494133556676514,0.592263018023861
+primary,tca_cycle,TCA cycle machinery,sum,104,0.107855298339488,0.409865724175853,0.0442061899601171,0.535305457637007
+primary,tca_cycle,TCA cycle machinery,sum_difference,104,0.107855298339488,0.42491910551243,0.0458297768951917,0.553580390378868
+primary,tca_cycle,TCA cycle machinery,sum_difference_product,104,0.107855298339488,0.424949600040272,0.0458330658915898,0.55421950769
+primary,tca_cycle,TCA cycle machinery,sum_product,104,0.107855298339488,0.41365511061844,0.0446148953654059,0.540070974201068
+primary,translation_initiation_elongation,Cytosolic translation factors,addition,104,0.077418989491829,0.488813451197429,0.0378434434417184,0.613009284977427
+primary,translation_initiation_elongation,Cytosolic translation factors,sum,104,0.077418989491829,0.45617904554651,0.0353169207335578,0.581265393556557
+primary,translation_initiation_elongation,Cytosolic translation factors,sum_difference,104,0.077418989491829,0.459817178227692,0.0355985812893722,0.579701489341929
+primary,translation_initiation_elongation,Cytosolic translation factors,sum_difference_product,104,0.077418989491829,0.454726960776627,0.035204501798017,0.577672957210376
+primary,translation_initiation_elongation,Cytosolic translation factors,sum_product,104,0.077418989491829,0.450677401237293,0.0348909889905948,0.575079383870038
+primary,unfolded_protein_response,Unfolded protein response transcripts,addition,104,0.107787051655836,0.68049965633915,0.0733490516096067,0.831669597858995
+primary,unfolded_protein_response,Unfolded protein response transcripts,sum,104,0.107787051655836,0.661270801859444,0.07127643007852,0.810763968417976
+primary,unfolded_protein_response,Unfolded protein response transcripts,sum_difference,104,0.107787051655836,0.661876640269041,0.0713417316144703,0.817231350364178
+primary,unfolded_protein_response,Unfolded protein response transcripts,sum_difference_product,104,0.107787051655836,0.672732946021487,0.0725119008034008,0.833020968563055
+primary,unfolded_protein_response,Unfolded protein response transcripts,sum_product,104,0.107787051655836,0.667836109155052,0.0719840851951282,0.819047692015423
+sensitivity,ap1_immediate_early,Early-response transcripts,addition,104,0.201709173185238,0.935672970161531,0.188733821183058,1.20434801955024
+sensitivity,ap1_immediate_early,Early-response transcripts,sum,104,0.201709173185238,0.829795186260292,0.167377300933654,1.08194152862758
+sensitivity,ap1_immediate_early,Early-response transcripts,sum_difference,104,0.201709173185238,0.846039057416922,0.170653838753985,1.08818264226633
+sensitivity,ap1_immediate_early,Early-response transcripts,sum_difference_product,104,0.201709173185238,0.867972675501874,0.175078050722862,1.12022524596409
+sensitivity,ap1_immediate_early,Early-response transcripts,sum_product,104,0.201709173185238,0.85562926419328,0.17258827143352,1.10706117997183
+sensitivity,apoptosis_regulators,Cell-death regulator transcripts,addition,104,0.0981640893196495,0.765075146609426,0.0751029050280117,1.02619405987376
+sensitivity,apoptosis_regulators,Cell-death regulator transcripts,sum,104,0.0981640893196495,0.698037159994091,0.0685221821220944,0.968610225538209
+sensitivity,apoptosis_regulators,Cell-death regulator transcripts,sum_difference,104,0.0981640893196495,0.701821250313977,0.0688936439022493,0.969552414294766
+sensitivity,apoptosis_regulators,Cell-death regulator transcripts,sum_difference_product,104,0.0981640893196495,0.705810672972338,0.0692852619444186,0.973253206245109
+sensitivity,apoptosis_regulators,Cell-death regulator transcripts,sum_product,104,0.0981640893196495,0.702709411286454,0.0689808294152818,0.97991420333957
+sensitivity,heat_shock_response_hsf1,Chaperone expression,addition,104,0.195698766108459,0.682951190890437,0.133652705369561,0.889139131493757
+sensitivity,heat_shock_response_hsf1,Chaperone expression,sum,104,0.195698766108459,0.519240123099569,0.10161465140459,0.737860638563285
+sensitivity,heat_shock_response_hsf1,Chaperone expression,sum_difference,104,0.195698766108459,0.520629949072158,0.101886638632531,0.742726161440081
+sensitivity,heat_shock_response_hsf1,Chaperone expression,sum_difference_product,104,0.195698766108459,0.514193645896268,0.10062706204271,0.736127996232492
+sensitivity,heat_shock_response_hsf1,Chaperone expression,sum_product,104,0.195698766108459,0.519822760356286,0.101728672796819,0.738757347109006
+sensitivity,hypoxia_hif1_targets,Hypoxia-associated transcripts,addition,104,0.0978985303954222,0.710846544798848,0.0695908320724709,0.920767999464389
+sensitivity,hypoxia_hif1_targets,Hypoxia-associated transcripts,sum,104,0.0978985303954222,0.649636992938511,0.0635985068991815,0.792120736076803
+sensitivity,hypoxia_hif1_targets,Hypoxia-associated transcripts,sum_difference,104,0.0978985303954222,0.662175172714755,0.0648259762731094,0.810531275983874
+sensitivity,hypoxia_hif1_targets,Hypoxia-associated transcripts,sum_difference_product,104,0.0978985303954222,0.666003297489234,0.0652007440627012,0.819427482875425
+sensitivity,hypoxia_hif1_targets,Hypoxia-associated transcripts,sum_product,104,0.0978985303954222,0.652570875044588,0.0638857296457199,0.795392796498897
+sensitivity,iron_heme_homeostasis,Iron and heme handling,addition,104,0.168773556882827,0.520787341574022,0.0878951320169994,0.649852917940815
+sensitivity,iron_heme_homeostasis,Iron and heme handling,sum,104,0.168773556882827,0.489647467122583,0.0826395446449454,0.623957178482041
+sensitivity,iron_heme_homeostasis,Iron and heme handling,sum_difference,104,0.168773556882827,0.494146866685548,0.083398924313024,0.628761558331018
+sensitivity,iron_heme_homeostasis,Iron and heme handling,sum_difference_product,104,0.168773556882827,0.497348279254977,0.0839392380994159,0.625674994646659
+sensitivity,iron_heme_homeostasis,Iron and heme handling,sum_product,104,0.168773556882827,0.491850869419529,0.0830114206878448,0.622932418509766
+sensitivity,myc_targets_core,MYC-associated growth transcripts,addition,104,0.263288175798272,0.500666276651811,0.131819510663368,0.686613313501614
+sensitivity,myc_targets_core,MYC-associated growth transcripts,sum,104,0.263288175798272,0.41394427787777,0.108986633804571,0.537214020583916
+sensitivity,myc_targets_core,MYC-associated growth transcripts,sum_difference,104,0.263288175798272,0.416833778927855,0.109747405265015,0.532966355340664
+sensitivity,myc_targets_core,MYC-associated growth transcripts,sum_difference_product,104,0.263288175798272,0.402378503400939,0.105941502140872,0.520609077635741
+sensitivity,myc_targets_core,MYC-associated growth transcripts,sum_product,104,0.263288175798272,0.414901141066542,0.109238564568031,0.540909937701939
+sensitivity,nfkb_targets,NF-κB feedback-associated RNA,addition,104,0.248830879119112,0.926515660268186,0.230545706262158,1.24763681348649
+sensitivity,nfkb_targets,NF-κB feedback-associated RNA,sum,104,0.248830879119112,0.659458964406329,0.164093753856206,0.906142647626707
+sensitivity,nfkb_targets,NF-κB feedback-associated RNA,sum_difference,104,0.248830879119112,0.669327047257709,0.166549237587335,0.915639671210563
+sensitivity,nfkb_targets,NF-κB feedback-associated RNA,sum_difference_product,104,0.248830879119112,0.671378449481255,0.167059689806047,0.909213988827375
+sensitivity,nfkb_targets,NF-κB feedback-associated RNA,sum_product,104,0.248830879119112,0.65363316929667,0.162644116137502,0.894482713660565

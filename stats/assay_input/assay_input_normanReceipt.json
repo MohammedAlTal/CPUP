@@ -1,0 +1,15 @@
+{
+  "dataset": "norman",
+  "development_pairs": 104,
+  "panels": 7,
+  "distinct_gene_ids": 91,
+  "primary_seed": 4480,
+  "original_parent_max_error": 0.0,
+  "original_double_max_error": 0.0,
+  "marker_register_sha256": "3817127055e8db6565d444c7299d7ff804a509c5767a7e3cf13ee1af564cf426",
+  "reference_inputs_sha256": "08d1df2d6b7be0b66b3a32ab68c9071aa8ae57a2448a0a224f471e0983f59d0f",
+  "output_sha256": {
+    "norman-cell-audit.csv": "fa0a375758d3dea1e31eff05e033dd8d8dc41340639ada6d0217edf089889766",
+    "norman.npz": "1d2ee49f2961856309be1fac4081f2def0fcb0765d797fcf3cacf9aa9c550c9d"
+  }
+}

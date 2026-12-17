@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "scgpt/target-shifts.csv": "14f3508dae396e05e471d8aec0aa6889fa3d8cec759ff496e42e24a33ea63cfc",
+    "rna_pca/half-shifts.csv": "0dd32ae7af2bf4ece76b2760628aac89b5ca835f1507a95bb1805bd3ac85d610"
+  },
+  "output_sha256": {
+    "edge-contrasts.png": "ac7126992f91b9deda18d726581762b86c261ef685ef8204aab463fccf889adb",
+    "edge-contrasts.svg": "6d11540845509012186038065c0b0eacf0a5aa64cc3275ea18239179d7690f64",
+    "edge-estimates.csv": "ba745e3d86156a82d4ef07d8dcaf63ab61bd6679536d2745d86305dc2825dfba"
+  },
+  "seed": 4512,
+  "draws": 5000,
+  "targets": 105,
+  "program_pairs": 6,
+  "interval": "Paired percentile bootstrap over targets with replacement, 2.5% and 97.5% quantiles.",
+  "conditioned_on": "Frozen readouts, measured cells, target folds and shared lane-specific control means.",
+  "partial": "Rank association adjusted for the other two programs within each source.",
+  "opposite": "Average of RNA correlations A-left with B-right and B-left with A-right."
+}

@@ -1,0 +1,28 @@
+{
+  "screen": "norman",
+  "development_pairs": 104,
+  "held_targets": 70,
+  "n_scored_target_pair_contexts": 208,
+  "n_programs": 32,
+  "random_draws": 499,
+  "draw_zero": "biological",
+  "bridge_folds": 5,
+  "ridge_penalty": 0.1,
+  "family_components": 3,
+  "score": "abs(predicted - observed) / training-singles RMS (floor 0.05)",
+  "parent_profile": "held single enters prediction after panel construction and training",
+  "additional_pair_fold_exclusion": false,
+  "registered_ridge_replay": {
+    "biological_endpoint_predictions": 3328,
+    "prediction_max_abs_difference": 3.750555421788704e-12,
+    "biological_and_matched_pair_errors": 208,
+    "pair_error_max_abs_difference": 4.593214697479198e-12
+  },
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3"
+  }
+}

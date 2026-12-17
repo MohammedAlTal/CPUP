@@ -1,0 +1,7 @@
+program_id,program_name,proposed_markers,unique_feature_matches,passing_expression_thresholds,eligible_markers,eligible_genes,excluded_genes_and_reasons,meets_four_marker_minimum
+P2,Cell Cycle & Proliferation,9,9,7,7,"CDK4, CDK6, PCNA, MCM2, MCM7, E2F1, RB1","CCND1 (CPM <1 and detection <5%), CDKN1A (screen target and CPM <1 and detection <5%)",True
+P5,JAK-STAT Cytokine,9,9,7,6,"JAK1, STAT3, STAT1, SOCS1, SOCS3, IFNGR1","JAK2 (detection <5%), IRF1 (screen target), IL2RG (detection <5%)",True
+P6,MHC-I Antigen Presentation,11,11,8,8,"B2M, HLA-C, TAP2, TAPBP, CALR, CANX, PSME1, PSME2","HLA-A (detection <5%), HLA-B (detection <5%), TAP1 (detection <5%)",True
+P7,Complement Evasion,6,6,5,5,"CD47, CD55, CD59, CFH, CFD",CFHR1 (CPM <1 and detection <5%),True
+P9,Hematopoietic TFs,8,8,7,6,"GATA1, GATA2, TAL1, LMO2, NFE2, RUNX1","KLF1 (screen target), FLI1 (CPM <1 and detection <5%)",True
+P11,Glycolysis,9,9,9,9,"GAPDH, ENO1, ALDOA, LDHA, PKM, PGK1, TPI1, HK1, GPI",,True

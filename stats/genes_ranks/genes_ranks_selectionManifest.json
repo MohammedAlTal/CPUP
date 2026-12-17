@@ -1,0 +1,22 @@
+{
+  "screen": "norman",
+  "development_pairs": 104,
+  "held_targets": 70,
+  "prediction_contexts": 208,
+  "programs": 32,
+  "eligible_genes": 7089,
+  "discovery_singles_per_split": 104,
+  "selected_genes_per_rule": 70,
+  "panels_per_partition": 7,
+  "genes_per_panel": 10,
+  "random_draws": 499,
+  "variance_ddof": 0,
+  "variance_tie_break": "ascending stable gene ID",
+  "priority_bank_sha256_le_int32": "a62dab3a61df1850770296691ba35c4f8dda12cdb0c0f575c6facb8bced91bad",
+  "first_draw": 1,
+  "last_draw": 499,
+  "identity_draw_in_comparison": false,
+  "center_replay": "fit_grouping_control",
+  "center_replay_draws_verified": 499,
+  "max_abs_center_replay_draw_mae_difference": 4.989342272665453e-13
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "wessels",
+  "development_pairs": 136,
+  "primary_seed": 4500,
+  "n_partition_seeds": 10,
+  "marker_ids": 749,
+  "center_markers": 13,
+  "max_disjoint_parent_error_vs_prior_scores": 0.0,
+  "max_unsplit_observed_error_vs_prior_scores": 0.0,
+  "max_unmasked_residual_error_vs_prior_scores": 8.881784197001252e-15,
+  "native_check_measurements": 98048,
+  "output_sha256": {
+    "wessels.npz": "6c92576a2f744e89dfc6e63e78cc7861dcad5a4b26e128eb44ec081b4afb3b17",
+    "marker-design.csv": "adadc23b05c2138f78b10ce56623b63137da8f44f0719d0f8571ca395217e5b7",
+    "wessels-partitions.csv": "b3ae069978c07841e69ac40cce7bd0176be0e66358a9a4e138b9df9973ef15c4"
+  },
+  "prior_family_inputs_sha256": "b1d8f9acb6a2dd1e9fecc5cfeb1cf5932ae412ce7002f3014ebcfb6dde8b1631",
+  "protocol_commit": "2e24e39",
+  "protocol_sha256": "d217f9375c455a262589d207364f869026ae65b38d5779be7f2d6f4ccb5e3a22"
+}

@@ -1,0 +1,118 @@
+{
+  "null_draws": 499,
+  "registered_folds": 5,
+  "hidden_outcomes": 32,
+  "identity_draw": 0,
+  "maximum_biological_replay_differences": {
+    "norman": {
+      "A_manual": {
+        "observed": 4.89208673570829e-12,
+        "scale": 4.883315973813751e-13,
+        "ridge": 4.5774495305295204e-12,
+        "ensemble": 2.5273116932567063e-12
+      },
+      "B_hallmark": {
+        "observed": 4.89208673570829e-12,
+        "scale": 4.883315973813751e-13,
+        "ridge": 2.1083135237631723e-12,
+        "ensemble": 3.460343123151688e-12
+      },
+      "C_collectri": {
+        "observed": 4.89208673570829e-12,
+        "scale": 4.883315973813751e-13,
+        "ridge": 8.122391648157645e-13,
+        "ensemble": 3.5933478415017817e-12
+      },
+      "D_nmf": {
+        "observed": 4.89208673570829e-12,
+        "scale": 4.883315973813751e-13,
+        "ridge": 4.04032363121587e-12,
+        "ensemble": 4.409805853811122e-12
+      },
+      "E_coresponse": {
+        "observed": 4.89208673570829e-12,
+        "scale": 4.883315973813751e-13,
+        "ridge": 3.750333377183779e-12,
+        "ensemble": 3.119504654591765e-12
+      }
+    },
+    "wessels": {
+      "A_manual": {
+        "observed": 4.970468481246826e-12,
+        "scale": 4.957700916463637e-13,
+        "ridge": 4.899192163065891e-12,
+        "ensemble": 4.899192163065891e-12
+      },
+      "B_hallmark": {
+        "observed": 4.970468481246826e-12,
+        "scale": 4.957700916463637e-13,
+        "ridge": 4.6624926142158074e-12,
+        "ensemble": 4.6624926142158074e-12
+      },
+      "C_collectri": {
+        "observed": 4.970468481246826e-12,
+        "scale": 4.957700916463637e-13,
+        "ridge": 4.550360088728667e-12,
+        "ensemble": 4.550360088728667e-12
+      },
+      "D_nmf": {
+        "observed": 4.970468481246826e-12,
+        "scale": 4.957700916463637e-13,
+        "ridge": 4.995781566208279e-12,
+        "ensemble": 4.995781566208279e-12
+      },
+      "E_coresponse": {
+        "observed": 4.970468481246826e-12,
+        "scale": 4.957700916463637e-13,
+        "ridge": 4.632294547946003e-12,
+        "ensemble": 4.632294547946003e-12
+      }
+    }
+  },
+  "maximum_reconstructed_feature_differences": {
+    "norman": {
+      "A_manual": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "B_hallmark": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "C_collectri": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "D_nmf": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "E_coresponse": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      }
+    },
+    "wessels": {
+      "A_manual": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "B_hallmark": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "C_collectri": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "D_nmf": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      },
+      "E_coresponse": {
+        "full_masked": 0.0,
+        "half_masked": 0.0
+      }
+    }
+  }
+}

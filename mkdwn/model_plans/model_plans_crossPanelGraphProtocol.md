@@ -1,0 +1,23 @@
+# Does a network improve the measured-panel forecast?
+
+## Comparison
+
+Use the primary frozen cell split, two measured RNA scores (glycolysis and G1/S), the same 30 marker-masked hidden scores and the five existing pair folds. Test within Norman (104 development pairs) and within Wessels (136 pairs), fitting each screen separately. Score a prediction in double cells and controls disjoint from the central measurement. Reverse the halves and average errors within pair. Use these development datasets only. [Assay and measurement design](model_plans_crossPanelProtocol.md)
+
+Keep the published measured-panel residual ridge unchanged when network strength is zero. With a graph, connect the two measured-input regression coefficients across related hidden programs. Each positive edge penalizes differences between the corresponding coefficients and each negative edge penalizes their sum. Apply this term only to the two central measurement slopes. Keep the remaining nine parent-feature coefficients, intercept treatment, target scales, raw addition, parent measurements and ridge shrinkage identical across arms. This asks whether hidden programs with reproducible associations can usefully share information about how they respond to a given measured central score.
+
+## Build graphs using training pairs only
+
+For each inner and outer training scope, compute departures of each hidden program from its two parents in the two independent cell halves. For each possible hidden-program pair compute its Pearson correlation across training pairs from A to B and again from B to A. Disallow links between programs sharing a retained marker ID. Require a common sign and an absolute mean correlation of at least 0.20. Keep the union of each program's strongest two eligible links, with strength given by the smaller absolute correlation. Apply the common sign. Normalize the signed Laplacian to mean weighted degree one. This is an association network estimated in training.
+
+Generate 20 seeded rewirings per scope. Swap endpoints between edges of the same sign, preserving each node's positive and negative degrees and the weight distribution within each sign. Respect marker exclusions and simple-graph constraints. Record the fraction of original edges replaced and disclose constraints when some links cannot move. Relearn the real graph and regenerate the corresponding nulls using only the training pairs of each inner fold.
+
+## Fit and score
+
+For each outer fold and graph arm choose a single strength from 0, 0.01, 0.1, 1 and 10, minimizing average inner held-out standardized ridge MAE across endpoints and the two orientations. Resolve ties in favor of the smaller penalty. Retain the existing ridge penalty of 0.1. Evaluate the real graph, the no-graph arm, and every rewiring under identical rules. As a secondary comparison, apply the existing repeatability-penalized ensemble using the graph strength chosen by ridge and program weights learned from inner predictions and ten parent partitions. Verify that graph strength zero reproduces the previous measured ridge and ensemble forecasts.
+
+Primary comparisons are real graph against no graph and real graph against the mean **loss** across 20 separately tuned rewires. First average absolute error divided by the hidden score’s frozen single-response scale across programs and both orientations of the same pair. Use 4,000 paired whole-pair bootstrap draws for intervals conditional on these fitted development predictions. Positive gain favors the real graph. Report each rewiring’s overall score, tuned strength per fold, program groups, and the influence of shared gene targets. Inspect error on hidden-program correlation matrices separately from individual predictions. The nulls are matched algorithmic controls, and the bootstrap intervals do not address transfer to a new screen.
+
+## Network illustration
+
+Use the same 32-node layout across screens, grouping the hidden readouts by the six previously defined biological groups. For hidden-to-hidden links display those present with the same sign in at least four of five outer training folds. Sort by frequency then mean absolute weight, breaking ties by the program names. Show at most two per unordered pair of groups and 14 overall per screen. Retain the full union in the edge table. The outer training sets overlap, so fold frequency describes stability under pair removal. Distinguish these edges from the previously frozen measured-to-hidden ablation links. If the winning strength is zero the training graph still exists, but its edges do not contribute to that fold’s predictions. [Prior ablation display rule](model_plans_crossPanelLinksDesign.md)

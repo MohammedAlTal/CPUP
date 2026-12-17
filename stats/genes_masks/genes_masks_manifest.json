@@ -1,0 +1,201 @@
+{
+  "version": "norman-matched-masking-v1",
+  "provenance": {
+    "pca_manifest_sha256": "f6a7dc9a7eafdd9af4c905e578a223a0655f9fdcbb47ac9e6a95c16f45d2d4b1",
+    "counts_csr_sha256": "bf935a145fe77ae020e200735d06d072354d3542f2480442a1a4f32a6c5fa31b",
+    "geo_matrix_sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120",
+    "reference_sha256": {
+      "cells.csv": "9ce5907dfd893a697291204f1e6791a715a19239db244a952d7e69ff146260c2",
+      "genes.csv.gz": "3f29ed3b697fa1b7f809dfe987a93368dd387b2fde1d27a703443efa47498491",
+      "ucell-scores.csv.gz": "e7648a83682a827bb04f785bde4b74d5e88d6632f0b14c73c2e7623aed4309f4",
+      "inner-target-folds.csv": "bd26b2e39b6e34fba18f0fdb75e528266bd4b1cea966256cd178bf8780450da9",
+      "target-shifts.csv": "2576631938ca4086531f631dbdb3c1935e2737abcfe4d56bb9e109208b799659",
+      "program-metrics.csv": "36963a1e2557203d2c9ad7925a2b991ff424ddebec79d93ea7af29e86ca2cc6b",
+      "program-relationships.csv": "78ebd40854ad758bfae7823102f9ff6458a037f204589b32e1a3269941078d38"
+    }
+  },
+  "marker_sha256": "28dc9f55f9c934df658d7ba5d38d99e371dcf507e1275d48bb701b4a40eb9a1d",
+  "encoder": {
+    "checkpoint": "wanglab/scGPT-human",
+    "checkpoint_revision": "a24c237737a40f3720f75abb555489e9fe753be6",
+    "source_revision": "cebd6fae655b9c585a4807daa3ac31bb764f06b4",
+    "sha256": {
+      "args.json": "c18e075e018140cb8b2d9029387b9de26607a5ce6a8ccabd6ead70cd76b95d60",
+      "vocab.json": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f",
+      "best_model.pt": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922"
+    },
+    "verified_encoder_tensors": 153,
+    "remapped_qkv_tensors": 24,
+    "precision": "float32",
+    "device": "mps",
+    "torch_version": "2.15.0"
+  },
+  "batch_size": 8,
+  "cache_fingerprints": {
+    "unmasked": {
+      "scgpt": "0bc68539d981ee9ff0481cec9e991c4e52ee641bbe91f1e409be3c1bda8ae87a",
+      "pca": "7a1a162dfa3afc30846fdba5c977c5f5f5316ce31447d302210c6251a3b5ea19"
+    },
+    "markers": {
+      "scgpt": "3adbab31652da2e95fc801bc21e9333a92cdbce0811f300f4df772a08a76f801",
+      "pca": "c2e66ee6558606de09105a4671d32dc2215f7742ce83cb4e7fc75ddcbb944012"
+    },
+    "random_01": {
+      "scgpt": "6db0beb9bdb298f80188af743ec0b6ce8e980ba590b13b6d2928fd44369129bd",
+      "pca": "c6524717d3f4e00b98eef301d4eab7272c0d3102e67be828a6d3dd59821f4bb9"
+    },
+    "random_02": {
+      "scgpt": "57a5dd0979d75b1eac24aeba21effe54f6ab4a405aa61bdbfb32167811804718",
+      "pca": "7374a555347c2680fea18735d99267cb1dff0d23a67fd071dc4ddb40cd6e79c9"
+    },
+    "random_03": {
+      "scgpt": "f29fd614fc70bc9d1277742d7576c90b5319c9555c899299ab4b3d220cf56f07",
+      "pca": "406f8382dfa2d6a755c28f2b2a504add341273652bf9366a5d597f907333300b"
+    }
+  },
+  "cohort": "7,720 cells, 105 single-gene targets, 500 fit and 500 reference controls.",
+  "labels": "Unchanged full-background UCell shifts versus lane-matched reference controls.",
+  "matching": "Seed 4541. Sample from the eight nearest available genes on log mean UMI and log detection (+0.001) in fit controls, excluding the targets, markers and prior matches.",
+  "excluded_symbols": {
+    "unmasked": [],
+    "markers": [
+      "PCNA",
+      "MCM2",
+      "MCM7",
+      "E2F1",
+      "B2M",
+      "HLA-C",
+      "TAP2",
+      "TAPBP",
+      "GAPDH",
+      "ENO1",
+      "ALDOA",
+      "LDHA",
+      "PKM",
+      "PGK1",
+      "TPI1",
+      "HK1",
+      "GPI",
+      "ALAS2",
+      "GYPA",
+      "SLC25A37",
+      "ANK1"
+    ],
+    "random_01": [
+      "CCNG1",
+      "MRFAP1",
+      "TUBB",
+      "CSDE1",
+      "GPSM3",
+      "DPH5",
+      "PCYT1A",
+      "SVBP",
+      "MRPL11",
+      "EIF4A1",
+      "YY1AP1",
+      "HSP90AA1",
+      "BPHL",
+      "HMGN2",
+      "IMPDH2",
+      "CCT8",
+      "REST",
+      "CENPV",
+      "SUMO2",
+      "CDCA2",
+      "UBA52"
+    ],
+    "random_02": [
+      "COX7B",
+      "SOD1",
+      "SF3B1",
+      "DNTTIP1",
+      "RPL27",
+      "MCM3",
+      "FDPS",
+      "TM2D3",
+      "PABPC1",
+      "HNRNPLL",
+      "LMO2",
+      "KIF23",
+      "PPT1",
+      "PLIN2",
+      "GTSF1",
+      "HDDC2",
+      "RELT",
+      "TFRC",
+      "NAP1L1",
+      "NDUFB3",
+      "S100A10"
+    ],
+    "random_03": [
+      "SNRPD1",
+      "C4orf3",
+      "GCSH",
+      "UBE2S",
+      "USP16",
+      "CLSPN",
+      "GALK1",
+      "MCM3AP",
+      "ECE2",
+      "HMGB2",
+      "DERL2",
+      "PSMB5",
+      "KIF5B",
+      "CERS6",
+      "NOC2L",
+      "ETV6",
+      "CCT5",
+      "OAZ1",
+      "NME1",
+      "BRCA2",
+      "SPG21"
+    ]
+  },
+  "tokenization": "Seed 4542 per barcode. Independent priorities and tie draws on the full gene axis. Remove before binning and take the top 1,199 retained expressed genes, plus CLS.",
+  "fits": "Training-only centered 32-PC PCA or frozen 512-D scGPT. Refit standardization and ridge with three inner and five outer target folds on the original assignments.",
+  "ridge_grid": [
+    0.1,
+    1,
+    10
+  ],
+  "pretraining_overlap_with_Norman": "unknown",
+  "contrasts": "5,000 paired resamples of 105 targets, seed 4543. Fits and three control masks fixed.",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.9",
+    "scikit-learn": "1.8.0",
+    "torch": "2.15.0"
+  },
+  "table_rows": {
+    "target_shifts": 4200,
+    "program_metrics": 40,
+    "program_relationships": 60,
+    "cell_predictions": 92200,
+    "outer_fits": 50,
+    "ridge_validation": 12600,
+    "token_audit": 5,
+    "matches": 63,
+    "summary": 12,
+    "contrasts": 138
+  },
+  "sha256": {
+    "cell-predictions.csv.gz": "610aea858e1cbd92801c4d6ce3605f5d9b8ab0db2f284448745810878300a8fa",
+    "contrasts.csv": "ea415ef38808c64d73479193373ae21c36cd40fba3894730437f399135dada7d",
+    "figures/contrasts.png": "3d7754db922d82b4aebb78e571e73022306c5a2ed50a72668e900e2c2bbfa579",
+    "figures/contrasts.svg": "632d6ad4ca6ce98ad5e446da486092c5da0667c035158fb6cd7e2f4a9275f039",
+    "figures/readout.png": "45f1fb0f6d57d8935aabf7afc45143b779ede13dbc2e602bbeaec2b0b3427351",
+    "figures/readout.svg": "c65ae9aac73171972053cadd123b77cbbf9fbe30d6dd667587c822710afddebb",
+    "figures/relationships.png": "3617790eaa941e1c3a68052cc3f6079c66ebebb8d5bd30297f0b7abf6d710972",
+    "figures/relationships.svg": "4ff63aed35f20cd1353775046f96d329ebbfec94bc4f471bbaabf66e36fdc20d",
+    "matches.csv": "14cdaadc6866fe82bba16f75c4fb20da0cb9d49c36a99cd4aa523966e7dcf93d",
+    "outer-fits.csv": "af77ceafc0a60855dcced637bb0fa674d68d6c7422300b82fcd9461074ba934a",
+    "program-metrics.csv": "4fbf82947c8ff0d8a89c68dca70fd3cf6ca313182882d2c967d649fbb38c6811",
+    "program-relationships.csv": "f149decf08b06a48276989dd6bbf79718aa7236569ede0aa6d853d2dadfa3084",
+    "ridge-validation.csv": "7a75f08f8264cf011d5c5fc023ad09f66b06cce06aed81367b5c12d79a3669b3",
+    "summary.csv": "020ca1f491328f913698493a4e59b218ccce5805265f4c0ac4a0ca39a82a6bec",
+    "target-shifts.csv": "7e39630bdaa041da4dca46a6933b10dee7f810636c50288f6b73d978b9c078da",
+    "token-audit.csv": "ce80b0f950e7eb397c48ccf34f413582b2ca535a648bbc34b85198315b91a938"
+  }
+}

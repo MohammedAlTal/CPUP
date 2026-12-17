@@ -1,0 +1,1118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="698.4pt" viewBox="0 0 1152 698.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 698.4 
+L 1152 698.4 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.256 141.887384 
+L 562.231787 141.887384 
+L 562.231787 158.866753 
+L 32.256 158.866753 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #ecf1f0"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 299.652874 165.822157 
+L 325.862586 165.822157 
+L 325.862586 174.414127 
+L 299.652874 174.414127 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 299.652874 165.822157 
+L 325.862586 165.822157 
+L 325.862586 174.414127 
+L 299.652874 174.414127 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 299.652874 186.279228 
+L 347.157977 186.279228 
+L 347.157977 194.871197 
+L 299.652874 194.871197 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 299.652874 186.279228 
+L 347.157977 186.279228 
+L 347.157977 194.871197 
+L 299.652874 194.871197 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 299.652874 206.736299 
+L 340.605549 206.736299 
+L 340.605549 215.328268 
+L 299.652874 215.328268 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 299.652874 206.736299 
+L 340.605549 206.736299 
+L 340.605549 215.328268 
+L 299.652874 215.328268 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 299.652874 227.193369 
+L 306.205302 227.193369 
+L 306.205302 235.785339 
+L 299.652874 235.785339 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 299.652874 227.193369 
+L 306.205302 227.193369 
+L 306.205302 235.785339 
+L 299.652874 235.785339 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 299.652874 247.65044 
+L 376.643902 247.65044 
+L 376.643902 256.24241 
+L 299.652874 256.24241 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 299.652874 247.65044 
+L 376.643902 247.65044 
+L 376.643902 256.24241 
+L 299.652874 256.24241 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 299.652874 268.107511 
+L 340.605549 268.107511 
+L 340.605549 276.699481 
+L 299.652874 276.699481 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 299.652874 268.107511 
+L 340.605549 268.107511 
+L 340.605549 276.699481 
+L 299.652874 276.699481 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 299.652874 288.564582 
+L 325.862586 288.564582 
+L 325.862586 297.156552 
+L 299.652874 297.156552 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 299.652874 288.564582 
+L 325.862586 288.564582 
+L 325.862586 297.156552 
+L 299.652874 297.156552 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 299.652874 309.021653 
+L 370.091474 309.021653 
+L 370.091474 317.613623 
+L 299.652874 317.613623 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 299.652874 309.021653 
+L 370.091474 309.021653 
+L 370.091474 317.613623 
+L 299.652874 317.613623 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 32.256 330.501577 
+L 562.231787 330.501577 
+L 562.231787 347.480946 
+L 32.256 347.480946 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #ecf1f0"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 299.652874 354.43635 
+L 327.500693 354.43635 
+L 327.500693 363.02832 
+L 299.652874 363.02832 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 299.652874 354.43635 
+L 327.500693 354.43635 
+L 327.500693 363.02832 
+L 299.652874 363.02832 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 299.652874 374.893421 
+L 360.262832 374.893421 
+L 360.262832 383.485391 
+L 299.652874 383.485391 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 299.652874 374.893421 
+L 360.262832 374.893421 
+L 360.262832 383.485391 
+L 299.652874 383.485391 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 299.652874 395.350492 
+L 314.395837 395.350492 
+L 314.395837 403.942462 
+L 299.652874 403.942462 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 299.652874 395.350492 
+L 314.395837 395.350492 
+L 314.395837 403.942462 
+L 299.652874 403.942462 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 299.652874 415.807563 
+L 322.586372 415.807563 
+L 322.586372 424.399533 
+L 299.652874 424.399533 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 299.652874 415.807563 
+L 322.586372 415.807563 
+L 322.586372 424.399533 
+L 299.652874 424.399533 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 299.652874 436.264634 
+L 316.033944 436.264634 
+L 316.033944 444.856603 
+L 299.652874 444.856603 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 299.652874 436.264634 
+L 316.033944 436.264634 
+L 316.033944 444.856603 
+L 299.652874 444.856603 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 299.652874 456.721705 
+L 347.157977 456.721705 
+L 347.157977 465.313674 
+L 299.652874 465.313674 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 299.652874 456.721705 
+L 345.51987 456.721705 
+L 345.51987 465.313674 
+L 299.652874 465.313674 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 299.652874 477.178775 
+L 319.310158 477.178775 
+L 319.310158 485.770745 
+L 299.652874 485.770745 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 299.652874 477.178775 
+L 317.672051 477.178775 
+L 317.672051 485.770745 
+L 299.652874 485.770745 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 299.652874 497.635846 
+L 312.75773 497.635846 
+L 312.75773 506.227816 
+L 299.652874 506.227816 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 299.652874 497.635846 
+L 312.75773 497.635846 
+L 312.75773 506.227816 
+L 299.652874 506.227816 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 299.652874 518.092917 
+L 319.310158 518.092917 
+L 319.310158 526.684887 
+L 299.652874 526.684887 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 299.652874 518.092917 
+L 319.310158 518.092917 
+L 319.310158 526.684887 
+L 299.652874 526.684887 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 299.652874 538.549988 
+L 322.586372 538.549988 
+L 322.586372 547.141958 
+L 299.652874 547.141958 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 299.652874 538.549988 
+L 320.948265 538.549988 
+L 320.948265 547.141958 
+L 299.652874 547.141958 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 299.652874 559.007059 
+L 330.776907 559.007059 
+L 330.776907 567.599029 
+L 299.652874 567.599029 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 299.652874 559.007059 
+L 330.776907 559.007059 
+L 330.776907 567.599029 
+L 299.652874 567.599029 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 299.652874 579.46413 
+L 320.948265 579.46413 
+L 320.948265 588.0561 
+L 299.652874 588.0561 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 299.652874 579.46413 
+L 320.948265 579.46413 
+L 320.948265 588.0561 
+L 299.652874 588.0561 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 299.652874 599.921201 
+L 332.415014 599.921201 
+L 332.415014 608.51317 
+L 299.652874 608.51317 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 299.652874 599.921201 
+L 332.415014 599.921201 
+L 332.415014 608.51317 
+L 299.652874 608.51317 
+z
+" clip-path="url(#pd9bb55c096)" style="fill: #17736c"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="32.256" y="131.658849" transform="rotate(-0 32.256 131.658849)">Program</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="299.652874" y="131.658849" transform="rotate(-0 299.652874 131.658849)">Marker count</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="439.373764" y="131.658849" transform="rotate(-0 439.373764 131.658849)">Kept / shared</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="516.461151" y="131.658849" transform="rotate(-0 516.461151 131.658849)">Review</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #184e53" x="35.628573" y="153.676268" transform="rotate(-0 35.628573 153.676268)">Cell cycle and DNA maintenance</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="172.767142" transform="rotate(-0 35.146777 172.767142)">Condensin and cohesin</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="172.739548" transform="rotate(-0 444.191725 172.739548)">16 / 16</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="172.46361" transform="rotate(-0 516.461151 172.46361)">Routine</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="193.224213" transform="rotate(-0 35.146777 193.224213)">DNA repair pathway</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="193.196619" transform="rotate(-0 444.191725 193.196619)">29 / 29</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="192.920681" transform="rotate(-0 516.461151 192.920681)">Routine</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="213.681283" transform="rotate(-0 35.146777 213.681283)">DNA replication machinery</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="213.65369" transform="rotate(-0 444.191725 213.65369)">25 / 25</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="213.377752" transform="rotate(-0 516.461151 213.377752)">Routine</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="234.138354" transform="rotate(-0 35.146777 234.138354)">G1/S replication</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="234.110761" transform="rotate(-0 444.191725 234.110761)">4 / 4</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="233.834823" transform="rotate(-0 516.461151 233.834823)">Priority</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="254.595425" transform="rotate(-0 35.146777 254.595425)">G2 and mitotic</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="254.567831" transform="rotate(-0 444.191725 254.567831)">47 / 47</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="254.291894" transform="rotate(-0 516.461151 254.291894)">Priority</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="275.052496" transform="rotate(-0 35.146777 275.052496)">Kinetochore and checkpoint</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="275.024902" transform="rotate(-0 444.191725 275.024902)">25 / 25</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="274.748965" transform="rotate(-0 516.461151 274.748965)">Routine</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="295.509567" transform="rotate(-0 35.146777 295.509567)">Origin licensing</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="295.481973" transform="rotate(-0 444.191725 295.481973)">16 / 16</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="295.206036" transform="rotate(-0 516.461151 295.206036)">Priority</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="315.966638" transform="rotate(-0 35.146777 315.966638)">S phase</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="315.939044" transform="rotate(-0 444.191725 315.939044)">43 / 43</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="315.663107" transform="rotate(-0 516.461151 315.663107)">Priority</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #184e53" x="35.628573" y="342.290462" transform="rotate(-0 35.628573 342.290462)">Metabolism and organelles</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="361.381335" transform="rotate(-0 35.146777 361.381335)">Cholesterol synthesis</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="361.353741" transform="rotate(-0 444.191725 361.353741)">17 / 17</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="361.077804" transform="rotate(-0 516.461151 361.077804)">Priority</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="381.838406" transform="rotate(-0 35.146777 381.838406)">Complex I subunit</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="381.810812" transform="rotate(-0 444.191725 381.810812)">37 / 37</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="381.534875" transform="rotate(-0 516.461151 381.534875)">Routine</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="402.295477" transform="rotate(-0 35.146777 402.295477)">Glycolytic enzyme</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="402.267883" transform="rotate(-0 444.191725 402.267883)">9 / 9</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="401.991946" transform="rotate(-0 516.461151 401.991946)">Routine</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="422.752548" transform="rotate(-0 35.146777 422.752548)">Iron and heme handling</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="422.724954" transform="rotate(-0 444.191725 422.724954)">14 / 14</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="422.449016" transform="rotate(-0 516.461151 422.449016)">Priority</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="443.209619" transform="rotate(-0 35.146777 443.209619)">Lipid synthesis</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="443.182025" transform="rotate(-0 444.191725 443.182025)">10 / 10</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="442.906087" transform="rotate(-0 516.461151 442.906087)">Routine</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="463.666689" transform="rotate(-0 35.146777 463.666689)">Lysosome and acidification machinery</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="463.639096" transform="rotate(-0 444.191725 463.639096)">28 / 29</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="463.363158" transform="rotate(-0 516.461151 463.363158)">Priority</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="484.12376" transform="rotate(-0 35.146777 484.12376)">Mitochondrial biogenesis</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="484.096167" transform="rotate(-0 444.191725 484.096167)">11 / 12</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="483.820229" transform="rotate(-0 516.461151 483.820229)">Routine</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="504.580831" transform="rotate(-0 35.146777 504.580831)">Pentose phosphate and NADPH enzyme</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="504.553237" transform="rotate(-0 444.191725 504.553237)">8 / 8</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="504.2773" transform="rotate(-0 516.461151 504.2773)">Priority</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="525.037902" transform="rotate(-0 35.146777 525.037902)">Purine synthesis</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="525.010308" transform="rotate(-0 444.191725 525.010308)">12 / 12</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="524.734371" transform="rotate(-0 516.461151 524.734371)">Routine</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="545.494973" transform="rotate(-0 35.146777 545.494973)">Pyrimidine and dNTP synthesis</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="545.467379" transform="rotate(-0 444.191725 545.467379)">13 / 14</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="545.191442" transform="rotate(-0 516.461151 545.191442)">Routine</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="565.952044" transform="rotate(-0 35.146777 565.952044)">Respiratory complexes III and IV</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="565.92445" transform="rotate(-0 444.191725 565.92445)">19 / 19</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="565.648513" transform="rotate(-0 516.461151 565.648513)">Priority</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="586.409115" transform="rotate(-0 35.146777 586.409115)">Serine glycine and one-carbon</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="586.381521" transform="rotate(-0 444.191725 586.381521)">13 / 13</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="516.461151" y="586.105583" transform="rotate(-0 516.461151 586.105583)">Routine</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="35.146777" y="606.866186" transform="rotate(-0 35.146777 606.866186)">TCA cycle enzyme</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="444.191725" y="606.838592" transform="rotate(-0 444.191725 606.838592)">20 / 20</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="516.461151" y="606.562654" transform="rotate(-0 516.461151 606.562654)">Priority</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_46">
+    <path d="M 596.680213 141.887384 
+L 1126.656 141.887384 
+L 1126.656 158.866753 
+L 596.680213 158.866753 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #ecf1f0"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 864.077087 165.822157 
+L 885.372478 165.822157 
+L 885.372478 174.414127 
+L 864.077087 174.414127 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 864.077087 165.822157 
+L 885.372478 165.822157 
+L 885.372478 174.414127 
+L 864.077087 174.414127 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 864.077087 186.279228 
+L 885.372478 186.279228 
+L 885.372478 194.871197 
+L 864.077087 194.871197 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 864.077087 186.279228 
+L 885.372478 186.279228 
+L 885.372478 194.871197 
+L 864.077087 194.871197 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 864.077087 206.736299 
+L 883.734371 206.736299 
+L 883.734371 215.328268 
+L 864.077087 215.328268 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 864.077087 206.736299 
+L 883.734371 206.736299 
+L 883.734371 215.328268 
+L 864.077087 215.328268 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 864.077087 227.193369 
+L 880.458157 227.193369 
+L 880.458157 235.785339 
+L 864.077087 235.785339 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 864.077087 227.193369 
+L 880.458157 227.193369 
+L 880.458157 235.785339 
+L 864.077087 235.785339 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 864.077087 247.65044 
+L 885.372478 247.65044 
+L 885.372478 256.24241 
+L 864.077087 256.24241 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 864.077087 247.65044 
+L 885.372478 247.65044 
+L 885.372478 256.24241 
+L 864.077087 256.24241 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 864.077087 268.107511 
+L 914.858404 268.107511 
+L 914.858404 276.699481 
+L 864.077087 276.699481 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 864.077087 268.107511 
+L 914.858404 268.107511 
+L 914.858404 276.699481 
+L 864.077087 276.699481 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 864.077087 288.564582 
+L 896.839227 288.564582 
+L 896.839227 297.156552 
+L 864.077087 297.156552 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 864.077087 288.564582 
+L 896.839227 288.564582 
+L 896.839227 297.156552 
+L 864.077087 297.156552 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 596.680213 310.044506 
+L 1126.656 310.044506 
+L 1126.656 327.023875 
+L 596.680213 327.023875 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #ecf1f0"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 864.077087 333.979279 
+L 919.772725 333.979279 
+L 919.772725 342.571249 
+L 864.077087 342.571249 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 864.077087 333.979279 
+L 919.772725 333.979279 
+L 919.772725 342.571249 
+L 864.077087 342.571249 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 864.077087 354.43635 
+L 988.573218 354.43635 
+L 988.573218 363.02832 
+L 864.077087 363.02832 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 864.077087 354.43635 
+L 988.573218 354.43635 
+L 988.573218 363.02832 
+L 864.077087 363.02832 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 864.077087 374.893421 
+L 978.744576 374.893421 
+L 978.744576 383.485391 
+L 864.077087 383.485391 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 864.077087 374.893421 
+L 978.744576 374.893421 
+L 978.744576 383.485391 
+L 864.077087 383.485391 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 864.077087 395.350492 
+L 942.706222 395.350492 
+L 942.706222 403.942462 
+L 864.077087 403.942462 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 864.077087 395.350492 
+L 942.706222 395.350492 
+L 942.706222 403.942462 
+L 864.077087 403.942462 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 864.077087 415.807563 
+L 921.410832 415.807563 
+L 921.410832 424.399533 
+L 864.077087 424.399533 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 864.077087 415.807563 
+L 921.410832 415.807563 
+L 921.410832 424.399533 
+L 864.077087 424.399533 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 864.077087 436.264634 
+L 909.944083 436.264634 
+L 909.944083 444.856603 
+L 864.077087 444.856603 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 864.077087 436.264634 
+L 909.944083 436.264634 
+L 909.944083 444.856603 
+L 864.077087 444.856603 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 864.077087 456.721705 
+L 896.839227 456.721705 
+L 896.839227 465.313674 
+L 864.077087 465.313674 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 864.077087 456.721705 
+L 896.839227 456.721705 
+L 896.839227 465.313674 
+L 864.077087 465.313674 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 596.680213 478.201629 
+L 1126.656 478.201629 
+L 1126.656 495.180998 
+L 596.680213 495.180998 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #ecf1f0"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 864.077087 502.136402 
+L 885.372478 502.136402 
+L 885.372478 510.728372 
+L 864.077087 510.728372 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 864.077087 502.136402 
+L 885.372478 502.136402 
+L 885.372478 510.728372 
+L 864.077087 510.728372 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 864.077087 522.593473 
+L 872.267622 522.593473 
+L 872.267622 531.185443 
+L 864.077087 531.185443 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 864.077087 522.593473 
+L 872.267622 522.593473 
+L 872.267622 531.185443 
+L 864.077087 531.185443 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_81">
+    <path d="M 864.077087 543.050544 
+L 872.267622 543.050544 
+L 872.267622 551.642513 
+L 864.077087 551.642513 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_82">
+    <path d="M 864.077087 543.050544 
+L 870.629515 543.050544 
+L 870.629515 551.642513 
+L 864.077087 551.642513 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #17736c"/>
+   </g>
+   <g id="patch_83">
+    <path d="M 864.077087 563.507614 
+L 870.629515 563.507614 
+L 870.629515 572.099584 
+L 864.077087 572.099584 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #e5d5b9"/>
+   </g>
+   <g id="patch_84">
+    <path d="M 864.077087 563.507614 
+L 868.991408 563.507614 
+L 868.991408 572.099584 
+L 864.077087 572.099584 
+z
+" clip-path="url(#p1c46a8e9f2)" style="fill: #a03532"/>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="596.680213" y="131.658849" transform="rotate(-0 596.680213 131.658849)">Program</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="864.077087" y="131.658849" transform="rotate(-0 864.077087 131.658849)">Marker count</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1003.797977" y="131.658849" transform="rotate(-0 1003.797977 131.658849)">Kept / shared</text>
+   </g>
+   <g id="text_73">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1080.885364" y="131.658849" transform="rotate(-0 1080.885364 131.658849)">Review</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #184e53" x="600.052786" y="153.719237" transform="rotate(-0 600.052786 153.719237)">Stress and proteostasis</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="172.767142" transform="rotate(-0 599.57099 172.767142)">Antioxidant response</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="172.739548" transform="rotate(-0 1008.615938 172.739548)">13 / 13</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="172.46361" transform="rotate(-0 1080.885364 172.46361)">Priority</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="193.224213" transform="rotate(-0 599.57099 193.224213)">Apoptosis regulator</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="193.196619" transform="rotate(-0 1008.615938 193.196619)">13 / 13</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="192.920681" transform="rotate(-0 1080.885364 192.920681)">Priority</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="213.681283" transform="rotate(-0 599.57099 213.681283)">Heat shock and chaperone</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="213.65369" transform="rotate(-0 1008.615938 213.65369)">12 / 12</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="213.377752" transform="rotate(-0 1080.885364 213.377752)">Priority</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="234.138354" transform="rotate(-0 599.57099 234.138354)">Hypoxia-responsive</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="234.110761" transform="rotate(-0 1008.615938 234.110761)">10 / 10</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="233.834823" transform="rotate(-0 1080.885364 233.834823)">Priority</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="254.595425" transform="rotate(-0 599.57099 254.595425)">Integrated stress response</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="254.567831" transform="rotate(-0 1008.615938 254.567831)">13 / 13</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="254.291894" transform="rotate(-0 1080.885364 254.291894)">Routine</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="275.052496" transform="rotate(-0 599.57099 275.052496)">Proteasome subunit</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="275.024902" transform="rotate(-0 1008.615938 275.024902)">31 / 31</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="274.748965" transform="rotate(-0 1080.885364 274.748965)">Routine</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="295.509567" transform="rotate(-0 599.57099 295.509567)">Unfolded protein response</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="295.481973" transform="rotate(-0 1008.615938 295.481973)">20 / 20</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="295.206036" transform="rotate(-0 1080.885364 295.206036)">Routine</text>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #184e53" x="600.052786" y="321.833391" transform="rotate(-0 600.052786 321.833391)">RNA and protein synthesis</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="340.924264" transform="rotate(-0 599.57099 340.924264)">Basal transcription machinery</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="340.896671" transform="rotate(-0 1008.615938 340.896671)">34 / 34</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="340.620733" transform="rotate(-0 1080.885364 340.620733)">Priority</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="361.381335" transform="rotate(-0 599.57099 361.381335)">Cytosolic ribosomal protein</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="361.353741" transform="rotate(-0 1008.615938 361.353741)">76 / 76</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="361.077804" transform="rotate(-0 1080.885364 361.077804)">Routine</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="381.838406" transform="rotate(-0 599.57099 381.838406)">Mitochondrial ribosome</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="381.810812" transform="rotate(-0 1008.615938 381.810812)">70 / 70</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="381.534875" transform="rotate(-0 1080.885364 381.534875)">Routine</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="402.295477" transform="rotate(-0 599.57099 402.295477)">Ribosome biogenesis</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="402.267883" transform="rotate(-0 1008.615938 402.267883)">48 / 48</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="401.991946" transform="rotate(-0 1080.885364 401.991946)">Routine</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="422.752548" transform="rotate(-0 599.57099 422.752548)">Spliceosome component</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="422.724954" transform="rotate(-0 1008.615938 422.724954)">35 / 35</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="422.449016" transform="rotate(-0 1080.885364 422.449016)">Routine</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="443.209619" transform="rotate(-0 599.57099 443.209619)">Translation factor</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="443.182025" transform="rotate(-0 1008.615938 443.182025)">28 / 28</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="442.906087" transform="rotate(-0 1080.885364 442.906087)">Priority</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="463.666689" transform="rotate(-0 599.57099 463.666689)">tRNA charging enzyme</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="463.639096" transform="rotate(-0 1008.615938 463.639096)">20 / 20</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5a6570" x="1080.885364" y="463.363158" transform="rotate(-0 1080.885364 463.363158)">Routine</text>
+   </g>
+   <g id="text_118">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #184e53" x="600.052786" y="490.033482" transform="rotate(-0 600.052786 490.033482)">Transcriptional responses</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="509.081387" transform="rotate(-0 599.57099 509.081387)">Growth-associated MYC target</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="509.053793" transform="rotate(-0 1008.615938 509.053793)">13 / 13</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="508.777856" transform="rotate(-0 1080.885364 508.777856)">Priority</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="529.538458" transform="rotate(-0 599.57099 529.538458)">Immediate early response</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="529.510864" transform="rotate(-0 1008.615938 529.510864)">5 / 5</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="529.234926" transform="rotate(-0 1080.885364 529.234926)">Priority</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="549.995529" transform="rotate(-0 599.57099 549.995529)">NF-kB associated response</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="549.967935" transform="rotate(-0 1008.615938 549.967935)">4 / 5</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="1080.885364" y="549.691997" transform="rotate(-0 1080.885364 549.691997)">Priority</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="599.57099" y="570.452599" transform="rotate(-0 599.57099 570.452599)">TGF-beta and SMAD associated</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="1008.615938" y="570.425006" transform="rotate(-0 1008.615938 570.425006)">3 / 4</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a03532" x="1080.885364" y="570.149068" transform="rotate(-0 1080.885364 570.149068)">Fail</text>
+   </g>
+  </g>
+  <g id="text_131">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="32.256" y="30.7296" transform="rotate(-0 32.256 30.7296)">Marker coverage across 39 shared manual programs</text>
+  </g>
+  <g id="text_132">
+   <text style="font-size: 13.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1b2a39" x="32.256" y="60.7608" transform="rotate(-0 32.256 60.7608)">The two screens use identical retained markers. Each bar compares the retained count with the source intersection.</text>
+  </g>
+  <g id="text_133">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17736c" x="32.256" y="90.0936" transform="rotate(-0 32.256 90.0936)">TEAL  retained markers</text>
+  </g>
+  <g id="text_134">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="289.152" y="90.0936" transform="rotate(-0 289.152 90.0936)">SAND  shared markers removed</text>
+  </g>
+  <g id="text_135">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #875213" x="610.56" y="90.0936" transform="rotate(-0 610.56 90.0936)">Priority  biological review</text>
+  </g>
+  <g id="text_136">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a03532" x="892.8" y="90.0936" transform="rotate(-0 892.8 90.0936)">Fail  fewer than four retained</text>
+  </g>
+  <g id="text_137">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a5962" x="32.256" y="680.94" transform="rotate(-0 32.256 680.94)">S controls included 2,425 Norman K562 and 142 Wessels THP-1 cells. Retained markers need 1 CPM, 5% detection, unique endogenous mapping and no direct targeting in either screen.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd9bb55c096">
+   <rect x="32.256" y="129.204" width="529.975787" height="519.6096"/>
+  </clipPath>
+  <clipPath id="p1c46a8e9f2">
+   <rect x="596.680213" y="129.204" width="529.975787" height="519.6096"/>
+  </clipPath>
+ </defs>
+</svg>

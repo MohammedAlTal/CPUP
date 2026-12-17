@@ -1,0 +1,36 @@
+{
+  "source_adata": "norman_2019_raw.h5ad",
+  "half_seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "cells": {
+    "single": 47269,
+    "S_control": 2425
+  },
+  "unique_genes": 7089,
+  "targets": 105,
+  "control_lanes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "sha256": {
+    "norman.npz": "22ff408afb3e3b4d65ebdcc49efc252fdefd323b1281893bf0c17b059b3b9c1a",
+    "norman-memberships.csv": "40c5c1961b53217b0a6268399ce44ed0a6cb3ade0339a2ae00d9056e560652c2",
+    "control-genes.csv": "1e089a85388b97976b063eeb2991b76ddd33d296c240e159a41c7e3fa0a20294"
+  }
+}

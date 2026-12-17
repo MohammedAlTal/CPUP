@@ -1,0 +1,70 @@
+{
+  "version": "k562-review-v1",
+  "status": "recommended_pending_team_review",
+  "release": "GSE133344 filtered",
+  "inputs": {
+    "GSE133344_filtered_genes.tsv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_genes.tsv.gz",
+      "bytes": 264791,
+      "sha256": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d"
+    },
+    "GSE133344_filtered_barcodes.tsv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_barcodes.tsv.gz",
+      "bytes": 429928,
+      "sha256": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66"
+    },
+    "GSE133344_filtered_cell_identities.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_cell_identities.csv.gz",
+      "bytes": 1956905,
+      "sha256": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4"
+    },
+    "GSE133344_filtered_matrix.mtx.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE133nnn/GSE133344/suppl/GSE133344_filtered_matrix.mtx.gz",
+      "bytes": 1130430845,
+      "sha256": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+    }
+  },
+  "reference": {
+    "pool": "S",
+    "seed": 4480,
+    "minimum_cpm": 1,
+    "minimum_detection_percent": 5,
+    "exclude_direct_screen_targets": true,
+    "minimum_markers_for_score": 4
+  },
+  "counts": {
+    "matrix": {
+      "n_features": 33694,
+      "n_barcodes": 111668,
+      "n_entries": 362199631,
+      "total_umis": 1637823858
+    },
+    "marker_count": 57,
+    "row_count": 49694,
+    "single_cells": 47269,
+    "single_targets": 105,
+    "s_controls": 2425,
+    "s_total_umis": 37451405,
+    "seed": 4480,
+    "sha256": "d3d5cc9eb9a89d511f9b9d369dee87c8f0fd2d03e0aca8e5ab57566d436df19f",
+    "bytes": 2372922
+  },
+  "files": {
+    "single-and-control-counts.csv.gz": {
+      "bytes": 2372922,
+      "sha256": "d3d5cc9eb9a89d511f9b9d369dee87c8f0fd2d03e0aca8e5ab57566d436df19f"
+    },
+    "panels.json": {
+      "bytes": 8286,
+      "sha256": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c"
+    },
+    "marker-decisions.csv": {
+      "bytes": 15997,
+      "sha256": "98ea01b96d6e5b9923c9f90a9f5240b28ea1de073cfa6b22e3717e977ae82518"
+    },
+    "s-control-evidence.csv": {
+      "bytes": 8335,
+      "sha256": "e23db42325b0b4ce449298f04590a23c22d95d0a0663d4e9a34911ea2158f1d3"
+    }
+  }
+}

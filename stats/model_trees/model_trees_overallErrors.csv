@@ -1,0 +1,7 @@
+role,model,n_pairs,n_programs,n_pair_programs,mae
+primary,addition,104,32,3328,0.622197260011216
+primary,calibrated,104,32,3328,0.540328489177662
+primary,nonlinear,104,32,3328,0.552405610358967
+sensitivity,addition,104,7,728,0.720359304422037
+sensitivity,calibrated,104,7,728,0.608537167385592
+sensitivity,nonlinear,104,7,728,0.630046969440641

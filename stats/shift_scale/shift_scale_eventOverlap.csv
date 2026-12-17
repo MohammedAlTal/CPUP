@@ -1,0 +1,17 @@
+role,comparison,direction,reference_large,n_pairs_reference_large,persistent,n_pairs_persistent,n_programs_persistent,n_persistent_clipped,reference_only_ordinary,reference_flips,reference_other_mixed,comparison_large,n_pairs_comparison_large,comparison_only_ordinary,comparison_flips
+primary,common_log,above,187,42,171,39,29,5,16,0,0,232,48,61,0
+primary,common_log,below,170,57,124,46,24,0,46,0,0,129,49,5,0
+sensitivity,common_log,above,47,31,44,30,7,0,3,0,0,61,37,17,0
+sensitivity,common_log,below,30,25,18,16,4,0,12,0,0,19,16,1,0
+primary,native,above,187,42,137,31,28,5,49,1,0,236,51,98,1
+primary,native,below,170,57,87,40,21,0,82,1,0,121,53,33,1
+sensitivity,native,above,47,31,32,21,7,0,15,0,0,56,34,23,1
+sensitivity,native,below,30,25,11,11,3,0,18,1,0,21,18,10,0
+primary,common_cpm,above,212,50,190,47,31,4,22,0,0,236,51,46,0
+primary,common_cpm,below,141,55,116,51,25,1,25,0,0,121,53,5,0
+sensitivity,common_cpm,above,47,29,41,28,7,0,6,0,0,56,34,15,0
+sensitivity,common_cpm,below,30,24,19,16,3,0,11,0,0,21,18,2,0
+primary,strict,above,187,42,115,30,28,4,9,2,61,,,,
+primary,strict,below,170,57,77,36,20,0,32,1,60,,,,
+sensitivity,strict,above,47,31,21,16,5,0,1,0,25,,,,
+sensitivity,strict,below,30,25,8,8,2,0,7,1,14,,,,

@@ -1,0 +1,16 @@
+{
+  "lower": -0.21388566493988037,
+  "max_discrepancy": 4.551914400963142e-15,
+  "n_complete_coordinates": 124000,
+  "n_complete_labels": 5035,
+  "n_heldout_labels_per_split": [
+    2539,
+    2129,
+    2708,
+    1746,
+    3088
+  ],
+  "reference_sha256": "fb52f2f48198ff0c7400b8a3b47f29ecdd224e39d765558d094a21b5a4f5a1e5",
+  "upper": 0.20170366764068604,
+  "verified_curve_points": 808
+}

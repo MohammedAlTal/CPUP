@@ -1,0 +1,81 @@
+endpoint_group,model,reference,n_pairs,selected_mae,reference_mae,absolute_gain,percent_gain,ci_low,ci_high,fold_choices,dataset
+All hidden programs,ridge,none,104,0.678196451195,0.704282265636,0.0260858144412,3.70388631291,0.00621510220835,0.0473501419879,cell_cycle|original|original|original|growth,norman
+All hidden programs,ridge,original,104,0.678196451195,0.672361873766,-0.00583457742847,-0.867773390509,-0.0170056171922,0.00519974919142,cell_cycle|original|original|original|growth,norman
+All hidden programs,ensemble,none,104,0.664369957915,0.690862139078,0.0264921811632,3.83465523216,0.00994701655616,0.0439734943501,cell_cycle|original|original|growth|growth,norman
+All hidden programs,ensemble,original,104,0.664369957915,0.663588687792,-0.000781270122439,-0.117734092942,-0.0120689237481,0.0102824124239,cell_cycle|original|original|growth|growth,norman
+Cell cycle and DNA repair,ridge,none,104,0.809193498806,0.813598911124,0.00440541231781,0.541472248497,-0.0403535502014,0.0463531823884,cell_cycle|inflammatory|original|original|inflammatory,norman
+Cell cycle and DNA repair,ridge,original,104,0.809193498806,0.784527080929,-0.0246664178774,-3.14411299202,-0.0607065833139,0.00795292422677,cell_cycle|inflammatory|original|original|inflammatory,norman
+Cell cycle and DNA repair,ridge,overall_training_choice,104,0.809193498806,0.802941988471,-0.0062515103352,-0.778575591383,-0.0291645143775,0.0132719688664,cell_cycle|inflammatory|original|original|inflammatory,norman
+Cell cycle and DNA repair,ensemble,none,104,0.789850206364,0.802075828336,0.0122256219723,1.52424765096,-0.0232931688327,0.0450255773326,cell_cycle|inflammatory|original|original|original,norman
+Cell cycle and DNA repair,ensemble,original,104,0.789850206364,0.780446979875,-0.00940322648903,-1.20485141611,-0.037708741501,0.0163819410036,cell_cycle|inflammatory|original|original|original,norman
+Cell cycle and DNA repair,ensemble,overall_training_choice,104,0.789850206364,0.793229072025,0.00337886566092,0.425963417137,-0.0210309669249,0.028221616512,cell_cycle|inflammatory|original|original|original,norman
+Degradation,ridge,none,104,0.407999821555,0.4407850765,0.0327852549447,7.43792308148,0.0104654076339,0.0559446023836,inflammatory|growth|growth|inflammatory|growth,norman
+Degradation,ridge,original,104,0.407999821555,0.414129093706,0.00612927215079,1.48003901294,-0.0122002643827,0.0253246073156,inflammatory|growth|growth|inflammatory|growth,norman
+Degradation,ridge,overall_training_choice,104,0.407999821555,0.411577314336,0.00357749278133,0.869215249897,-0.0129464930247,0.0206457181182,inflammatory|growth|growth|inflammatory|growth,norman
+Degradation,ensemble,none,104,0.41532819604,0.447858442177,0.0325302461363,7.26351075983,0.0129656494455,0.0531300311042,inflammatory|growth|inflammatory|inflammatory|growth,norman
+Degradation,ensemble,original,104,0.41532819604,0.42826330874,0.0129351126994,3.02036444296,-0.00424524957128,0.030908749954,inflammatory|growth|inflammatory|inflammatory|growth,norman
+Degradation,ensemble,overall_training_choice,104,0.41532819604,0.417465313625,0.00213711758488,0.511926982944,-0.0138521364492,0.0188163082851,inflammatory|growth|inflammatory|inflammatory|growth,norman
+Metabolism,ridge,none,104,0.739188252067,0.765706292408,0.0265180403415,3.46321306282,-0.000245751677008,0.0534341036002,original|growth|growth|original|growth,norman
+Metabolism,ridge,original,104,0.739188252067,0.735445954329,-0.00374229773722,-0.508847416345,-0.0211530983579,0.0138983001965,original|growth|growth|original|growth,norman
+Metabolism,ridge,overall_training_choice,104,0.739188252067,0.737808576229,-0.00137967583796,-0.186996448999,-0.020761231133,0.0175160297025,original|growth|growth|original|growth,norman
+Metabolism,ensemble,none,104,0.724924668893,0.748362431193,0.0234377622998,3.13187318375,0.00382219488402,0.0426831595365,original|growth|original|growth|growth,norman
+Metabolism,ensemble,original,104,0.724924668893,0.719111477472,-0.00581319142155,-0.808385292638,-0.0199301596694,0.0070464628423,original|growth|original|growth|growth,norman
+Metabolism,ensemble,overall_training_choice,104,0.724924668893,0.714538987049,-0.0103856818447,-1.45348008058,-0.0240820742557,0.00172026146104,original|growth|original|growth|growth,norman
+RNA and translation,ridge,none,104,0.521545036783,0.569157387998,0.0476123512153,8.36541038021,0.0228508128705,0.0733942338623,growth|original|growth|growth|growth,norman
+RNA and translation,ridge,original,104,0.521545036783,0.519784621467,-0.00176041531596,-0.338681685308,-0.0172226964795,0.0134908586998,growth|original|growth|growth|growth,norman
+RNA and translation,ridge,overall_training_choice,104,0.521545036783,0.521145935694,-0.00039910108897,-0.0765814451645,-0.0121770663583,0.0115346384688,growth|original|growth|growth|growth,norman
+RNA and translation,ensemble,none,104,0.516248294638,0.559238239072,0.0429899444339,7.68723263724,0.020429093347,0.0660097249113,original|original|growth|growth|growth,norman
+RNA and translation,ensemble,original,104,0.516248294638,0.517752407424,0.00150411278624,0.290508120228,-0.0102585099112,0.0134629138843,original|original|growth|growth|growth,norman
+RNA and translation,ensemble,overall_training_choice,104,0.516248294638,0.516551787967,0.000303493328765,0.0587537079215,-0.00847034306912,0.00858378692683,original|original|growth|growth|growth,norman
+Respiration and mitochondria,ridge,none,104,0.503943966107,0.544506269762,0.0405623036549,7.44937311238,0.0201132057506,0.0611852229542,original|original|original|original|original,norman
+Respiration and mitochondria,ridge,original,104,0.503943966107,0.503943966107,0,0,0,0,original|original|original|original|original,norman
+Respiration and mitochondria,ridge,overall_training_choice,104,0.503943966107,0.511984336661,0.00804037055361,1.57043291716,-0.000843195975668,0.017912394589,original|original|original|original|original,norman
+Respiration and mitochondria,ensemble,none,104,0.511142768603,0.547054455612,0.0359116870092,6.56455434021,0.018821097645,0.053065908021,original|original|original|original|original,norman
+Respiration and mitochondria,ensemble,original,104,0.511142768603,0.511142768603,0,0,0,0,original|original|original|original|original,norman
+Respiration and mitochondria,ensemble,overall_training_choice,104,0.511142768603,0.516907031603,0.00576426300064,1.11514501607,-0.0034698882062,0.0153504976486,original|original|original|original|original,norman
+Stress response,ridge,none,104,1.07574754938,1.08361153966,0.00786399027067,0.725720424975,-0.0236380743692,0.0417768396345,redox_hypoxia|redox_hypoxia|redox_hypoxia|redox_hypoxia|cell_cycle,norman
+Stress response,ridge,original,104,1.07574754938,1.0933401841,0.0175926347142,1.60907236102,-0.015066224434,0.0524126798692,redox_hypoxia|redox_hypoxia|redox_hypoxia|redox_hypoxia|cell_cycle,norman
+Stress response,ridge,overall_training_choice,104,1.07574754938,1.08911676578,0.013369216396,1.22752828861,-0.0197019160684,0.0485262480489,redox_hypoxia|redox_hypoxia|redox_hypoxia|redox_hypoxia|cell_cycle,norman
+Stress response,ensemble,none,104,1.02259408584,1.02516731697,0.00257323112787,0.251005966078,-0.0129358553491,0.0181490323756,cell_cycle|redox_hypoxia|cell_cycle|cell_cycle|cell_cycle,norman
+Stress response,ensemble,original,104,1.02259408584,1.03111853245,0.00852444660857,0.826718397575,-0.00910033274463,0.0262701256463,cell_cycle|redox_hypoxia|cell_cycle|cell_cycle|cell_cycle,norman
+Stress response,ensemble,overall_training_choice,104,1.02259408584,1.01864433665,-0.00394974919446,-0.387745658849,-0.0195134351213,0.0119486871463,cell_cycle|redox_hypoxia|cell_cycle|cell_cycle|cell_cycle,norman
+All hidden programs,ridge,none,136,0.459501838222,0.496798494896,0.0372966566738,7.50740130194,0.0259794587709,0.0486460940605,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+All hidden programs,ridge,original,136,0.459501838222,0.466961014175,0.00745917595357,1.59738730368,-0.000689053960702,0.016056521995,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+All hidden programs,ensemble,none,136,0.460143300365,0.49708089827,0.0369375979048,7.43090270284,0.025645026767,0.0483031860539,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+All hidden programs,ensemble,original,136,0.460143300365,0.467729710831,0.00758641046631,1.62196462842,-0.000733117156666,0.0162393011961,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ridge,none,136,0.447149114884,0.503938794795,0.0567896799106,11.2691621477,0.0339722588325,0.0793088449854,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ridge,original,136,0.447149114884,0.462044340938,0.0148952260537,3.2237654991,-0.00201426648435,0.0310041392639,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ridge,overall_training_choice,136,0.447149114884,0.447149114884,0,0,0,0,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ensemble,none,136,0.447621234207,0.503955378108,0.0563341439012,11.1783991894,0.0339314905275,0.0784424172837,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ensemble,original,136,0.447621234207,0.462751080935,0.0151298467283,3.26954324941,-0.00166652171298,0.0312989470831,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Cell cycle and DNA repair,ensemble,overall_training_choice,136,0.447621234207,0.447621234207,0,0,0,0,cell_cycle|cell_cycle|cell_cycle|cell_cycle|cell_cycle,wessels
+Degradation,ridge,none,136,0.335657697478,0.358239888422,0.0225821909432,6.30365061879,0.00944635255237,0.0359658413917,original|cell_cycle|original|original|original,wessels
+Degradation,ridge,original,136,0.335657697478,0.330998986279,-0.00465871119916,-1.4074699296,-0.0108039206002,0.0015358654645,original|cell_cycle|original|original|original,wessels
+Degradation,ridge,overall_training_choice,136,0.335657697478,0.33380179958,-0.00185589789824,-0.555987984657,-0.0124277725746,0.00898343133097,original|cell_cycle|original|original|original,wessels
+Degradation,ensemble,none,136,0.335657697478,0.358239888422,0.0225821909432,6.30365061879,0.00944635255237,0.0359658413917,original|cell_cycle|original|original|original,wessels
+Degradation,ensemble,original,136,0.335657697478,0.330998986279,-0.00465871119916,-1.4074699296,-0.0108039206002,0.0015358654645,original|cell_cycle|original|original|original,wessels
+Degradation,ensemble,overall_training_choice,136,0.335657697478,0.33380179958,-0.00185589789824,-0.555987984657,-0.0124277725746,0.00898343133097,original|cell_cycle|original|original|original,wessels
+Metabolism,ridge,none,136,0.487192433922,0.539861393659,0.0526689597372,9.75601522092,0.0351447729462,0.0712127772574,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+Metabolism,ridge,original,136,0.487192433922,0.496072692286,0.00888025836425,1.79011231667,-0.00590449215318,0.0247722486974,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+Metabolism,ridge,overall_training_choice,136,0.487192433922,0.485882290684,-0.00131014323771,-0.269642105265,-0.00556034150232,0.00288128233854,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+Metabolism,ensemble,none,136,0.487459617895,0.539592925277,0.0521333073813,9.66159950199,0.0346169687616,0.0709358002763,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+Metabolism,ensemble,original,136,0.487459617895,0.496732759153,0.00927314125773,1.86682699839,-0.00548276140436,0.0250919617958,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+Metabolism,ensemble,overall_training_choice,136,0.487459617895,0.486334314827,-0.00112530306829,-0.231384673873,-0.00533121044806,0.0030155842424,cell_cycle|growth|cell_cycle|cell_cycle|cell_cycle,wessels
+RNA and translation,ridge,none,136,0.443155283006,0.470202831847,0.0270475488405,5.75231517307,0.0164619216737,0.0381930386667,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+RNA and translation,ridge,original,136,0.443155283006,0.448443312897,0.00528802989043,1.17919695497,-0.00647317315298,0.016812107125,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+RNA and translation,ridge,overall_training_choice,136,0.443155283006,0.437314903647,-0.00584037935957,-1.33550887721,-0.0162330508283,0.00488292599416,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+RNA and translation,ensemble,none,136,0.442686419003,0.469801162758,0.0271147437542,5.7715361101,0.0165548775915,0.0382650292551,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+RNA and translation,ensemble,original,136,0.442686419003,0.448151962971,0.00546554396762,1.2195738096,-0.00618731851527,0.0169434304565,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+RNA and translation,ensemble,overall_training_choice,136,0.442686419003,0.436862676307,-0.00582374269694,-1.33308314324,-0.016213806033,0.00483666177554,proteostasis|cell_cycle|proteostasis|cell_cycle|cell_cycle,wessels
+Respiration and mitochondria,ridge,none,136,0.464247708309,0.47676992352,0.0125222152109,2.6264692031,0.00169428031923,0.0233662602996,cell_cycle|cell_cycle|bioenergetics|original|cell_cycle,wessels
+Respiration and mitochondria,ridge,original,136,0.464247708309,0.461001273986,-0.0032464343227,-0.704213742107,-0.0116595054823,0.00538252652038,cell_cycle|cell_cycle|bioenergetics|original|cell_cycle,wessels
+Respiration and mitochondria,ridge,overall_training_choice,136,0.464247708309,0.460971217758,-0.00327649055135,-0.710779854605,-0.00792840038486,0.00138278153267,cell_cycle|cell_cycle|bioenergetics|original|cell_cycle,wessels
+Respiration and mitochondria,ensemble,none,136,0.464144048875,0.477137785815,0.0129937369404,2.72326722525,0.00166174242067,0.0239916001378,cell_cycle|cell_cycle|bioenergetics|cell_cycle|cell_cycle,wessels
+Respiration and mitochondria,ensemble,original,136,0.464144048875,0.463057878099,-0.00108617077592,-0.2345647979,-0.00999416153788,0.00788773646105,cell_cycle|cell_cycle|bioenergetics|cell_cycle|cell_cycle,wessels
+Respiration and mitochondria,ensemble,overall_training_choice,136,0.464144048875,0.461439825467,-0.00270422340751,-0.586040315175,-0.00661313489044,0.00100231022544,cell_cycle|cell_cycle|bioenergetics|cell_cycle|cell_cycle,wessels
+Stress response,ridge,none,136,0.575460784511,0.581821901327,0.0063611168163,1.09330996337,-0.00897410618953,0.0212356089533,original|cell_cycle|bioenergetics|original|original,wessels
+Stress response,ridge,original,136,0.575460784511,0.563992117405,-0.011468667106,-2.03348003493,-0.0217278175823,-0.00195325900457,original|cell_cycle|bioenergetics|original|original,wessels
+Stress response,ridge,overall_training_choice,136,0.575460784511,0.568684528295,-0.00677625621529,-1.19156683155,-0.0194645739958,0.00541164533895,original|cell_cycle|bioenergetics|original|original,wessels
+Stress response,ensemble,none,136,0.574736020795,0.585468301481,0.0107322806866,1.83311046208,-0.00610348761991,0.0279038684314,original|original|bioenergetics|original|original,wessels
+Stress response,ensemble,original,136,0.574736020795,0.565962033204,-0.00877398759043,-1.5502784773,-0.017848475932,-0.000857989324367,original|original|bioenergetics|original|original,wessels
+Stress response,ensemble,overall_training_choice,136,0.574736020795,0.573367673962,-0.00136834683273,-0.238650850906,-0.0149386266068,0.0119719152673,original|original|bioenergetics|original|original,wessels

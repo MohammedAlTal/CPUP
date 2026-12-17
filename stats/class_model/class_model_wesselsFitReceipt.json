@@ -1,0 +1,18 @@
+{
+  "dataset": "wessels",
+  "input_sha256": "b1d8f9acb6a2dd1e9fecc5cfeb1cf5932ae412ce7002f3014ebcfb6dde8b1631",
+  "development_pairs": 136,
+  "prediction_only_pairs": 0,
+  "anchor_count": 32,
+  "native_panel_count": 660,
+  "ridge_lambda": 0.1,
+  "repeatability_lambda": 0.25,
+  "family_components": 3,
+  "partitions": 10,
+  "output_sha256": {
+    "wessels-development-common.csv.gz": "ecb1ba0b30cec66c8c7aa89fe35be02f3f1cf10ac8050590bd1ce77b82fdeeff",
+    "wessels-development-own.csv.gz": "42bdcc82c292d58844f6ba4155d4000b4008d3e32138fa97569f63c41c25873e",
+    "wessels-model-fits.csv.gz": "cfedcb238599b614f03d7aae9ebd74ac261972fa59a52b5613e6324c5472dc1d",
+    "wessels-training-projections.npz": "973c7e12c6264d610ce063a88f7f984fc84733a1d1772d8821515c44ae60fd08"
+  }
+}

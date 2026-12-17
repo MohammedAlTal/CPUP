@@ -1,0 +1,68 @@
+{
+  "quantity": "Equal-weight average of marker log2((condition CPM + .05)/(matched S CPM + .05)).",
+  "reference": "Full library CPM. S-control lane means weighted by the condition's lane library totals.",
+  "selection": "Only frozen S controls and supported single-target RNA rows. No double RNA rows indexed.",
+  "missing": "All 39 columns retained. Blank score = insufficient eligible shared markers.",
+  "input_requirements": [
+    "norman_2019_raw.h5ad",
+    "WesselsSatija2023.h5ad",
+    "GSE213957_THP1-CaRPool-seq_and_GSE213957_HEX293FTstabRNA.tar.gz (only GEXGDO1.features.tsv.gz used)"
+  ],
+  "panel_review_sha256": "07422186fc642138320dc318b32caaddc0be3ca14b9a3e57989f2088eecc0ff2",
+  "seed_range": [
+    4500,
+    4509
+  ],
+  "dimensionality": {
+    "candidate_panels": 39,
+    "scored_panels": 38
+  },
+  "screens": {
+    "norman": {
+      "single_cells": 47269,
+      "target_conditions": 105,
+      "s_controls": 2425,
+      "s_controls_by_lane": {
+        "1": 329,
+        "2": 306,
+        "3": 286,
+        "4": 288,
+        "5": 271,
+        "6": 324,
+        "7": 308,
+        "8": 313
+      },
+      "selected_input_sha256": "7ff6663417a63ecdda98d3b2feff39b651a6c4d82e5a16c0230d2701beac9fa5",
+      "anchor_check": "210 whole and 4,200 half scores reproduce the archived G1/S and glycolysis anchor outputs."
+    },
+    "wessels": {
+      "single_cells": 2146,
+      "target_conditions": 26,
+      "s_controls": 142,
+      "s_controls_by_lane": {
+        "L1": 17,
+        "L2": 40,
+        "L3": 34,
+        "L4": 51
+      },
+      "selected_input_sha256": "497258c480d0d42563c88bfc194a101259bc71f85a17697503a738b176e9592f",
+      "anchor_check": "Eight previously archived summary statistics reproduce for G1/S and glycolysis."
+    }
+  },
+  "output_sha256": {
+    "control-gene-qc.csv": "b537479794ea81f6b68718ce0ece9c24f6707b7c3f316b9d0819b2547c5a109f",
+    "marker-program-weights.csv": "c16b7eae7e60f8d50c572dad17bbb801f4ceeadd2791747f9a815af73609621c",
+    "norman-half-scores.csv.gz": "bcff7436d4a10ed31ad5ad4546d5914e806a8b1c5a8cbcc06ce332efb09de7b0",
+    "norman-marker-shifts.csv.gz": "36412736c3ebd91bb5ad9c50c7dcaea87825220e0d3dc181682afc7bba259f0b",
+    "norman-single-scores.csv": "cd0a1b61d9afb04e1e4e818184084667d9ea8dbf9eff8eac6c66e72d1d9cdc13",
+    "norman-target-support.csv": "21e417201bf9c5097f4fb092de4d97b416867b3bdcdf589dcbac98b188f00cfe",
+    "review-table.csv": "35920aa92197f5dc74a207ca40c02b27c8ae6be393cd6c92c91c16560c821a5e",
+    "single-target-repeatability.png": "838f924dff6e10da418679c00df73e21e225499f3ab3408265fe8da7edcb9128",
+    "single-target-repeatability.svg": "5396c1c2bf993ec0a479e82c355209a26330b787a897c02e7da81bac975c37c8",
+    "technical-review.csv": "95f97df430e11fe03058310eb67d4317a8e1c02b0a3964e9f4aef6b5de5eb659",
+    "wessels-half-scores.csv.gz": "3f808fa35baf3433a501dfb50e99f32bef773e152f68103d6f475fd7f590c33d",
+    "wessels-marker-shifts.csv.gz": "ce5b798317b3a68b8c1ce3ccabe26d9df2d062edd569147db6396031f3a664d4",
+    "wessels-single-scores.csv": "2d4cb988815212e5159544716e75503f7e7ea0ee6625c1982d64dbe4d29b11c4",
+    "wessels-target-support.csv": "18eef7da3dc60179344041c85113f4fb26dfc867d75fe5c83d61276f05593ecd"
+  }
+}

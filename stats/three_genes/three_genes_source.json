@@ -1,0 +1,21 @@
+{
+  "source": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2406nnn/GSM2406677/suppl/",
+  "source_bytes": {
+    "GSM2406677_10X005_barcodes.tsv.gz": 58348,
+    "GSM2406677_10X005_cell_identities.csv.gz": 184186,
+    "GSM2406677_10X005_genes.tsv.gz": 257091,
+    "GSM2406677_10X005_matrix.mtx.txt.gz": 199715348
+  },
+  "source_sha256_compressed": {
+    "GSM2406677_10X005_barcodes.tsv.gz": "0525bc03ebd7ba7c0b7a777ff9a739330fdaa092568363c9e0e7b85ebce15895",
+    "GSM2406677_10X005_cell_identities.csv.gz": "fc9cb6314594345057c1b937fa0c7947399f073196a3104963da609be7b74d14",
+    "GSM2406677_10X005_genes.tsv.gz": "a804084f5c41b55746aea5c932935937f0580aa375b205ecd75f445cb54fd5ad",
+    "GSM2406677_10X005_matrix.mtx.txt.gz": "36392a38e727e5cf3c4c2eff4b0d19f4b16009926aabcc80d002256345c714b4"
+  },
+  "marker_register_sha256": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+  "endpoint_register_sha256": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+  "n_gene_rows": 32738,
+  "n_cell_barcodes": 15006,
+  "n_nonzero_entries": 63553399,
+  "n_assigned_cells": 13494
+}

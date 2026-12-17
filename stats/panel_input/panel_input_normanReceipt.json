@@ -1,0 +1,20 @@
+{
+  "dataset": "norman",
+  "development_pairs": 104,
+  "primary_seed": 4480,
+  "n_partition_seeds": 10,
+  "marker_ids": 749,
+  "center_markers": 13,
+  "max_disjoint_parent_error_vs_prior_scores": 0.0,
+  "max_unsplit_observed_error_vs_prior_scores": 0.0,
+  "max_unmasked_residual_error_vs_prior_scores": 1.0658141036401503e-14,
+  "native_check_measurements": 66560,
+  "output_sha256": {
+    "marker-design.csv": "adadc23b05c2138f78b10ce56623b63137da8f44f0719d0f8571ca395217e5b7",
+    "norman.npz": "08d1df2d6b7be0b66b3a32ab68c9071aa8ae57a2448a0a224f471e0983f59d0f",
+    "norman-partitions.csv": "988108dd6f0e203d57a67f2e28b43c0c340df6cd77c973328e226e8e63af493d"
+  },
+  "prior_family_inputs_sha256": "d7fe12d56d9e0b49d839fa2305e24031d7add8b18e206e1d6668691b3f4853b3",
+  "protocol_commit": "2e24e39",
+  "protocol_sha256": "d217f9375c455a262589d207364f869026ae65b38d5779be7f2d6f4ccb5e3a22"
+}

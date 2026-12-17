@@ -1,0 +1,23 @@
+{
+  "total_assays": 7,
+  "distinct_markers": 91,
+  "n_alternative_markers": 78,
+  "n_hidden_programs": 30,
+  "n_hidden_marker_ids": 736,
+  "hidden_marker_intersection": 0,
+  "shared_between_assays": 0,
+  "native_rna_screens": {
+    "norman": {
+      "n_whitelisted_pairs": 104,
+      "n_barcode_groups_verified": 8,
+      "mean_cells_per_half": 135.96634615384616,
+      "registered_pair_metadata_sha256": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e"
+    },
+    "wessels": {
+      "n_whitelisted_pairs": 136,
+      "n_barcode_groups_verified": 8,
+      "mean_cells_per_half": 96.93014705882354,
+      "registered_pair_metadata_sha256": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3"
+    }
+  }
+}

@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="660pt" height="470pt" viewBox="0 0 660 470" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 470
+L 660 470
+L 660 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="association-oxphos_complex_I--proteasome_core">
+    <path d="M 52 314
+L 52 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.495522; stroke: #237766; stroke-width: 1.010534; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--oxphos_complex_I">
+    <path d="M 542 152
+Q 477.5 91.32 413 70
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.508468; stroke: #237766; stroke-width: 1.061026; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--oxphos_complex_III_IV_V">
+    <path d="M 542 152
+Q 477.5 106.86 413 91
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.545089; stroke: #237766; stroke-width: 1.203847; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--purine_synthesis">
+    <path d="M 542 152
+Q 477.5 197.14 413 213
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.560478; stroke: #237766; stroke-width: 1.263866; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-oxphos_complex_I--oxphos_complex_V">
+    <path d="M 52 314
+L 144 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.562982; stroke: #237766; stroke-width: 1.273631; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--oxphos_complex_III_IV_V">
+    <path d="M 118 152
+Q 182.5 106.86 247 91
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.568397; stroke: #237766; stroke-width: 1.294748; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--oxphos_complex_I">
+    <path d="M 118 152
+Q 182.5 91.32 247 70
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.597323; stroke: #237766; stroke-width: 1.40756; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-aminoacyl_trna_synthetases--serine_glycine_one_carbon">
+    <path d="M 611 342
+L 497 342
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.605344; stroke: #237766; stroke-width: 1.43884; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-oxphos_complex_I--oxphos_complex_III_IV_V">
+    <path d="M 52 314
+L 144 314
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.636346; stroke: #237766; stroke-width: 1.55975; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--pyrimidine_dntp_synthesis">
+    <path d="M 118 152
+Q 182.5 212.68 247 234
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.639074; stroke: #237766; stroke-width: 1.570388; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-lysosome_vatpase_tfeb--spliceosome_core">
+    <path d="M 415 377
+L 337 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.64512; stroke-dasharray: 4.941296,3.506726; stroke-dashoffset: 0; stroke: #ab3947; stroke-width: 1.593966; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-oxphos_complex_V--proteasome_core">
+    <path d="M 144 377
+L 52 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.66973; stroke: #237766; stroke-width: 1.689948; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-pyrimidine_dntp_synthesis--spliceosome_core">
+    <path d="M 243 377
+L 337 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.688784; stroke: #237766; stroke-width: 1.764256; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-oxphos_complex_III_IV_V--oxphos_complex_V">
+    <path d="M 144 314
+L 144 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.689109; stroke: #237766; stroke-width: 1.765527; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--spliceosome_core">
+    <path d="M 542 152
+L 413 192
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.699104; stroke: #237766; stroke-width: 1.804507; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--oxphos_complex_V">
+    <path d="M 118 152
+L 247 112
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.726137; stroke: #237766; stroke-width: 1.909936; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--proteasome_core">
+    <path d="M 118 152
+L 247 133
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.742076; stroke: #237766; stroke-width: 1.972098; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--purine_synthesis">
+    <path d="M 118 152
+Q 182.5 197.14 247 213
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.746494; stroke: #237766; stroke-width: 1.989325; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--oxphos_complex_V">
+    <path d="M 542 152
+L 413 112
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.74688; stroke: #237766; stroke-width: 1.990834; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--proteasome_core">
+    <path d="M 542 152
+L 413 133
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.776804; stroke: #237766; stroke-width: 2.107536; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--ribosome_biogenesis_nucleolar">
+    <path d="M 118 152
+L 247 171
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.787654; stroke: #237766; stroke-width: 2.14985; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-purine_synthesis--pyrimidine_dntp_synthesis">
+    <path d="M 337 314
+L 243 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.79944; stroke: #237766; stroke-width: 2.195817; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--spliceosome_core">
+    <path d="M 118 152
+L 247 192
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.816051; stroke: #237766; stroke-width: 2.260598; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-purine_synthesis--spliceosome_core">
+    <path d="M 337 314
+L 337 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.818921; stroke: #237766; stroke-width: 2.271792; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-pyrimidine_dntp_synthesis--ribosome_biogenesis_nucleolar">
+    <path d="M 243 377
+L 243 314
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.832193; stroke: #237766; stroke-width: 2.323554; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-ribosome_biogenesis_nucleolar--spliceosome_core">
+    <path d="M 243 314
+L 337 377
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.837649; stroke: #237766; stroke-width: 2.344831; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-purine_synthesis--ribosome_biogenesis_nucleolar">
+    <path d="M 337 314
+L 243 314
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.86344; stroke: #237766; stroke-width: 2.445417; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-mitochondrial_ribosome--ribosome_biogenesis_nucleolar">
+    <path d="M 542 152
+L 413 171
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.933893; stroke: #237766; stroke-width: 2.720183; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="association-glycolytic_enzymes--mitochondrial_ribosome">
+    <path d="M 118 152
+L 542 152
+" clip-path="url(#p56b57ad98e)" style="fill: none; opacity: 0.98; stroke: #237766; stroke-width: 2.9; stroke-linejoin: miter; stroke-linecap: round"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 24 424.25
+C 24.86191 424.25 25.688635 423.907559 26.298097 423.298097
+C 26.907559 422.688635 27.25 421.86191 27.25 421
+C 27.25 420.13809 26.907559 419.311365 26.298097 418.701903
+C 25.688635 418.092441 24.86191 417.75 24 417.75
+C 23.13809 417.75 22.311365 418.092441 21.701903 418.701903
+C 21.092441 419.311365 20.75 420.13809 20.75 421
+C 20.75 421.86191 21.092441 422.688635 21.701903 423.298097
+C 22.311365 423.907559 23.13809 424.25 24 424.25
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 96 424.25
+C 96.86191 424.25 97.688635 423.907559 98.298097 423.298097
+C 98.907559 422.688635 99.25 421.86191 99.25 421
+C 99.25 420.13809 98.907559 419.311365 98.298097 418.701903
+C 97.688635 418.092441 96.86191 417.75 96 417.75
+C 95.13809 417.75 94.311365 418.092441 93.701903 418.701903
+C 93.092441 419.311365 92.75 420.13809 92.75 421
+C 92.75 421.86191 93.092441 422.688635 93.701903 423.298097
+C 94.311365 423.907559 95.13809 424.25 96 424.25
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 164 424.25
+C 164.86191 424.25 165.688635 423.907559 166.298097 423.298097
+C 166.907559 422.688635 167.25 421.86191 167.25 421
+C 167.25 420.13809 166.907559 419.311365 166.298097 418.701903
+C 165.688635 418.092441 164.86191 417.75 164 417.75
+C 163.13809 417.75 162.311365 418.092441 161.701903 418.701903
+C 161.092441 419.311365 160.75 420.13809 160.75 421
+C 160.75 421.86191 161.092441 422.688635 161.701903 423.298097
+C 162.311365 423.907559 163.13809 424.25 164 424.25
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 255 424.25
+C 255.86191 424.25 256.688635 423.907559 257.298097 423.298097
+C 257.907559 422.688635 258.25 421.86191 258.25 421
+C 258.25 420.13809 257.907559 419.311365 257.298097 418.701903
+C 256.688635 418.092441 255.86191 417.75 255 417.75
+C 254.13809 417.75 253.311365 418.092441 252.701903 418.701903
+C 252.092441 419.311365 251.75 420.13809 251.75 421
+C 251.75 421.86191 252.092441 422.688635 252.701903 423.298097
+C 253.311365 423.907559 254.13809 424.25 255 424.25
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #625787"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 18 255
+L 642 255
+" clip-path="url(#p56b57ad98e)" style="fill: none; stroke: #d3dcd8; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="row-oxphos_complex_I">
+    <path d="M 255.5 78.5
+L 404.5 78.5
+Q 413 78.5 413 70
+L 413 70
+Q 413 61.5 404.5 61.5
+L 255.5 61.5
+Q 247 61.5 247 70
+L 247 70
+Q 247 78.5 255.5 78.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #657f33; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-oxphos_complex_III_IV_V">
+    <path d="M 255.5 99.5
+L 404.5 99.5
+Q 413 99.5 413 91
+L 413 91
+Q 413 82.5 404.5 82.5
+L 255.5 82.5
+Q 247 82.5 247 91
+L 247 91
+Q 247 99.5 255.5 99.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #657f33; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-oxphos_complex_V">
+    <path d="M 255.5 120.5
+L 404.5 120.5
+Q 413 120.5 413 112
+L 413 112
+Q 413 103.5 404.5 103.5
+L 255.5 103.5
+Q 247 103.5 247 112
+L 247 112
+Q 247 120.5 255.5 120.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #657f33; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-proteasome_core">
+    <path d="M 255.5 141.5
+L 404.5 141.5
+Q 413 141.5 413 133
+L 413 133
+Q 413 124.5 404.5 124.5
+L 255.5 124.5
+Q 247 124.5 247 133
+L 247 133
+Q 247 141.5 255.5 141.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #625787; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-ribosome_biogenesis_nucleolar">
+    <path d="M 255.5 179.5
+L 404.5 179.5
+Q 413 179.5 413 171
+L 413 171
+Q 413 162.5 404.5 162.5
+L 255.5 162.5
+Q 247 162.5 247 171
+L 247 171
+Q 247 179.5 255.5 179.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #35778b; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-spliceosome_core">
+    <path d="M 255.5 200.5
+L 404.5 200.5
+Q 413 200.5 413 192
+L 413 192
+Q 413 183.5 404.5 183.5
+L 255.5 183.5
+Q 247 183.5 247 192
+L 247 192
+Q 247 200.5 255.5 200.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #35778b; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-purine_synthesis">
+    <path d="M 255.5 221.5
+L 404.5 221.5
+Q 413 221.5 413 213
+L 413 213
+Q 413 204.5 404.5 204.5
+L 255.5 204.5
+Q 247 204.5 247 213
+L 247 213
+Q 247 221.5 255.5 221.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #a76a19; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="row-pyrimidine_dntp_synthesis">
+    <path d="M 255.5 242.5
+L 404.5 242.5
+Q 413 242.5 413 234
+L 413 234
+Q 413 225.5 404.5 225.5
+L 255.5 225.5
+Q 247 225.5 247 234
+L 247 234
+Q 247 242.5 255.5 242.5
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #ffffff; stroke: #a76a19; stroke-opacity: 0.51; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 474 421
+L 497 421
+" clip-path="url(#p56b57ad98e)" style="fill: none; stroke: #237766; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 563 421
+L 586 421
+" clip-path="url(#p56b57ad98e)" style="fill: none; stroke-dasharray: 5.4,3.6; stroke-dashoffset: 0; stroke: #ab3947; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 18 435
+L 642 435
+" clip-path="url(#p56b57ad98e)" style="fill: none; stroke: #cad4d0; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="18" y="23.863125" transform="rotate(-0 18 23.863125)">Norman · K562 activation</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536562" x="642" y="22.649" transform="rotate(-0 642 22.649)">104 gene pairs   ·   13 programs   ·   29 links</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="18" y="48" transform="rotate(-0 18 48)">Links to the two most connected programs</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536562" x="642" y="48" transform="rotate(-0 642 48)">16 links</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="18" y="274" transform="rotate(-0 18 274)">Links among the other programs</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536562" x="642" y="274" transform="rotate(-0 642 274)">13 links</text>
+   </g>
+   <g id="hub-glycolytic_enzymes">
+    <path d="M 118 160.3
+C 120.201186 160.3 122.312513 159.42546 123.868986 157.868986
+C 125.42546 156.312513 126.3 154.201186 126.3 152
+C 126.3 149.798814 125.42546 147.687487 123.868986 146.131014
+C 122.312513 144.57454 120.201186 143.7 118 143.7
+C 115.798814 143.7 113.687487 144.57454 112.131014 146.131014
+C 110.57454 147.687487 109.7 149.798814 109.7 152
+C 109.7 154.201186 110.57454 156.312513 112.131014 157.868986
+C 113.687487 159.42546 115.798814 160.3 118 160.3
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19; stroke: #ffffff; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="hub-label-glycolytic_enzymes">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #243238" x="105" y="154.856328" transform="rotate(-0 105 154.856328)">Glycolysis</text>
+   </g>
+   <g id="hub-mitochondrial_ribosome">
+    <path d="M 542 160.3
+C 544.201186 160.3 546.312513 159.42546 547.868986 157.868986
+C 549.42546 156.312513 550.3 154.201186 550.3 152
+C 550.3 149.798814 549.42546 147.687487 547.868986 146.131014
+C 546.312513 144.57454 544.201186 143.7 542 143.7
+C 539.798814 143.7 537.687487 144.57454 536.131014 146.131014
+C 534.57454 147.687487 533.7 149.798814 533.7 152
+C 533.7 154.201186 534.57454 156.312513 536.131014 157.868986
+C 537.687487 159.42546 539.798814 160.3 542 160.3
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b; stroke: #ffffff; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="hub-label-mitochondrial_ribosome">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #243238" transform="translate(555 149.497194)">Mitochondrial</text>
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #243238" transform="translate(555 160.297494)">ribosome</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 257 76.2
+C 258.644259 76.2 260.221395 75.546729 261.384062 74.384062
+C 262.546729 73.221395 263.2 71.644259 263.2 70
+C 263.2 68.355741 262.546729 66.778605 261.384062 65.615938
+C 260.221395 64.453271 258.644259 63.8 257 63.8
+C 255.355741 63.8 253.778605 64.453271 252.615938 65.615938
+C 251.453271 66.778605 250.8 68.355741 250.8 70
+C 250.8 71.644259 251.453271 73.221395 252.615938 74.384062
+C 253.778605 75.546729 255.355741 76.2 257 76.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 257 97.2
+C 258.644259 97.2 260.221395 96.546729 261.384062 95.384062
+C 262.546729 94.221395 263.2 92.644259 263.2 91
+C 263.2 89.355741 262.546729 87.778605 261.384062 86.615938
+C 260.221395 85.453271 258.644259 84.8 257 84.8
+C 255.355741 84.8 253.778605 85.453271 252.615938 86.615938
+C 251.453271 87.778605 250.8 89.355741 250.8 91
+C 250.8 92.644259 251.453271 94.221395 252.615938 95.384062
+C 253.778605 96.546729 255.355741 97.2 257 97.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 257 118.2
+C 258.644259 118.2 260.221395 117.546729 261.384062 116.384062
+C 262.546729 115.221395 263.2 113.644259 263.2 112
+C 263.2 110.355741 262.546729 108.778605 261.384062 107.615938
+C 260.221395 106.453271 258.644259 105.8 257 105.8
+C 255.355741 105.8 253.778605 106.453271 252.615938 107.615938
+C 251.453271 108.778605 250.8 110.355741 250.8 112
+C 250.8 113.644259 251.453271 115.221395 252.615938 116.384062
+C 253.778605 117.546729 255.355741 118.2 257 118.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 257 139.2
+C 258.644259 139.2 260.221395 138.546729 261.384062 137.384062
+C 262.546729 136.221395 263.2 134.644259 263.2 133
+C 263.2 131.355741 262.546729 129.778605 261.384062 128.615938
+C 260.221395 127.453271 258.644259 126.8 257 126.8
+C 255.355741 126.8 253.778605 127.453271 252.615938 128.615938
+C 251.453271 129.778605 250.8 131.355741 250.8 133
+C 250.8 134.644259 251.453271 136.221395 252.615938 137.384062
+C 253.778605 138.546729 255.355741 139.2 257 139.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #625787"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 257 177.2
+C 258.644259 177.2 260.221395 176.546729 261.384062 175.384062
+C 262.546729 174.221395 263.2 172.644259 263.2 171
+C 263.2 169.355741 262.546729 167.778605 261.384062 166.615938
+C 260.221395 165.453271 258.644259 164.8 257 164.8
+C 255.355741 164.8 253.778605 165.453271 252.615938 166.615938
+C 251.453271 167.778605 250.8 169.355741 250.8 171
+C 250.8 172.644259 251.453271 174.221395 252.615938 175.384062
+C 253.778605 176.546729 255.355741 177.2 257 177.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 257 198.2
+C 258.644259 198.2 260.221395 197.546729 261.384062 196.384062
+C 262.546729 195.221395 263.2 193.644259 263.2 192
+C 263.2 190.355741 262.546729 188.778605 261.384062 187.615938
+C 260.221395 186.453271 258.644259 185.8 257 185.8
+C 255.355741 185.8 253.778605 186.453271 252.615938 187.615938
+C 251.453271 188.778605 250.8 190.355741 250.8 192
+C 250.8 193.644259 251.453271 195.221395 252.615938 196.384062
+C 253.778605 197.546729 255.355741 198.2 257 198.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 257 219.2
+C 258.644259 219.2 260.221395 218.546729 261.384062 217.384062
+C 262.546729 216.221395 263.2 214.644259 263.2 213
+C 263.2 211.355741 262.546729 209.778605 261.384062 208.615938
+C 260.221395 207.453271 258.644259 206.8 257 206.8
+C 255.355741 206.8 253.778605 207.453271 252.615938 208.615938
+C 251.453271 209.778605 250.8 211.355741 250.8 213
+C 250.8 214.644259 251.453271 216.221395 252.615938 217.384062
+C 253.778605 218.546729 255.355741 219.2 257 219.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 257 240.2
+C 258.644259 240.2 260.221395 239.546729 261.384062 238.384062
+C 262.546729 237.221395 263.2 235.644259 263.2 234
+C 263.2 232.355741 262.546729 230.778605 261.384062 229.615938
+C 260.221395 228.453271 258.644259 227.8 257 227.8
+C 255.355741 227.8 253.778605 228.453271 252.615938 229.615938
+C 251.453271 230.778605 250.8 232.355741 250.8 234
+C 250.8 235.644259 251.453271 237.221395 252.615938 238.384062
+C 253.778605 239.546729 255.355741 240.2 257 240.2
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19"/>
+   </g>
+   <g id="neighbor-oxphos_complex_I">
+    <path d="M 52 320.7
+C 53.776861 320.7 55.481185 319.994046 56.737615 318.737615
+C 57.994046 317.481185 58.7 315.776861 58.7 314
+C 58.7 312.223139 57.994046 310.518815 56.737615 309.262385
+C 55.481185 308.005954 53.776861 307.3 52 307.3
+C 50.223139 307.3 48.518815 308.005954 47.262385 309.262385
+C 46.005954 310.518815 45.3 312.223139 45.3 314
+C 45.3 315.776861 46.005954 317.481185 47.262385 318.737615
+C 48.518815 319.994046 50.223139 320.7 52 320.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-oxphos_complex_I">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="52" y="300.511031" transform="rotate(-0 52 300.511031)">Complex I</text>
+   </g>
+   <g id="neighbor-oxphos_complex_III_IV_V">
+    <path d="M 144 320.7
+C 145.776861 320.7 147.481185 319.994046 148.737615 318.737615
+C 149.994046 317.481185 150.7 315.776861 150.7 314
+C 150.7 312.223139 149.994046 310.518815 148.737615 309.262385
+C 147.481185 308.005954 145.776861 307.3 144 307.3
+C 142.223139 307.3 140.518815 308.005954 139.262385 309.262385
+C 138.005954 310.518815 137.3 312.223139 137.3 314
+C 137.3 315.776861 138.005954 317.481185 139.262385 318.737615
+C 140.518815 319.994046 142.223139 320.7 144 320.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-oxphos_complex_III_IV_V">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="144" y="300.511031" transform="rotate(-0 144 300.511031)">Complexes III/IV</text>
+   </g>
+   <g id="neighbor-proteasome_core">
+    <path d="M 52 383.7
+C 53.776861 383.7 55.481185 382.994046 56.737615 381.737615
+C 57.994046 380.481185 58.7 378.776861 58.7 377
+C 58.7 375.223139 57.994046 373.518815 56.737615 372.262385
+C 55.481185 371.005954 53.776861 370.3 52 370.3
+C 50.223139 370.3 48.518815 371.005954 47.262385 372.262385
+C 46.005954 373.518815 45.3 375.223139 45.3 377
+C 45.3 378.776861 46.005954 380.481185 47.262385 381.737615
+C 48.518815 382.994046 50.223139 383.7 52 383.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #625787; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-proteasome_core">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="52" y="394.511031" transform="rotate(-0 52 394.511031)">Proteasome</text>
+   </g>
+   <g id="neighbor-oxphos_complex_V">
+    <path d="M 144 383.7
+C 145.776861 383.7 147.481185 382.994046 148.737615 381.737615
+C 149.994046 380.481185 150.7 378.776861 150.7 377
+C 150.7 375.223139 149.994046 373.518815 148.737615 372.262385
+C 147.481185 371.005954 145.776861 370.3 144 370.3
+C 142.223139 370.3 140.518815 371.005954 139.262385 372.262385
+C 138.005954 373.518815 137.3 375.223139 137.3 377
+C 137.3 378.776861 138.005954 380.481185 139.262385 381.737615
+C 140.518815 382.994046 142.223139 383.7 144 383.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #657f33; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-oxphos_complex_V">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="144" y="394.511031" transform="rotate(-0 144 394.511031)">ATP synthase</text>
+   </g>
+   <g id="neighbor-ribosome_biogenesis_nucleolar">
+    <path d="M 243 320.7
+C 244.776861 320.7 246.481185 319.994046 247.737615 318.737615
+C 248.994046 317.481185 249.7 315.776861 249.7 314
+C 249.7 312.223139 248.994046 310.518815 247.737615 309.262385
+C 246.481185 308.005954 244.776861 307.3 243 307.3
+C 241.223139 307.3 239.518815 308.005954 238.262385 309.262385
+C 237.005954 310.518815 236.3 312.223139 236.3 314
+C 236.3 315.776861 237.005954 317.481185 238.262385 318.737615
+C 239.518815 319.994046 241.223139 320.7 243 320.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-ribosome_biogenesis_nucleolar">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="243" y="300.511031" transform="rotate(-0 243 300.511031)">Ribosome biogenesis</text>
+   </g>
+   <g id="neighbor-purine_synthesis">
+    <path d="M 337 320.7
+C 338.776861 320.7 340.481185 319.994046 341.737615 318.737615
+C 342.994046 317.481185 343.7 315.776861 343.7 314
+C 343.7 312.223139 342.994046 310.518815 341.737615 309.262385
+C 340.481185 308.005954 338.776861 307.3 337 307.3
+C 335.223139 307.3 333.518815 308.005954 332.262385 309.262385
+C 331.005954 310.518815 330.3 312.223139 330.3 314
+C 330.3 315.776861 331.005954 317.481185 332.262385 318.737615
+C 333.518815 319.994046 335.223139 320.7 337 320.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-purine_synthesis">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="337" y="300.511031" transform="rotate(-0 337 300.511031)">Purine synthesis</text>
+   </g>
+   <g id="neighbor-pyrimidine_dntp_synthesis">
+    <path d="M 243 383.7
+C 244.776861 383.7 246.481185 382.994046 247.737615 381.737615
+C 248.994046 380.481185 249.7 378.776861 249.7 377
+C 249.7 375.223139 248.994046 373.518815 247.737615 372.262385
+C 246.481185 371.005954 244.776861 370.3 243 370.3
+C 241.223139 370.3 239.518815 371.005954 238.262385 372.262385
+C 237.005954 373.518815 236.3 375.223139 236.3 377
+C 236.3 378.776861 237.005954 380.481185 238.262385 381.737615
+C 239.518815 382.994046 241.223139 383.7 243 383.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-pyrimidine_dntp_synthesis">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #243238" transform="translate(202.657141 395.416027)">Pyrimidine / dNTP</text>
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; fill: #243238" transform="translate(221.581586 405.606036)">synthesis</text>
+   </g>
+   <g id="neighbor-spliceosome_core">
+    <path d="M 337 383.7
+C 338.776861 383.7 340.481185 382.994046 341.737615 381.737615
+C 342.994046 380.481185 343.7 378.776861 343.7 377
+C 343.7 375.223139 342.994046 373.518815 341.737615 372.262385
+C 340.481185 371.005954 338.776861 370.3 337 370.3
+C 335.223139 370.3 333.518815 371.005954 332.262385 372.262385
+C 331.005954 373.518815 330.3 375.223139 330.3 377
+C 330.3 378.776861 331.005954 380.481185 332.262385 381.737615
+C 333.518815 382.994046 335.223139 383.7 337 383.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-spliceosome_core">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="337" y="394.511031" transform="rotate(-0 337 394.511031)">Spliceosome</text>
+   </g>
+   <g id="neighbor-lysosome_vatpase_tfeb">
+    <path d="M 415 383.7
+C 416.776861 383.7 418.481185 382.994046 419.737615 381.737615
+C 420.994046 380.481185 421.7 378.776861 421.7 377
+C 421.7 375.223139 420.994046 373.518815 419.737615 372.262385
+C 418.481185 371.005954 416.776861 370.3 415 370.3
+C 413.223139 370.3 411.518815 371.005954 410.262385 372.262385
+C 409.005954 373.518815 408.3 375.223139 408.3 377
+C 408.3 378.776861 409.005954 380.481185 410.262385 381.737615
+C 411.518815 382.994046 413.223139 383.7 415 383.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #625787; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-lysosome_vatpase_tfeb">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="415" y="394.511031" transform="rotate(-0 415 394.511031)">Lysosome</text>
+   </g>
+   <g id="neighbor-serine_glycine_one_carbon">
+    <path d="M 497 348.7
+C 498.776861 348.7 500.481185 347.994046 501.737615 346.737615
+C 502.994046 345.481185 503.7 343.776861 503.7 342
+C 503.7 340.223139 502.994046 338.518815 501.737615 337.262385
+C 500.481185 336.005954 498.776861 335.3 497 335.3
+C 495.223139 335.3 493.518815 336.005954 492.262385 337.262385
+C 491.005954 338.518815 490.3 340.223139 490.3 342
+C 490.3 343.776861 491.005954 345.481185 492.262385 346.737615
+C 493.518815 347.994046 495.223139 348.7 497 348.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #a76a19; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-serine_glycine_one_carbon">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="497" y="327.511031" transform="rotate(-0 497 327.511031)">Ser/Gly/one-carbon</text>
+   </g>
+   <g id="neighbor-aminoacyl_trna_synthetases">
+    <path d="M 611 348.7
+C 612.776861 348.7 614.481185 347.994046 615.737615 346.737615
+C 616.994046 345.481185 617.7 343.776861 617.7 342
+C 617.7 340.223139 616.994046 338.518815 615.737615 337.262385
+C 614.481185 336.005954 612.776861 335.3 611 335.3
+C 609.223139 335.3 607.518815 336.005954 606.262385 337.262385
+C 605.005954 338.518815 604.3 340.223139 604.3 342
+C 604.3 343.776861 605.005954 345.481185 606.262385 346.737615
+C 607.518815 347.994046 609.223139 348.7 611 348.7
+z
+" clip-path="url(#p56b57ad98e)" style="fill: #35778b; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="neighbor-label-aminoacyl_trna_synthetases">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243238" x="611" y="361.511031" transform="rotate(-0 611 361.511031)">tRNA charging</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="31" y="423.345469" transform="rotate(-0 31 423.345469)">Respiration</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="103" y="423.345469" transform="rotate(-0 103 423.345469)">Metabolism</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="171" y="423.345469" transform="rotate(-0 171 423.345469)">RNA / translation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="262" y="423.345469" transform="rotate(-0 262 423.345469)">Degradation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="502" y="423.345469" transform="rotate(-0 502 423.345469)">Positive</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="591" y="423.345469" transform="rotate(-0 591 423.345469)">Negative</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="18" y="456.897344" transform="rotate(-0 18 456.897344)">Wessels · THP-1 knockdown</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536562" x="205" y="456.483437" transform="rotate(-0 205 456.483437)">136 gene pairs</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #243238" x="642" y="457.0905" transform="rotate(-0 642 457.0905)">0 of 29 Norman links replicated</text>
+   </g>
+   <g id="row-label-oxphos_complex_I">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="72.635203" transform="rotate(-0 268 72.635203)">Complex I</text>
+   </g>
+   <g id="row-label-oxphos_complex_III_IV_V">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="93.635203" transform="rotate(-0 268 93.635203)">Complexes III/IV</text>
+   </g>
+   <g id="row-label-oxphos_complex_V">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="114.635203" transform="rotate(-0 268 114.635203)">ATP synthase</text>
+   </g>
+   <g id="row-label-proteasome_core">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="135.635203" transform="rotate(-0 268 135.635203)">Proteasome</text>
+   </g>
+   <g id="row-label-ribosome_biogenesis_nucleolar">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="173.635203" transform="rotate(-0 268 173.635203)">Ribosome biogenesis</text>
+   </g>
+   <g id="row-label-spliceosome_core">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="194.635203" transform="rotate(-0 268 194.635203)">Spliceosome</text>
+   </g>
+   <g id="row-label-purine_synthesis">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="215.635203" transform="rotate(-0 268 215.635203)">Purine synthesis</text>
+   </g>
+   <g id="row-label-pyrimidine_dntp_synthesis">
+    <text style="font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243238" x="268" y="236.635203" transform="rotate(-0 268 236.635203)">Pyrimidine / dNTP synthesis</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p56b57ad98e">
+   <rect x="0" y="0" width="660" height="470"/>
+  </clipPath>
+ </defs>
+</svg>

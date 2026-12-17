@@ -1,0 +1,12 @@
+{
+  "held_targets": 70,
+  "training_singles_per_target": 104,
+  "panels_per_target": 7,
+  "markers_per_panel": 10,
+  "paired_correlations_per_fold": 315,
+  "biological_within_panel_r": 0.5299623215822918,
+  "shuffled_mean_within_panel_r": 0.08329315455176885,
+  "shuffled_q025": 0.06688740439574394,
+  "shuffled_q975": 0.10459021008999783,
+  "max_pooled_score_difference": 6.661338147750939e-16
+}

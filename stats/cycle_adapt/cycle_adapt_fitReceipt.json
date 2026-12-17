@@ -1,0 +1,45 @@
+{
+  "source": "wessels",
+  "destination": "norman",
+  "programs": [
+    "cellcycle_G2M",
+    "cellcycle_S",
+    "chromosome_condensation_cohesion",
+    "dna_replication_fork",
+    "homologous_recombination_fanconi",
+    "kinetochore_spindle_checkpoint",
+    "mcm_prereplication_complex"
+  ],
+  "group_rows": 99840,
+  "program_rows": 698880,
+  "input_sha256": {
+    "sampling-orders.csv.gz": "5928a9d3e8f940c6e5bd4f8bf126748845199f0da9390ab5b69f28c2936682bb",
+    "group-pair-errors.csv.gz": "f935e49ad4c5e602c654c8c44d05d5d86d483c0ce781c6343b04dc16582432ab",
+    "group-roster.csv": "2960878e56ffd253750ddd4374abcc85e27b4d3926935a907adb484c5dc412bd"
+  },
+  "output_sha256": "dff84983329c5470cc9fcb63273696a25adad400384c6eaa698ea7d8d4c15c3a",
+  "group_replay": [
+    {
+      "assay": "original",
+      "group_rows": 49920,
+      "max_absolute_difference": {
+        "adapted": 4.999556324492005e-12,
+        "local": 5.000000413701855e-12,
+        "addition": 4.950706511408498e-12,
+        "frozen_source": 4.345857007592713e-12,
+        "archived_local_ensemble": 4.970468481246826e-12
+      }
+    },
+    {
+      "assay": "cell_cycle",
+      "group_rows": 49920,
+      "max_absolute_difference": {
+        "adapted": 3.115729896308039e-11,
+        "local": 4.998668146072305e-12,
+        "addition": 4.950706511408498e-12,
+        "frozen_source": 4.643840867402105e-12,
+        "archived_local_ensemble": 4.603428749305749e-12
+      }
+    }
+  ]
+}

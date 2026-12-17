@@ -1,0 +1,33 @@
+panel_id,endpoint_group,role
+g1s_replication,Cell cycle and DNA repair,central
+mcm_prereplication_complex,Cell cycle and DNA repair,hidden
+cellcycle_S,Cell cycle and DNA repair,hidden
+cellcycle_G2M,Cell cycle and DNA repair,hidden
+dna_replication_fork,Cell cycle and DNA repair,hidden
+homologous_recombination_fanconi,Cell cycle and DNA repair,hidden
+chromosome_condensation_cohesion,Cell cycle and DNA repair,hidden
+kinetochore_spindle_checkpoint,Cell cycle and DNA repair,hidden
+mitochondrial_biogenesis,Respiration and mitochondria,hidden
+oxphos_complex_I,Respiration and mitochondria,hidden
+oxphos_complex_III_IV_V,Respiration and mitochondria,hidden
+oxphos_complex_V,Respiration and mitochondria,hidden
+tca_cycle,Respiration and mitochondria,hidden
+glycolytic_enzymes,Metabolism,central
+pentose_phosphate_nadph,Metabolism,hidden
+serine_glycine_one_carbon,Metabolism,hidden
+purine_synthesis,Metabolism,hidden
+pyrimidine_dntp_synthesis,Metabolism,hidden
+fatty_acid_lipogenesis_srebp1,Metabolism,hidden
+cholesterol_biosynthesis_srebp2,Metabolism,hidden
+mitochondrial_ribosome,RNA and translation,hidden
+cytosolic_ribosomal_proteins,RNA and translation,hidden
+translation_initiation_elongation,RNA and translation,hidden
+aminoacyl_trna_synthetases,RNA and translation,hidden
+ribosome_biogenesis_nucleolar,RNA and translation,hidden
+spliceosome_core,RNA and translation,hidden
+general_transcription_machinery,RNA and translation,hidden
+nrf2_antioxidant_targets,Stress response,hidden
+atf4_integrated_stress,Stress response,hidden
+unfolded_protein_response,Stress response,hidden
+lysosome_vatpase_tfeb,Degradation,hidden
+proteasome_core,Degradation,hidden

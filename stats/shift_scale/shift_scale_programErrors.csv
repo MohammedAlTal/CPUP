@@ -1,0 +1,157 @@
+program_id,endpoint_label,log_mae,linear_mae,log_mae_native,linear_mae_native,n_pairs,role,support,score_space
+aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,0.83290104088378,0.81081654071285,0.0828282305978867,0.0806320272279691,104,primary,all,log
+atf4_integrated_stress,Integrated stress response transcripts,0.654651863836594,0.681468921570654,0.211375944782194,0.220034716303283,104,primary,all,log
+cellcycle_G2M,G2/M phase markers,0.785439734633349,0.867041271196614,0.115268323746252,0.127243873135992,104,primary,all,log
+cellcycle_S,S-phase markers,0.522594804047956,0.56789412466838,0.09072864750966,0.0985931460870711,104,primary,all,log
+cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,0.612867027066886,0.695447562035373,0.0945642606766207,0.107306286092719,104,primary,all,log
+chromosome_condensation_cohesion,Condensin and cohesin transcripts,0.715560558063845,0.773733034071548,0.0959494256245685,0.103749765647782,104,primary,all,log
+cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,0.637420715553299,0.627134058537371,0.0379858106964002,0.0373727979772157,104,primary,all,log
+dna_replication_fork,DNA replication machinery transcripts,0.556560433634877,0.632730484630831,0.103726845374741,0.117922750481115,104,primary,all,log
+fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,0.810121091276792,0.810774719566197,0.105650817357173,0.105736059383047,104,primary,all,log
+g1s_replication,G1/S replication markers,0.654748229478836,0.694755188481535,0.121495111022985,0.12891880414178,104,primary,all,log
+general_transcription_machinery,Pol II and initiation factors,0.564942264154612,0.616661065292887,0.0496498348252821,0.054195131038373,104,primary,all,log
+glycolytic_enzymes,Glycolytic enzyme transcripts,0.473360601721106,0.600153946350307,0.106779098139607,0.135380715892298,104,primary,all,log
+homologous_recombination_fanconi,DNA repair pathway transcripts,0.859677608631635,0.846593371033247,0.111286237043068,0.1095924677134,104,primary,all,log
+kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,0.603830116040309,0.72613035641345,0.102256199575396,0.122967252991751,104,primary,all,log
+lysosome_vatpase_tfeb,Lysosomal machinery,0.567160849688613,0.57349500076663,0.101753627763154,0.102890029987218,104,primary,all,log
+mcm_prereplication_complex,Replication origin licensing,0.707360362532072,0.720680771486541,0.0959985486439145,0.0978063116946954,104,primary,all,log
+mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,0.833091500906114,0.969546066561782,0.124438295584668,0.144820418744571,104,primary,all,log
+mitochondrial_ribosome,Mitochondrial ribosome transcripts,0.428254704769604,0.536161760643321,0.0754163418143922,0.0944189477853765,104,primary,all,log
+nrf2_antioxidant_targets,Glutathione and redox defense,1.05877280113391,1.14424120352501,0.179715708426676,0.194223083821437,104,primary,all,log
+oxphos_complex_I,Complex I subunit transcripts,0.450321868711173,0.515132655823026,0.0525787854681078,0.0601459784212862,104,primary,all,log
+oxphos_complex_III_IV_V,Respiratory complexes III/IV,0.532466271794424,0.606500064135597,0.0460457752236641,0.0524479523035548,104,primary,all,log
+oxphos_complex_V,ATP synthase subunits,0.580595467303866,0.679157966824226,0.057793081410994,0.0676040959290767,104,primary,all,log
+pentose_phosphate_nadph,Pentose phosphate enzymes,0.721358094284431,0.758438233167845,0.110342201907792,0.116014147927198,104,primary,all,log
+proteasome_core,Proteasome subunit transcripts,0.485686150878391,0.600131202325022,0.100331365166144,0.123973028053553,104,primary,all,log
+purine_synthesis,Purine synthesis transcripts,0.635208272318336,0.666885639767995,0.125298533969657,0.131547079327819,104,primary,all,log
+pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,0.54241773306911,0.579437130545516,0.0905338644386021,0.09671269840438,104,primary,all,log
+ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,0.474233629503062,0.522550096581916,0.104246269304023,0.114867218822511,104,primary,all,log
+serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,0.536876661243569,0.623894115655023,0.107058577279804,0.124410728230494,104,primary,all,log
+spliceosome_core,Spliceosome component transcripts,0.444373848286757,0.470581937759743,0.0576387635024406,0.0610381576765312,104,primary,all,log
+tca_cycle,TCA cycle machinery,0.458144907375033,0.506020029603595,0.0494133556676514,0.0545769412586525,104,primary,all,log
+translation_initiation_elongation,Cytosolic translation factors,0.488813451197429,0.59520338163911,0.0378434434417184,0.0460800443486194,104,primary,all,log
+unfolded_protein_response,Unfolded protein response transcripts,0.68049965633915,0.687138471148013,0.0733490516096067,0.0740646298843431,104,primary,all,log
+aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,0.719016672590616,0.703147923377097,3.15134707957898,3.0817966249137,104,primary,all,cpm
+atf4_integrated_stress,Integrated stress response transcripts,0.370001628459322,0.377787010434441,2.89536046834792,2.95628313859563,104,primary,all,cpm
+cellcycle_G2M,G2/M phase markers,0.648790506428817,0.6821176087,4.80794188867437,5.05491648132023,104,primary,all,cpm
+cellcycle_S,S-phase markers,0.430819378149007,0.452506370261839,2.81020961244533,2.95167259389791,104,primary,all,cpm
+cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,0.52343069280338,0.601848746943057,2.31770575827144,2.6649341079476,104,primary,all,cpm
+chromosome_condensation_cohesion,Condensin and cohesin transcripts,0.698103253011624,0.724286174117238,4.0018428124044,4.15193512923895,104,primary,all,cpm
+cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,0.640463777937714,0.629326017636833,126.393357628239,124.195358351184,104,primary,all,cpm
+dna_replication_fork,DNA replication machinery transcripts,0.440424483764455,0.473527482661142,2.61842184450719,2.81522656046876,104,primary,all,cpm
+fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,0.528905316168366,0.509974621081801,2.99634646007471,2.88910057035609,104,primary,all,cpm
+g1s_replication,G1/S replication markers,0.527025677480218,0.549090091009075,4.02418337107697,4.19265950005786,104,primary,all,cpm
+general_transcription_machinery,Pol II and initiation factors,0.465012897676282,0.507530659885893,2.64073281744475,2.88218429234426,104,primary,all,cpm
+glycolytic_enzymes,Glycolytic enzyme transcripts,0.336793421204348,0.400157327077555,27.3670151646668,32.515812212791,104,primary,all,cpm
+homologous_recombination_fanconi,DNA repair pathway transcripts,0.757343299975308,0.738652934130769,1.242585186804,1.21191960656433,104,primary,all,cpm
+kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,0.53607562324527,0.581824472070127,3.44880898331915,3.74313134002047,104,primary,all,cpm
+lysosome_vatpase_tfeb,Lysosomal machinery,0.743666225570942,0.763955979662264,5.04657613967103,5.18426396971662,104,primary,all,cpm
+mcm_prereplication_complex,Replication origin licensing,0.691085996199488,0.698252662178594,2.6762977001409,2.70405131081025,104,primary,all,cpm
+mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,0.443188480293184,0.520888031676001,3.59339484330282,4.22338677603819,104,primary,all,cpm
+mitochondrial_ribosome,Mitochondrial ribosome transcripts,0.390515972448396,0.432095086589527,6.05631638113664,6.7011460112982,104,primary,all,cpm
+nrf2_antioxidant_targets,Glutathione and redox defense,0.654385564135258,0.624263623049907,1.788069427733,1.70576302473362,104,primary,all,cpm
+oxphos_complex_I,Complex I subunit transcripts,0.43610531647927,0.484729070058597,9.51908937926697,10.5804244256125,104,primary,all,cpm
+oxphos_complex_III_IV_V,Respiratory complexes III/IV,0.508413765031168,0.522568365265684,16.9532445615536,17.4252349283606,104,primary,all,cpm
+oxphos_complex_V,ATP synthase subunits,0.557331192855327,0.617440059284224,23.7464321192794,26.3075145326069,104,primary,all,cpm
+pentose_phosphate_nadph,Pentose phosphate enzymes,0.624124383726901,0.570711084827406,6.70321869358743,6.12954935298059,104,primary,all,cpm
+proteasome_core,Proteasome subunit transcripts,0.443494456919255,0.524122597437486,12.1692355754244,14.3816258785425,104,primary,all,cpm
+purine_synthesis,Purine synthesis transcripts,0.537375543466671,0.54754307083167,3.63233473850123,3.70106109440179,104,primary,all,cpm
+pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,0.404901763939603,0.440797554436732,7.80527297856463,8.49723450741895,104,primary,all,cpm
+ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,0.413704207701195,0.451963808513249,6.69315710801019,7.31214409039493,104,primary,all,cpm
+serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,0.509386768035052,0.539493046637435,3.11604691400695,3.30021458858765,104,primary,all,cpm
+spliceosome_core,Spliceosome component transcripts,0.387152223655536,0.409067287491084,11.9378532103194,12.6136050184669,104,primary,all,cpm
+tca_cycle,TCA cycle machinery,0.431209059805603,0.470468873468278,2.62625409666399,2.86536374457433,104,primary,all,cpm
+translation_initiation_elongation,Cytosolic translation factors,0.518971172406005,0.461563219833546,22.4713790022413,19.9856227048006,104,primary,all,cpm
+unfolded_protein_response,Unfolded protein response transcripts,0.555310156352325,0.555201022934565,5.84393447975671,5.84278598906975,104,primary,all,cpm
+aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,0.83290104088378,0.81081654071285,0.0828282305978867,0.0806320272279691,104,primary,common_feasible,log
+atf4_integrated_stress,Integrated stress response transcripts,0.665977824779356,0.667151880071769,0.215032904804904,0.215411987276625,102,primary,common_feasible,log
+cellcycle_G2M,G2/M phase markers,0.783638806937454,0.819665796582797,0.115004026044543,0.120291218075872,103,primary,common_feasible,log
+cellcycle_S,S-phase markers,0.522594804047956,0.56789412466838,0.09072864750966,0.0985931460870711,104,primary,common_feasible,log
+cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,0.612867027066886,0.695447562035373,0.0945642606766207,0.107306286092719,104,primary,common_feasible,log
+chromosome_condensation_cohesion,Condensin and cohesin transcripts,0.715560558063845,0.773733034071548,0.0959494256245685,0.103749765647782,104,primary,common_feasible,log
+cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,0.637420715553299,0.627134058537371,0.0379858106964002,0.0373727979772157,104,primary,common_feasible,log
+dna_replication_fork,DNA replication machinery transcripts,0.546275109620886,0.585468211243979,0.101809957020567,0.109114423069769,103,primary,common_feasible,log
+fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,0.77977800410371,0.816811729252844,0.101693665771447,0.106523367619625,103,primary,common_feasible,log
+g1s_replication,G1/S replication markers,0.654748229478836,0.694755188481535,0.121495111022985,0.12891880414178,104,primary,common_feasible,log
+general_transcription_machinery,Pol II and initiation factors,0.564942264154612,0.616661065292887,0.0496498348252821,0.054195131038373,104,primary,common_feasible,log
+glycolytic_enzymes,Glycolytic enzyme transcripts,0.473360601721106,0.600153946350307,0.106779098139607,0.135380715892298,104,primary,common_feasible,log
+homologous_recombination_fanconi,DNA repair pathway transcripts,0.853413963493868,0.852301318291716,0.110475401108112,0.110331367930478,103,primary,common_feasible,log
+kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,0.58970692393551,0.652326668830961,0.099864493842034,0.110468895579032,103,primary,common_feasible,log
+lysosome_vatpase_tfeb,Lysosomal machinery,0.567160849688613,0.57349500076663,0.101753627763154,0.102890029987218,104,primary,common_feasible,log
+mcm_prereplication_complex,Replication origin licensing,0.707360362532072,0.720680771486541,0.0959985486439145,0.0978063116946954,104,primary,common_feasible,log
+mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,0.833091500906114,0.969546066561782,0.124438295584668,0.144820418744571,104,primary,common_feasible,log
+mitochondrial_ribosome,Mitochondrial ribosome transcripts,0.396266383387036,0.47422878775156,0.0697831470062833,0.0835124517185105,101,primary,common_feasible,log
+nrf2_antioxidant_targets,Glutathione and redox defense,1.07270995946191,1.02192168582139,0.182081396589131,0.173460613577612,102,primary,common_feasible,log
+oxphos_complex_I,Complex I subunit transcripts,0.450321868711173,0.515132655823026,0.0525787854681078,0.0601459784212862,104,primary,common_feasible,log
+oxphos_complex_III_IV_V,Respiratory complexes III/IV,0.532466271794424,0.606500064135597,0.0460457752236641,0.0524479523035548,104,primary,common_feasible,log
+oxphos_complex_V,ATP synthase subunits,0.580595467303866,0.679157966824226,0.057793081410994,0.0676040959290767,104,primary,common_feasible,log
+pentose_phosphate_nadph,Pentose phosphate enzymes,0.721358094284431,0.758438233167845,0.110342201907792,0.116014147927198,104,primary,common_feasible,log
+proteasome_core,Proteasome subunit transcripts,0.485686150878391,0.600131202325022,0.100331365166144,0.123973028053553,104,primary,common_feasible,log
+purine_synthesis,Purine synthesis transcripts,0.635208272318336,0.666885639767995,0.125298533969657,0.131547079327819,104,primary,common_feasible,log
+pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,0.54241773306911,0.579437130545516,0.0905338644386021,0.09671269840438,104,primary,common_feasible,log
+ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,0.474233629503062,0.522550096581916,0.104246269304023,0.114867218822511,104,primary,common_feasible,log
+serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,0.536876661243569,0.623894115655023,0.107058577279804,0.124410728230494,104,primary,common_feasible,log
+spliceosome_core,Spliceosome component transcripts,0.444373848286757,0.470581937759743,0.0576387635024406,0.0610381576765312,104,primary,common_feasible,log
+tca_cycle,TCA cycle machinery,0.458144907375033,0.506020029603595,0.0494133556676514,0.0545769412586525,104,primary,common_feasible,log
+translation_initiation_elongation,Cytosolic translation factors,0.491610533822335,0.575862424856583,0.0380599907520638,0.0445826870187109,103,primary,common_feasible,log
+unfolded_protein_response,Unfolded protein response transcripts,0.68049965633915,0.687138471148013,0.0733490516096067,0.0740646298843431,104,primary,common_feasible,log
+aminoacyl_trna_synthetases,tRNA charging enzyme transcripts,0.719016672590616,0.703147923377097,3.15134707957898,3.0817966249137,104,primary,common_feasible,cpm
+atf4_integrated_stress,Integrated stress response transcripts,0.372251959017552,0.37773294165222,2.91296989932838,2.95586003609399,102,primary,common_feasible,cpm
+cellcycle_G2M,G2/M phase markers,0.646486919343531,0.669206439041793,4.79087087309722,4.95923666970713,103,primary,common_feasible,cpm
+cellcycle_S,S-phase markers,0.430819378149007,0.452506370261839,2.81020961244533,2.95167259389791,104,primary,common_feasible,cpm
+cholesterol_biosynthesis_srebp2,Sterol biosynthesis enzymes,0.52343069280338,0.601848746943057,2.31770575827144,2.6649341079476,104,primary,common_feasible,cpm
+chromosome_condensation_cohesion,Condensin and cohesin transcripts,0.698103253011624,0.724286174117238,4.0018428124044,4.15193512923895,104,primary,common_feasible,cpm
+cytosolic_ribosomal_proteins,Cytosolic ribosomal protein transcripts,0.640463777937714,0.629326017636833,126.393357628239,124.195358351184,104,primary,common_feasible,cpm
+dna_replication_fork,DNA replication machinery transcripts,0.435517294376403,0.460534770074151,2.58924750846896,2.73798198458506,103,primary,common_feasible,cpm
+fatty_acid_lipogenesis_srebp1,Lipid synthesis transcripts,0.529399134836865,0.508015432552873,2.99914403418493,2.87800140490281,103,primary,common_feasible,cpm
+g1s_replication,G1/S replication markers,0.527025677480218,0.549090091009075,4.02418337107697,4.19265950005786,104,primary,common_feasible,cpm
+general_transcription_machinery,Pol II and initiation factors,0.465012897676282,0.507530659885893,2.64073281744475,2.88218429234426,104,primary,common_feasible,cpm
+glycolytic_enzymes,Glycolytic enzyme transcripts,0.336793421204348,0.400157327077555,27.3670151646668,32.515812212791,104,primary,common_feasible,cpm
+homologous_recombination_fanconi,DNA repair pathway transcripts,0.764246566853034,0.744474967282027,1.25391148646638,1.22147190887039,103,primary,common_feasible,cpm
+kinetochore_spindle_checkpoint,Kinetochore and checkpoint transcripts,0.52945387055977,0.564718833664603,3.40620835169778,3.63308328552912,103,primary,common_feasible,cpm
+lysosome_vatpase_tfeb,Lysosomal machinery,0.743666225570942,0.763955979662264,5.04657613967103,5.18426396971662,104,primary,common_feasible,cpm
+mcm_prereplication_complex,Replication origin licensing,0.691085996199488,0.698252662178594,2.6762977001409,2.70405131081025,104,primary,common_feasible,cpm
+mitochondrial_biogenesis,Mitochondrial biogenesis transcripts,0.443188480293184,0.520888031676001,3.59339484330282,4.22338677603819,104,primary,common_feasible,cpm
+mitochondrial_ribosome,Mitochondrial ribosome transcripts,0.366498295739081,0.398669605031001,5.68383827741274,6.18276697998461,101,primary,common_feasible,cpm
+nrf2_antioxidant_targets,Glutathione and redox defense,0.661290758785268,0.62549704696788,1.80693745924672,1.70913328184202,102,primary,common_feasible,cpm
+oxphos_complex_I,Complex I subunit transcripts,0.43610531647927,0.484729070058597,9.51908937926697,10.5804244256125,104,primary,common_feasible,cpm
+oxphos_complex_III_IV_V,Respiratory complexes III/IV,0.508413765031168,0.522568365265684,16.9532445615536,17.4252349283606,104,primary,common_feasible,cpm
+oxphos_complex_V,ATP synthase subunits,0.557331192855327,0.617440059284224,23.7464321192794,26.3075145326069,104,primary,common_feasible,cpm
+pentose_phosphate_nadph,Pentose phosphate enzymes,0.624124383726901,0.570711084827406,6.70321869358743,6.12954935298059,104,primary,common_feasible,cpm
+proteasome_core,Proteasome subunit transcripts,0.443494456919255,0.524122597437486,12.1692355754244,14.3816258785425,104,primary,common_feasible,cpm
+purine_synthesis,Purine synthesis transcripts,0.537375543466671,0.54754307083167,3.63233473850123,3.70106109440179,104,primary,common_feasible,cpm
+pyrimidine_dntp_synthesis,Pyrimidine and dNTP synthesis transcripts,0.404901763939603,0.440797554436732,7.80527297856463,8.49723450741895,104,primary,common_feasible,cpm
+ribosome_biogenesis_nucleolar,Ribosome biogenesis transcripts,0.413704207701195,0.451963808513249,6.69315710801019,7.31214409039493,104,primary,common_feasible,cpm
+serine_glycine_one_carbon,Serine glycine and one-carbon transcripts,0.509386768035052,0.539493046637435,3.11604691400695,3.30021458858765,104,primary,common_feasible,cpm
+spliceosome_core,Spliceosome component transcripts,0.387152223655536,0.409067287491084,11.9378532103194,12.6136050184669,104,primary,common_feasible,cpm
+tca_cycle,TCA cycle machinery,0.431209059805603,0.470468873468278,2.62625409666399,2.86536374457433,104,primary,common_feasible,cpm
+translation_initiation_elongation,Cytosolic translation factors,0.503667772895144,0.446960661906763,21.8087439490514,19.353333993939,103,primary,common_feasible,cpm
+unfolded_protein_response,Unfolded protein response transcripts,0.555310156352325,0.555201022934565,5.84393447975671,5.84278598906975,104,primary,common_feasible,cpm
+ap1_immediate_early,Early-response transcripts,0.935672970161531,0.98527848769438,0.188733821183058,0.198739709110035,104,sensitivity,all,log
+apoptosis_regulators,Cell-death regulator transcripts,0.765075146609426,0.96828362575623,0.0751029050280117,0.0950506803254887,104,sensitivity,all,log
+heat_shock_response_hsf1,Chaperone expression,0.682951190890437,0.895154495593237,0.133652705369561,0.175180630264037,104,sensitivity,all,log
+hypoxia_hif1_targets,Hypoxia-associated transcripts,0.710846544798848,0.8891120520472,0.0695908320724709,0.0870427632522791,104,sensitivity,all,log
+iron_heme_homeostasis,Iron and heme handling,0.520787341574022,0.596415265290825,0.0878951320169994,0.100659125702347,104,sensitivity,all,log
+myc_targets_core,MYC-associated growth transcripts,0.500666276651811,0.634433991857631,0.131819510663368,0.167038968380611,104,sensitivity,all,log
+nfkb_targets,NF-κB feedback-associated RNA,0.926515660268187,0.829303764394315,0.230545706262158,0.206356384751027,104,sensitivity,all,log
+ap1_immediate_early,Early-response transcripts,0.598740783307506,0.587605265761362,3.39601967552531,3.3328597276177,104,sensitivity,all,cpm
+apoptosis_regulators,Cell-death regulator transcripts,0.615001638535189,0.682343081806153,2.47392743610711,2.74481751778541,104,sensitivity,all,cpm
+heat_shock_response_hsf1,Chaperone expression,0.417645921802819,0.487237737538543,25.4069127891893,29.6404347774003,104,sensitivity,all,cpm
+hypoxia_hif1_targets,Hypoxia-associated transcripts,0.374218654584718,0.467797648598433,11.0273454571351,13.7848987802467,104,sensitivity,all,cpm
+iron_heme_homeostasis,Iron and heme handling,0.434359880811194,0.393679481573797,89.3401835588634,80.972941334905,104,sensitivity,all,cpm
+myc_targets_core,MYC-associated growth transcripts,0.404557048050373,0.474952265872407,29.6866720180321,34.85232109816,104,sensitivity,all,cpm
+nfkb_targets,NF-κB feedback-associated RNA,1.09881610495925,0.800361598664293,3.25295271877856,2.36940323920491,104,sensitivity,all,cpm
+ap1_immediate_early,Early-response transcripts,0.932949004034754,0.937993410168184,0.188184372227841,0.189201875218226,103,sensitivity,common_feasible,log
+apoptosis_regulators,Cell-death regulator transcripts,0.765075146609426,0.96828362575623,0.0751029050280117,0.0950506803254887,104,sensitivity,common_feasible,log
+heat_shock_response_hsf1,Chaperone expression,0.682951190890437,0.895154495593237,0.133652705369561,0.175180630264037,104,sensitivity,common_feasible,log
+hypoxia_hif1_targets,Hypoxia-associated transcripts,0.710846544798848,0.8891120520472,0.0695908320724709,0.0870427632522791,104,sensitivity,common_feasible,log
+iron_heme_homeostasis,Iron and heme handling,0.520787341574022,0.596415265290825,0.0878951320169994,0.100659125702347,104,sensitivity,common_feasible,log
+myc_targets_core,MYC-associated growth transcripts,0.500666276651811,0.634433991857631,0.131819510663368,0.167038968380611,104,sensitivity,common_feasible,log
+nfkb_targets,NF-κB feedback-associated RNA,0.926515660268187,0.829303764394315,0.230545706262158,0.206356384751027,104,sensitivity,common_feasible,log
+ap1_immediate_early,Early-response transcripts,0.597104393003479,0.586962882943654,3.38673817370642,3.32921617309632,103,sensitivity,common_feasible,cpm
+apoptosis_regulators,Cell-death regulator transcripts,0.615001638535189,0.682343081806153,2.47392743610711,2.74481751778541,104,sensitivity,common_feasible,cpm
+heat_shock_response_hsf1,Chaperone expression,0.417645921802819,0.487237737538543,25.4069127891893,29.6404347774003,104,sensitivity,common_feasible,cpm
+hypoxia_hif1_targets,Hypoxia-associated transcripts,0.374218654584718,0.467797648598433,11.0273454571351,13.7848987802467,104,sensitivity,common_feasible,cpm
+iron_heme_homeostasis,Iron and heme handling,0.434359880811194,0.393679481573797,89.3401835588634,80.972941334905,104,sensitivity,common_feasible,cpm
+myc_targets_core,MYC-associated growth transcripts,0.404557048050373,0.474952265872407,29.6866720180321,34.85232109816,104,sensitivity,common_feasible,cpm
+nfkb_targets,NF-κB feedback-associated RNA,1.09881610495925,0.800361598664293,3.25295271877856,2.36940323920491,104,sensitivity,common_feasible,cpm

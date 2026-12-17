@@ -1,0 +1,49 @@
+{
+  "compact_sha256": {
+    "interaction-labels.csv": "120028c4e3e1a64b680377a01da4c66b6c3c2821e27b323aea3b40c5eda9e72a",
+    "profiles.npz": "b4ac54c5e5b46df2d701dffc15550d99e448c55186dd532d647df1e7613904e9",
+    "reported-runs.csv": "19fa72f95323283aa652b04c4930555d9006f36bbd954b16a79226a26c78f13f"
+  },
+  "comparison": "Five reported SHERLOCK runs summarized by mean. Separate tutorial excluded.",
+  "gene_filter": "All cells, mean UMI > 0.5 or activated target, as in the lab notebooks",
+  "local_contrast": {
+    "draws": 10000,
+    "omit_one_pair_range": [
+      0.013115253998039367,
+      0.019929848668794103
+    ],
+    "pair_bootstrap_95": [
+      0.004031957716809306,
+      0.02972073721393261
+    ],
+    "ridge_minus_addition": 0.016470632070088254,
+    "seed": 4548
+  },
+  "metric": "Pearson r pooled over the 22 x 3270 measured and predicted RNA effects",
+  "n_genes": 3270,
+  "n_held_cells": 6629,
+  "n_held_gene_pair_values": 71940,
+  "n_held_pairs": 22,
+  "n_train_cells": 104626,
+  "n_train_pairs": 109,
+  "original_sha256": {
+    "1_norman_analysis.ipynb": "d9a10d7aa37d54bb32d78cbbd19db762dce27a4765ff054ad6cdc74f1ae546f4",
+    "Norman_2019.h5ad": "b679c157fea550ef5be4dad91da9dff1f5d8287313ad3f3537f6cf14d4bcd434",
+    "combinatorial_perturbations.ipynb": "632ca6b7fb5eb1382a9b34eaf2cca70852c4c931f03486d7f7ae5ac9604b950f",
+    "norman_genetic_interactions.csv": "120028c4e3e1a64b680377a01da4c66b6c3c2821e27b323aea3b40c5eda9e72a"
+  },
+  "outputs_sha256": {
+    "pair-diagnostics.csv": "54e10cbac9e0a3f9189b90eb0755a05cea191a9fd503be8d79624ad581ab5cd8",
+    "predictions.npz": "5f6f24285fc9a373e44c9a734e38c16d80b2229ea5814c82c941d2986d5933a9",
+    "scores.csv": "e9c19064645e9a760370c2984c4f1a32de0e41f3f562dbdeaea576f6a4042524",
+    "split.csv": "01eb816bfcdf9660e68afc1692ed8564ac3e62e249aa41d7f6b41c6d8722482d"
+  },
+  "ridge_penalty": 0.1,
+  "seed": 42,
+  "sources": {
+    "1_norman_analysis.ipynb": "https://raw.githubusercontent.com/azizilab/SHERLOCK_Reproducibility/c8c7a3b05c6757a3398c29ceac8918d37afbec02/scripts/norman/1_norman_analysis.ipynb",
+    "Norman_2019.h5ad": "https://drive.usercontent.google.com/download?id=16A6GSoFtAt8LHbq0OnWGAcryjS7qS9WA&export=download&confirm=t",
+    "combinatorial_perturbations.ipynb": "https://raw.githubusercontent.com/azizilab/SHERLOCK/0579300fba51b2a2a6189820489a5ddb04408e5f/docs/tutorials/combinatorial_perturbations.ipynb",
+    "norman_genetic_interactions.csv": "https://raw.githubusercontent.com/azizilab/SHERLOCK/0579300fba51b2a2a6189820489a5ddb04408e5f/docs/tutorials/data/norman_genetic_interactions.csv"
+  }
+}

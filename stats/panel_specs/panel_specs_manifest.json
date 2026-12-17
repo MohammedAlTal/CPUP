@@ -1,0 +1,29 @@
+{
+  "cohorts": [
+    "norman",
+    "wessels"
+  ],
+  "family": "A_manual",
+  "unit": "exact source symbol",
+  "minimum_s_control_cpm": 1.0,
+  "minimum_s_control_detection_fraction": 0.05,
+  "minimum_markers": 4,
+  "technical_screen": "each S pool, unique endogenous, no direct target in either",
+  "legacy_flags_used_in_eligibility": false,
+  "direct_outcome_input": "none",
+  "marker_sign": "equal positive transcript change",
+  "source_registry_sha256_if_available": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+  "input_sha256": {
+    "definitions": "56b64a5bf2bd260610e9c6778ad913d3032582a988809e79307aa05ba960f541",
+    "control_qc": "b537479794ea81f6b68718ce0ece9c24f6707b7c3f316b9d0819b2547c5a109f",
+    "biology": "8dac86289eb85baf648129902b1e98a2fb82c8ca0d2a3f2b5688ef02529741a4"
+  },
+  "output_sha256": {
+    "panel-review.csv": "07422186fc642138320dc318b32caaddc0be3ca14b9a3e57989f2088eecc0ff2",
+    "gene-membership.csv": "cff6650a1cadb617fc8843f7d6b7cc8925ff8557808aea1825c5adf1c40cb9b5",
+    "marker-overlap.csv": "afd8be59a34146126b1b16df339932e7fa774c3c55d9a5923a21ac14dd1b49ff"
+  },
+  "candidate_programs": 39,
+  "scorable_programs": 38,
+  "biological_validation_status": "provisional manual interpretation; independent review pending"
+}

@@ -1,0 +1,3 @@
+dataset,evaluation,best,runner_up,best_minus_runner_up_gain,gain_ci_low,gain_ci_high,n_parent_omissions,best_first_or_tied_after_omitting_parent,first_after_omitting_parent,min_parent_omission_gain,max_parent_omission_gain
+norman,development,E_coresponse,A_manual,0.012295669471649591,-0.001052426031967097,0.025596580659870957,70,70,E_coresponse,0.009004297655047955,0.016340974844193168
+wessels,development,D_nmf,A_manual,0.010465238349077846,-0.0014224629725107492,0.02183913773359044,24,24,D_nmf,0.005980528776579619,0.01482494777922544

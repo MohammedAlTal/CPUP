@@ -1,0 +1,33 @@
+{
+  "input_sha256": {
+    "results/published_benchmark/profiles.npz": "d10a29d76d202c1398e49bf29448b727203214605269150d59e7583996fcceac",
+    "results/published_benchmark/splits.csv": "0acbb2a90f8f66c72d10e402ef16e204f829ad528865e385c2ee795ab8c3e878",
+    "results/published_benchmark/interaction-curves.csv": "bc55e2ff4850d8e9b46bc54905c98bbc7849fbe31b5fe2f9a19a85c6ac05dfd4",
+    "results/published_benchmark/archive-audit.json": "937099282755b2ac0ccf40b671780abea50d3e3c92ca5e8bf47c86ca2ab7e8c3",
+    "data/program-panels/norman-retrieval/reference-audit.json": "3985c2e884a45fe6f6a549dd7fe6a826cc50478bfdd96c85fffb90ce16c42aec",
+    "data/program-panels/norman-retrieval/reference-metrics.csv": "bca50794a7dd9d6787578b82f966d4b9f6a97c0cd0ff6d4faae3a9474f54307c",
+    "data/program-panels/thp1-review-v1/retrieval.npz": "e623694c23228938ca885baaf1d87b74c262bf6a3059a18dc0ec0d65fb663278",
+    "mkd/ensemble/interaction-retrieval.md": "72d119ee51e91fddeceffe284f52e80c3fb279674a0ce6c752cb1dcfd99ecfe1"
+  },
+  "output_sha256": {
+    "checks.csv": "8f24e2355ec634a2f496db40d8117c356a1752f9fd80483211ab64dd2d231ff0",
+    "contrasts.csv": "5b1aeeff05110b9b7b36f614ce4a42ee398fc3980427277b20fe161502a4b60f",
+    "measurements.csv": "45d67c726dc42f739d9da79134872e6b22b448aa1de5b67cc2d5beab924ed1f2",
+    "pair-counts.csv": "bc79346132a8ab0bd7f749272e261d0beaa92aea535fef605e86485cb488ceab",
+    "partner-predictions.npz": "c5b4c98a9a711f2eb03e4e58e4613ef60b273c79e834aa06965aa657681fe548",
+    "recall.csv": "0aa5d648b49ec9c72ec5ce8880defb35a0a0c14f28a9047ddd39f16463c7ffb6",
+    "splits.csv": "6e1a7b413349907c30467bab1ab23ce1df159c1257a58885ad33bdef9eb9bed0",
+    "summary.csv": "c18862fcbc118aa29aad695da76c27d47ab15a777ff4d142c9edea23d428a62e",
+    "top100.csv": "7043bd1817e0a77fb75dfcabdd652f9e405e679231450f967b8add2de568f06c"
+  },
+  "versions": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  },
+  "method": "Training-only 96th percentile, two directions, 5 inner folds, 100 boosting iterations.",
+  "primary": "Mean average precision across the five published splits vs gene-wise ridge.",
+  "resampling": "2000 resamples of unique pairs, seed 4552, fixed held-out scores, repeated splits kept together.",
+  "followup": "Matched-support ablation and THP-1 MED-family omission are exploratory.",
+  "wessels": "First array compared with A singles, second with B singles and T controls. Same-sign joint threshold."
+}

@@ -1,0 +1,141 @@
+study,endpoint_group,model,comparison,n_pairs,absolute_gain,ci_low,ci_high,pairs_positive
+registered_views,All hidden programs,ridge,panels_mixed,86,0.0174981628532,0.00853996008432,0.0276475553981,55
+registered_views,All hidden programs,ridge,panels_opposite,86,0.00742438832258,0.000496090494012,0.0141477176721,48
+registered_views,All hidden programs,ridge,mixed_minus_opposite,86,0.0100737745306,-0.000105953661874,0.0206297009098,51
+registered_views,All hidden programs,ridge,original_gain_attenuation,86,0.0221855888827,0.00798763987265,0.0352459348812,60
+registered_views,All hidden programs,ridge,cell_cycle_gain_attenuation,86,0.0322593634133,0.0217939003338,0.0431336471303,62
+registered_views,All hidden programs,ensemble,panels_mixed,86,0.0171511848747,0.00816033173398,0.0271523826638,53
+registered_views,All hidden programs,ensemble,panels_opposite,86,0.00748212906221,0.000557807675937,0.0140796124269,48
+registered_views,All hidden programs,ensemble,mixed_minus_opposite,86,0.0096690558125,-5.32377727786e-05,0.019634000249,50
+registered_views,All hidden programs,ensemble,original_gain_attenuation,86,0.022011799035,0.00830567539345,0.0346690777276,62
+registered_views,All hidden programs,ensemble,cell_cycle_gain_attenuation,86,0.0316808548475,0.0212880825571,0.0423803506595,61
+registered_views,Cell cycle and DNA repair,ridge,panels_mixed,86,0.0307487490259,0.011447703245,0.0506161418227,49
+registered_views,Cell cycle and DNA repair,ridge,panels_opposite,86,0.00917812816546,-0.00500688249661,0.0228056959274,47
+registered_views,Cell cycle and DNA repair,ridge,mixed_minus_opposite,86,0.0215706208604,-2.51520152642e-05,0.0439839768268,51
+registered_views,Cell cycle and DNA repair,ridge,original_gain_attenuation,86,0.04903178433,0.0200639354625,0.0762787266488,64
+registered_views,Cell cycle and DNA repair,ridge,cell_cycle_gain_attenuation,86,0.0706024051904,0.0438671503644,0.0970301947275,58
+registered_views,Cell cycle and DNA repair,ensemble,panels_mixed,86,0.0309320685046,0.0114364683503,0.0507880744313,48
+registered_views,Cell cycle and DNA repair,ensemble,panels_opposite,86,0.00908419407278,-0.00435626814165,0.0221590256777,48
+registered_views,Cell cycle and DNA repair,ensemble,mixed_minus_opposite,86,0.0218478744318,0.000632054653917,0.0433068847609,50
+registered_views,Cell cycle and DNA repair,ensemble,original_gain_attenuation,86,0.0477417922878,0.020027464102,0.0737517953566,63
+registered_views,Cell cycle and DNA repair,ensemble,cell_cycle_gain_attenuation,86,0.0695896667197,0.0431044560228,0.0958525045363,61
+registered_views,Degradation,ridge,panels_mixed,86,0.0068903570154,-0.00631641700263,0.0199382301198,49
+registered_views,Degradation,ridge,panels_opposite,86,0.00678846098851,-0.00457624174887,0.0186661944899,45
+registered_views,Degradation,ridge,mixed_minus_opposite,86,0.000101896026886,-0.0116321049167,0.0118358000875,44
+registered_views,Degradation,ridge,original_gain_attenuation,86,0.0131743395148,0.00339015420462,0.0231113190677,53
+registered_views,Degradation,ridge,cell_cycle_gain_attenuation,86,0.0132762355417,-0.000546764881944,0.027199200476,52
+registered_views,Degradation,ensemble,panels_mixed,86,0.00680536750949,-0.00637884747113,0.0198535003357,49
+registered_views,Degradation,ensemble,panels_opposite,86,0.00713920254459,-0.00433486750299,0.0191501977485,44
+registered_views,Degradation,ensemble,mixed_minus_opposite,86,-0.000333835035105,-0.0122359805352,0.0116544856763,42
+registered_views,Degradation,ensemble,original_gain_attenuation,86,0.0140571580729,0.00452174240435,0.0237992468594,54
+registered_views,Degradation,ensemble,cell_cycle_gain_attenuation,86,0.0137233230377,1.914856038e-05,0.0277235060988,54
+registered_views,Metabolism,ridge,panels_mixed,86,0.0316719516891,0.0152075985394,0.0494036287057,57
+registered_views,Metabolism,ridge,panels_opposite,86,0.00941366392686,-0.00199957300442,0.0209577356974,51
+registered_views,Metabolism,ridge,mixed_minus_opposite,86,0.0222582877623,0.00421331872032,0.0411247990667,54
+registered_views,Metabolism,ridge,original_gain_attenuation,86,0.0232374532248,-2.05733418771e-05,0.0452490445823,56
+registered_views,Metabolism,ridge,cell_cycle_gain_attenuation,86,0.045495740987,0.0281501837049,0.0633880090121,56
+registered_views,Metabolism,ensemble,panels_mixed,86,0.0306176958345,0.0146958474367,0.0478195719659,58
+registered_views,Metabolism,ensemble,panels_opposite,86,0.0094845570999,-0.00140376263943,0.0204694235978,54
+registered_views,Metabolism,ensemble,mixed_minus_opposite,86,0.0211331387346,0.00394051452343,0.0388767064965,56
+registered_views,Metabolism,ensemble,original_gain_attenuation,86,0.0239784590604,0.00206164510918,0.0450843636729,57
+registered_views,Metabolism,ensemble,cell_cycle_gain_attenuation,86,0.045111597795,0.0282988894995,0.0622193157982,56
+registered_views,RNA and translation,ridge,panels_mixed,86,0.00718117140732,-0.00677037689568,0.02192911408,51
+registered_views,RNA and translation,ridge,panels_opposite,86,0.00208151332473,-0.00837227470059,0.0129126213633,44
+registered_views,RNA and translation,ridge,mixed_minus_opposite,86,0.00509965808259,-0.00546759140221,0.0158768569047,42
+registered_views,RNA and translation,ridge,original_gain_attenuation,86,0.0109151502571,0.000602548121289,0.0207515104568,55
+registered_views,RNA and translation,ridge,cell_cycle_gain_attenuation,86,0.0160148083397,0.00484977316935,0.0267752524901,56
+registered_views,RNA and translation,ensemble,panels_mixed,86,0.00710166584401,-0.00669977437916,0.0217804582365,49
+registered_views,RNA and translation,ensemble,panels_opposite,86,0.00234845110346,-0.00782637494417,0.0128027628498,45
+registered_views,RNA and translation,ensemble,mixed_minus_opposite,86,0.00475321474055,-0.00602455710434,0.0153499900578,46
+registered_views,RNA and translation,ensemble,original_gain_attenuation,86,0.0110701920519,0.000315732403433,0.0210964352701,56
+registered_views,RNA and translation,ensemble,cell_cycle_gain_attenuation,86,0.0158234067925,0.00477246379674,0.0263724143312,59
+registered_views,Respiration and mitochondria,ridge,panels_mixed,86,0.00710495797155,-0.00306890058047,0.0172239429974,52
+registered_views,Respiration and mitochondria,ridge,panels_opposite,86,0.00514548360779,-0.00326210819584,0.0138730776698,47
+registered_views,Respiration and mitochondria,ridge,mixed_minus_opposite,86,0.00195947436376,-0.00826717515878,0.0122908846634,43
+registered_views,Respiration and mitochondria,ridge,original_gain_attenuation,86,0.00851652907779,-0.00456042050538,0.0217998063017,43
+registered_views,Respiration and mitochondria,ridge,cell_cycle_gain_attenuation,86,0.0104760034416,-0.000571794046405,0.0217247058754,52
+registered_views,Respiration and mitochondria,ensemble,panels_mixed,86,0.00729050855417,-0.00292407473208,0.0172497928315,53
+registered_views,Respiration and mitochondria,ensemble,panels_opposite,86,0.00590389348066,-0.00262399161769,0.0148798200064,44
+registered_views,Respiration and mitochondria,ensemble,mixed_minus_opposite,86,0.00138661507352,-0.00825256220825,0.0113571117355,41
+registered_views,Respiration and mitochondria,ensemble,original_gain_attenuation,86,0.00851861298353,-0.00401681584985,0.0212436684948,44
+registered_views,Respiration and mitochondria,ensemble,cell_cycle_gain_attenuation,86,0.00990522805704,-0.0015981301071,0.0214467026018,53
+registered_views,Stress response,ridge,panels_mixed,86,0.00669940951304,-0.00492427445267,0.018769681909,51
+registered_views,Stress response,ridge,panels_opposite,86,0.0160426118896,0.00615193776027,0.0260602069044,52
+registered_views,Stress response,ridge,mixed_minus_opposite,86,-0.00934320237659,-0.0240822898202,0.00556966116187,39
+registered_views,Stress response,ridge,original_gain_attenuation,86,0.0125276935352,-0.00183713115897,0.0263640837055,49
+registered_views,Stress response,ridge,cell_cycle_gain_attenuation,86,0.00318449115865,-0.0107008443136,0.0175360081678,44
+registered_views,Stress response,ensemble,panels_mixed,86,0.00484331766798,-0.00614926250111,0.0162262744806,50
+registered_views,Stress response,ensemble,panels_opposite,86,0.0145767135136,0.00586455337609,0.0235865002972,54
+registered_views,Stress response,ensemble,mixed_minus_opposite,86,-0.0097333958456,-0.0233906087682,0.00398928883042,37
+registered_views,Stress response,ensemble,original_gain_attenuation,86,0.0113639817485,-0.00219949077396,0.0246508291177,46
+registered_views,Stress response,ensemble,cell_cycle_gain_attenuation,86,0.00163058590289,-0.0114590437197,0.0149329853901,43
+fixed_truth,All hidden programs,ridge,panels_mixed,86,0.0269603665948,0.0143203790768,0.0408118356345,55
+fixed_truth,All hidden programs,ridge,panels_opposite,86,0.0108787964133,0.000106446358401,0.0222768991946,43
+fixed_truth,All hidden programs,ridge,mixed_minus_opposite,86,0.0160815701815,0.00448828497231,0.0278104282662,55
+fixed_truth,All hidden programs,ridge,original_gain_attenuation,86,0.00555074879924,-0.00405943633342,0.0151036488227,52
+fixed_truth,All hidden programs,ridge,cell_cycle_gain_attenuation,86,0.0216323189807,0.00918496470529,0.03358531651,55
+fixed_truth,All hidden programs,ensemble,panels_mixed,86,0.0232779262091,0.013027485551,0.0342740963653,55
+fixed_truth,All hidden programs,ensemble,panels_opposite,86,0.0107794367299,0.00276470231297,0.0189862411331,48
+fixed_truth,All hidden programs,ensemble,mixed_minus_opposite,86,0.0124984894791,0.0036712271101,0.0216244718847,54
+fixed_truth,All hidden programs,ensemble,original_gain_attenuation,86,0.00669303211334,-0.000127018388016,0.0134740685683,54
+fixed_truth,All hidden programs,ensemble,cell_cycle_gain_attenuation,86,0.0191915215925,0.00923910778106,0.028880394853,57
+fixed_truth,Cell cycle and DNA repair,ridge,panels_mixed,86,0.041385493608,0.0182238807034,0.0656701821535,53
+fixed_truth,Cell cycle and DNA repair,ridge,panels_opposite,86,0.00970568348081,-0.0109885037907,0.0309297690156,43
+fixed_truth,Cell cycle and DNA repair,ridge,mixed_minus_opposite,86,0.0316798101272,0.0114519487425,0.0517606164635,56
+fixed_truth,Cell cycle and DNA repair,ridge,original_gain_attenuation,86,0.00778585179655,-0.0115347747843,0.026482600617,44
+fixed_truth,Cell cycle and DNA repair,ridge,cell_cycle_gain_attenuation,86,0.0394656619237,0.0152297531506,0.0635780284181,57
+fixed_truth,Cell cycle and DNA repair,ensemble,panels_mixed,86,0.0372922611309,0.0197750086433,0.0558434894571,54
+fixed_truth,Cell cycle and DNA repair,ensemble,panels_opposite,86,0.0130886669467,-0.0023128582251,0.0278892680813,45
+fixed_truth,Cell cycle and DNA repair,ensemble,mixed_minus_opposite,86,0.0242035941842,0.0093472543744,0.0393089839684,51
+fixed_truth,Cell cycle and DNA repair,ensemble,original_gain_attenuation,86,0.00843648863917,-0.00392368861991,0.0206264251685,49
+fixed_truth,Cell cycle and DNA repair,ensemble,cell_cycle_gain_attenuation,86,0.0326400828233,0.0150363958951,0.0497626136427,60
+fixed_truth,Degradation,ridge,panels_mixed,86,0.00732442945234,-0.00481320720541,0.0189442433298,50
+fixed_truth,Degradation,ridge,panels_opposite,86,0.00701159172058,-0.00246216878714,0.0173691164177,48
+fixed_truth,Degradation,ridge,mixed_minus_opposite,86,0.000312837731763,-0.0128464897156,0.0130751729146,45
+fixed_truth,Degradation,ridge,original_gain_attenuation,86,0.00156106284952,-0.00680322020261,0.0106471172163,43
+fixed_truth,Degradation,ridge,cell_cycle_gain_attenuation,86,0.00187390058128,-0.0102600066765,0.0141008398679,48
+fixed_truth,Degradation,ensemble,panels_mixed,86,0.00828433738182,-0.00319337470977,0.0190735788038,51
+fixed_truth,Degradation,ensemble,panels_opposite,86,0.00786436342494,-0.00115799870297,0.0174867043424,50
+fixed_truth,Degradation,ensemble,mixed_minus_opposite,86,0.000419973956879,-0.012399506168,0.0130063472299,47
+fixed_truth,Degradation,ensemble,original_gain_attenuation,86,0.000701543055696,-0.00702384835062,0.00878185086913,42
+fixed_truth,Degradation,ensemble,cell_cycle_gain_attenuation,86,0.00112151701257,-0.0107006421418,0.0129969219839,49
+fixed_truth,Metabolism,ridge,panels_mixed,86,0.0341066944356,0.0122227325594,0.0580117168591,49
+fixed_truth,Metabolism,ridge,panels_opposite,86,0.0203454908987,0.00265497097185,0.0395714580627,41
+fixed_truth,Metabolism,ridge,mixed_minus_opposite,86,0.0137612035369,-0.00485921724268,0.0328868157618,47
+fixed_truth,Metabolism,ridge,original_gain_attenuation,86,0.0143514467737,-0.00286753289176,0.0327062775332,49
+fixed_truth,Metabolism,ridge,cell_cycle_gain_attenuation,86,0.0281126503106,0.00968595608583,0.0457531355222,59
+fixed_truth,Metabolism,ensemble,panels_mixed,86,0.0267492982242,0.00994571729961,0.0442436465339,49
+fixed_truth,Metabolism,ensemble,panels_opposite,86,0.0151706737458,0.0024534973507,0.0283882002987,45
+fixed_truth,Metabolism,ensemble,mixed_minus_opposite,86,0.0115786244784,-0.00196299571665,0.0251521120055,52
+fixed_truth,Metabolism,ensemble,original_gain_attenuation,86,0.0134196519045,0.000974915486102,0.0265723559435,50
+fixed_truth,Metabolism,ensemble,cell_cycle_gain_attenuation,86,0.0249982763829,0.00984706010085,0.0393833596047,58
+fixed_truth,RNA and translation,ridge,panels_mixed,86,0.0238963788615,0.0111282758695,0.036887569643,57
+fixed_truth,RNA and translation,ridge,panels_opposite,86,0.00560379835613,-0.00548155028711,0.0175049115572,46
+fixed_truth,RNA and translation,ridge,mixed_minus_opposite,86,0.0182925805054,0.00496164685948,0.0313573281534,53
+fixed_truth,RNA and translation,ridge,original_gain_attenuation,86,0.000449413226666,-0.00985512182501,0.0109680025433,48
+fixed_truth,RNA and translation,ridge,cell_cycle_gain_attenuation,86,0.018741993732,0.0071885019224,0.0299497443325,56
+fixed_truth,RNA and translation,ensemble,panels_mixed,86,0.0218414936723,0.0106305664111,0.032928073602,58
+fixed_truth,RNA and translation,ensemble,panels_opposite,86,0.00774242156581,-0.00121744875316,0.0173700420632,51
+fixed_truth,RNA and translation,ensemble,mixed_minus_opposite,86,0.0140990721065,0.00344308865741,0.0247286329917,51
+fixed_truth,RNA and translation,ensemble,original_gain_attenuation,86,0.00611842742844,-0.00256224258864,0.0147947721505,51
+fixed_truth,RNA and translation,ensemble,cell_cycle_gain_attenuation,86,0.0202174995349,0.00977692940275,0.0300465668542,55
+fixed_truth,Respiration and mitochondria,ridge,panels_mixed,86,0.0121583428147,0.000651189120177,0.0238357213035,47
+fixed_truth,Respiration and mitochondria,ridge,panels_opposite,86,0.00767381064134,-0.00245383215723,0.0182306484375,51
+fixed_truth,Respiration and mitochondria,ridge,mixed_minus_opposite,86,0.00448453217335,-0.00647117828742,0.0150333231896,47
+fixed_truth,Respiration and mitochondria,ridge,original_gain_attenuation,86,0.00195615318979,-0.00670242566694,0.0111841474507,44
+fixed_truth,Respiration and mitochondria,ridge,cell_cycle_gain_attenuation,86,0.00644068536314,-0.00331867741621,0.0161051983188,55
+fixed_truth,Respiration and mitochondria,ensemble,panels_mixed,86,0.0120141292356,0.00061926446867,0.0240077842796,48
+fixed_truth,Respiration and mitochondria,ensemble,panels_opposite,86,0.0091427399439,-0.00024419863696,0.0191471092778,51
+fixed_truth,Respiration and mitochondria,ensemble,mixed_minus_opposite,86,0.00287138929171,-0.00800664943973,0.0131213061688,46
+fixed_truth,Respiration and mitochondria,ensemble,original_gain_attenuation,86,0.00244289155306,-0.00644213279672,0.0118264306596,45
+fixed_truth,Respiration and mitochondria,ensemble,cell_cycle_gain_attenuation,86,0.00531428084476,-0.00386325258456,0.01447375185,48
+fixed_truth,Stress response,ridge,panels_mixed,86,0.023919050322,0.00604119409653,0.042307950625,55
+fixed_truth,Stress response,ridge,panels_opposite,86,0.0149107791671,-0.000676170076473,0.0320852748512,44
+fixed_truth,Stress response,ridge,mixed_minus_opposite,86,0.00900827115496,-0.0106015290921,0.0286557087119,47
+fixed_truth,Stress response,ridge,original_gain_attenuation,86,0.00328801217487,-0.0135697782747,0.0206184534451,44
+fixed_truth,Stress response,ridge,cell_cycle_gain_attenuation,86,0.0122962833298,-0.00325827391671,0.0281347761852,46
+fixed_truth,Stress response,ensemble,panels_mixed,86,0.015755464121,0.00243620579293,0.0288214148956,51
+fixed_truth,Stress response,ensemble,panels_opposite,86,0.00836633775543,-0.000716051524642,0.0178907661504,44
+fixed_truth,Stress response,ensemble,mixed_minus_opposite,86,0.00738912636555,-0.00548385726026,0.0204775654454,51
+fixed_truth,Stress response,ensemble,original_gain_attenuation,86,0.00159036520772,-0.00899991639509,0.011947072274,46
+fixed_truth,Stress response,ensemble,cell_cycle_gain_attenuation,86,0.00897949157327,-0.00303660069074,0.0208101175265,46

@@ -1,0 +1,2 @@
+biological_mae,matched_mean_mae,matched_q025,matched_median,matched_q975,matched_mean_mcse,advantage,advantage_pct,pair_ci_low,pair_ci_high,n_pairs_better,n_random_as_good,p_one_sided,n_pairs,n_draws,n_programs,n_omissions,n_positive_programs,n_positive_omissions,min_omission_advantage,max_omission_advantage
+0.515829068459,0.543043246932,0.522347519566,0.542872780161,0.56265303125,0.00045182072766,0.0272141784732,5.01142010824,0.0140441770218,0.040270674262,67,0,0.002,104,499,32,70,28,70,0.0232073203221,0.0303842022845

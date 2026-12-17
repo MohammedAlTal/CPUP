@@ -1,0 +1,38 @@
+{
+  "ablation_manifest_sha256": "de3051b501bb725feff5c521e9e061ed61fa69155d936baca23f4370b320c4fc",
+  "panel_manifest_sha256": "9e1b315d1b73e1f11b348a94adb8dd320ea053b45679f69157510871ed67e3e7",
+  "partition_seed": 4480,
+  "partition": {
+    "A": {
+      "cell_counts": {
+        "single": 23634,
+        "development": 14141,
+        "D_control": 1213,
+        "S_control": 1212
+      },
+      "sorted_barcodes_sha256": "5c5301a3b34ffe4b71963fbf7c32688f5e5cc990e81d45ed57685ec58d06d407"
+    },
+    "B": {
+      "cell_counts": {
+        "single": 23635,
+        "development": 14140,
+        "S_control": 1213,
+        "D_control": 1212
+      },
+      "sorted_barcodes_sha256": "fc4f6f665db7e22158a36af582e07932f825bee5f0d905e8034ea97fe2ab1cb7"
+    }
+  },
+  "partition_blocks": [
+    "condition_role",
+    "condition",
+    "gemgroup"
+  ],
+  "fits": "archived fold of each pair",
+  "full_score_check": "Recombined raw counts reproduce both parent shifts, observed shift and calibrated forecast for all 4056 rows within 1e-10.",
+  "output_sha256": {
+    "half-scores.csv": "7d00498fa5ddffa60956915aa836f73083101b7fed65c6fd1bbbf12a8090e3ea",
+    "thresholds.csv": "8cc7af3930914f149f80c5a8a5d6035c56713e621bd8850f889f601396c75805",
+    "strata-checks.csv": "be7432be2412ddb55198b951153290975dc313a80ea6bfdb099c40e0e38f800d",
+    "signed-event-recovery.csv": "b32bd147073738d955e2e784e4145fd67d87799c9a47cbced1ac0875a95f5443"
+  }
+}

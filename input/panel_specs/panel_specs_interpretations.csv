@@ -1,0 +1,40 @@
+program_id,domain,readout,interpretation,review_priority
+aminoacyl_trna_synthetases,RNA and protein synthesis,tRNA charging enzyme transcripts,Enzyme RNA summarizes expression of the translation machinery. Direct assessment of tRNA charging requires additional measurements.,routine
+ap1_immediate_early,Transcriptional responses,Immediate early response transcripts,Response timing and loss of induced targets can substantially change this short signature.,priority
+apoptosis_regulators,Stress and proteostasis,Apoptosis regulator transcripts,Pro-death and survival factors coexist here. The mean has no single directional interpretation for cell death.,priority
+atf4_integrated_stress,Stress and proteostasis,Integrated stress response transcripts,Translation of ATF4 and the fraction of responding cells can affect interpretation of downstream RNA.,routine
+cellcycle_G2M,Cell cycle and DNA maintenance,G2 and mitotic transcripts,The phase composition of the cell population can alter its score. Verify the registry reconstruction against the cited list.,priority
+cellcycle_S,Cell cycle and DNA maintenance,S phase transcripts,The fraction of cycling cells can alter this score. Verify the registry reconstruction against the cited list.,priority
+cholesterol_biosynthesis_srebp2,Metabolism and organelles,Cholesterol synthesis transcripts,These enzyme transcripts describe a sterol response. Sterol abundance and synthesis rate require separate measurements.,routine
+chromosome_condensation_cohesion,Cell cycle and DNA maintenance,Condensin and cohesin transcripts,Condensin and cohesin perform related functions and may respond differently across cell-cycle states.,routine
+cytosolic_ribosomal_proteins,RNA and protein synthesis,Cytosolic ribosomal protein transcripts,High abundance and RNA composition can dominate covariance across RNA readouts.,routine
+dna_replication_fork,Cell cycle and DNA maintenance,DNA replication machinery transcripts,Several replication markers are shared with phase scores. Use disjoint versions for network validation.,routine
+fatty_acid_lipogenesis_srebp1,Metabolism and organelles,Lipid synthesis transcripts,A shift measures the RNA expression of enzymes and regulators. Lipogenic flux requires functional measurement.,routine
+g1s_replication,Cell cycle and DNA maintenance,G1/S replication marker transcripts,The original four markers measure replication-associated RNA and can track differences in the fraction of cycling cells.,routine
+general_transcription_machinery,RNA and protein synthesis,Basal transcription machinery transcripts,Whole-library normalization can hide a global change in total RNA. Absolute transcription rate needs external calibration.,priority
+glycolytic_enzymes,Metabolism and organelles,Glycolytic enzyme transcripts,The original nine markers cover the RNA machinery for glycolysis. Flux and lactate output require independent measurement.,routine
+heat_shock_response_hsf1,Stress and proteostasis,Heat shock and chaperone transcripts,Constitutive and inducible chaperones can contribute different signals. Check common markers with other stress scores.,routine
+homologous_recombination_fanconi,Cell cycle and DNA maintenance,DNA repair pathway transcripts,Fanconi and homologous recombination markers can track cell-cycle composition and repair machinery abundance.,routine
+hypoxia_hif1_targets,Stress and proteostasis,Hypoxia-responsive transcripts,Glycolytic enzymes recur in this list. Remove shared markers before relating it to glycolysis.,priority
+iron_heme_homeostasis,Metabolism and organelles,Iron and heme handling transcripts,Iron transport storage and heme synthesis play distinct roles. A single directional label for iron status is inappropriate.,priority
+kinetochore_spindle_checkpoint,Cell cycle and DNA maintenance,Kinetochore and checkpoint transcripts,Transcript changes can track the fraction of cells in mitosis. Check overlap with the G2/M score.,routine
+lysosome_vatpase_tfeb,Metabolism and organelles,Lysosome and acidification machinery transcripts,Pump and trafficking gene expression describes a lysosomal response. Functional pH and cargo turnover require separate assays.,routine
+mcm_prereplication_complex,Cell cycle and DNA maintenance,Origin licensing transcripts,Overlap with G1/S and DNA replication modules can create mathematical dependence.,routine
+mitochondrial_biogenesis,Metabolism and organelles,Mitochondrial biogenesis transcripts,Factors for replication and transcription can covary. Organelle abundance requires separate measurement.,routine
+mitochondrial_ribosome,RNA and protein synthesis,Mitochondrial ribosome transcripts,These nuclear transcripts reflect mitochondrial translation machinery. Check dependence on overall mitochondrial programs.,routine
+myc_targets_core,Transcriptional responses,Growth-associated MYC target transcripts,Metabolic and biosynthetic genes in this list can respond to several regulators. A score increase alone does not identify MYC.,priority
+nfkb_targets,Transcriptional responses,NF-kB associated response transcripts,Feedback inhibitors contribute to the small marker set. Dependency on one remaining gene deserves review.,priority
+nrf2_antioxidant_targets,Stress and proteostasis,Antioxidant response transcripts,Iron handling and redox enzymes belong to several signatures. Check overlapping genes and context-specific provenance.,priority
+oxphos_complex_I,Metabolism and organelles,Complex I subunit transcripts,Stoichiometry of subunits and catalytic function of assembled complex I require distinct evidence.,routine
+oxphos_complex_III_IV_V,Metabolism and organelles,Respiratory complexes III and IV transcripts,The shared score contains CYC1 UQCR and COX genes. All ATP5 symbols differ between the source lists. Complex V needs a separate identifier review.,priority
+pentose_phosphate_nadph,Metabolism and organelles,Pentose phosphate and NADPH enzyme transcripts,Some NADPH-generating enzymes act outside the pentose phosphate pathway. Read the score as a mixed enzyme set.,priority
+proteasome_core,Stress and proteostasis,Proteasome subunit transcripts,The RNA proxy covers proteasome subunit expression. Changes in proteolytic activity require a separate measurement.,routine
+purine_synthesis,Metabolism and organelles,Purine synthesis transcripts,RNA levels summarize parts of nucleotide biosynthesis and may covary with proliferation.,routine
+pyrimidine_dntp_synthesis,Metabolism and organelles,Pyrimidine and dNTP synthesis transcripts,The nucleotide pools and replication demand can both influence these enzyme transcripts.,routine
+ribosome_biogenesis_nucleolar,RNA and protein synthesis,Ribosome biogenesis transcripts,Biogenesis factors can co-vary with MYC-associated growth and cell-cycle programs.,routine
+serine_glycine_one_carbon,Metabolism and organelles,Serine glycine and one-carbon transcripts,This combines multiple linked metabolic reactions and compartments. Functional flux can vary among branches.,routine
+spliceosome_core,RNA and protein synthesis,Spliceosome component transcripts,These RNAs reflect machinery abundance. Specific splice changes require exon- or junction-level readouts.,routine
+tca_cycle,Metabolism and organelles,TCA cycle enzyme transcripts,TCA flux depends on substrate availability and regulation in addition to RNA.,routine
+tgfb_smad_response,Transcriptional responses,TGF-beta and SMAD associated transcripts,Only four symbols are shared before control filtering. Inspect marker loss and context before interpreting signaling.,priority
+translation_initiation_elongation,RNA and protein synthesis,Translation factor transcripts,Expression of initiation and elongation machinery alone is insufficient to determine protein synthesis rate.,routine
+unfolded_protein_response,Stress and proteostasis,Unfolded protein response transcripts,IRE1 PERK and ATF6 branches can respond differently. Use branch-specific evidence when interpreting a broad response.,routine

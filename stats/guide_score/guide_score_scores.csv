@@ -1,0 +1,9 @@
+study,endpoint_group,model,design,assay,parent_features,n_pairs,parent_mae,measured_mae,absolute_gain,percent_gain,ci_low,ci_high,pairs_improved
+registered_views,All hidden programs,ridge,mixed,original,common_parents,86,0.455093503507,0.427193720562,0.027899782945,6.13056058371,0.0126020911321,0.0431811263015,63
+registered_views,All hidden programs,ridge,mixed,cell_cycle,common_parents,86,0.455093503507,0.409695557709,0.0453979457982,9.97552051355,0.031416606153,0.0597840803518,65
+registered_views,All hidden programs,ridge,opposite,original,common_parents,86,0.513261337381,0.507547143319,0.00571419406231,1.11331083137,-0.00479921172239,0.0162570342963,51
+registered_views,All hidden programs,ridge,opposite,cell_cycle,common_parents,86,0.513261337381,0.500122754996,0.0131385823849,2.55982312089,0.00176034748674,0.0245032520841,47
+registered_views,All hidden programs,ensemble,mixed,original,common_parents,86,0.45614945632,0.427959363156,0.0281900931637,6.18001244398,0.0129678075577,0.0432992706615,63
+registered_views,All hidden programs,ensemble,mixed,cell_cycle,common_parents,86,0.45614945632,0.410808178281,0.0453412780384,9.94000484057,0.0311628081362,0.0595468686911,64
+registered_views,All hidden programs,ensemble,opposite,original,common_parents,86,0.514928557915,0.508750263787,0.00617829412876,1.199835207,-0.00362953470326,0.0160184852261,52
+registered_views,All hidden programs,ensemble,opposite,cell_cycle,common_parents,86,0.514928557915,0.501268134724,0.013660423191,2.65287737124,0.00255992320493,0.0247073198502,48

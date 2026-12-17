@@ -1,0 +1,6 @@
+fold,alpha,n_train_targets,n_heldout_targets,n_train_cells,n_heldout_single_cells,n_fit_controls,n_reference_controls,n_coordinates
+1,10,84,21,5876,1344,500,500,512
+2,10,84,21,5876,1344,500,500,512
+3,10,84,21,5876,1344,500,500,512
+4,10,84,21,5876,1344,500,500,512
+5,10,84,21,5876,1344,500,500,512

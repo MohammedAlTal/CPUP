@@ -1,0 +1,31 @@
+# Recovering large departures from addition
+
+This local design note precedes fitting the new estimator. We have already seen aggregate and pair-level outcomes from earlier work on both screens. Treat the comparisons as retrospective. No new model or choice will be evaluated on the 27-pair v1 holdout under the v1 endpoint.
+
+## Question and estimator
+
+Can we rank which **gene under which pair** will show a large nonadditive expression response? For measured log-scale changes A and B from each single, define the residual as observed double effect minus A minus B. A positive residual means above that additive forecast. This does not define causal program edges or molecular synergy.
+
+Our proposed extension is a **partner-conditioned residual ranker**. The unit is a gene under a double. Predict both tails explicitly with a shared learner. Each observation enters twice, once oriented above and once below addition. Training positives are the appropriate tail beyond the 96th percentile of absolute residuals in the outer training set. This approximately matches the rarity of the public task. Use the sum of the two tail scores to rank events and the larger score for direction. These scores are for ranking. They are not calibrated false discovery probabilities.
+
+- Base features include the two unordered oriented single shifts, their sum, difference, product, parent profile size and agreement, baseline abundance and variation across singles. No perturbation names or gene identifiers enter the learner.
+- For a query pair, borrow residuals from training pairs that share one parent. Compare their **other** parent to the query's other parent by cosine similarity of the measured single profiles. Use a weight of exp[2(cosine − 1)]. Pool both orientations symmetrically, shrink the resulting signed and absolute residual means toward the gene's training means with two units of prior weight and carry support and spread into the ranking model. Also supply the uniform-sharing estimates to distinguish conditioning from simple recurrence.
+- Rebuild every residual-derived feature from the other four inner folds when generating training examples. Use all outer training doubles for query features. Training labels never use a held-out double. A pair's genes always stay together. Fit a pooled histogram gradient boosting classifier with 100 iterations, 12 leaves, learning rate 0.06, minimum leaf size 60, L2 penalty 4 and early stopping disabled. Use seed 4551, no search. Fixed ablations use only the base features, then add gene and unweighted shared-parent summaries. Compare against gene-wise fixed ridge, sum-only ridge and absolute additive response (the no-change ranking). Addition itself produces constant zero departures and has no meaningful retrieval ordering.
+
+## Norman primary endpoint
+
+Replay the [published gene-level task](../score_notes/score_notes_publishedBenchmark.md). On each of five original splits, train on 62 doubles and evaluate on the other 62. Use the existing 1,000 genes and public evaluation labels, boundaries and arithmetic. The original full-screen thresholds enter evaluation only. The primary comparison is mean average precision against three-feature gene-wise ridge over five splits. Report average precision per split, within-pair gene ranking, top 100 precision, signed recovery, and the paper's recall curve including 10%, 20% and 50% false discovery proportion. Report the paper's operating points as retrospective summaries. Only the recall curves can be directly compared to the published roster. Also examine performance by how many parents have training doubles. Results are descriptive on overlapping splits.
+
+## Wessels technical check
+
+Reuse the frozen 136-pair inventory and folds. Select 1,000 abundant unique endogenous non-target symbols by S controls, excluding duplicate source symbols. Use the per-condition average of log₂(1 + 10,000 × endogenous count fraction) relative to controls. Use disjoint halves of single cells, with S for input singles and D for training doubles. Use pooled training doubles for the same 96th-percentile training definition. Refit within this screen.
+
+Evaluate only on the 86 held-out doubles with at least 30 cells in each array orientation. For the first orientation use D and the original input singles. For the second use the other single halves and T controls for the double and singles. No T or second-half parent measurements enter prediction. Call a response corroborated if both residuals exceed the training threshold in absolute value with matching sign. Report the fully separate second measurement by itself as a sensitivity check. The shared first measurement and small single halves can make large residuals partly reflect noise. This is a technical check in a second screen, with a different endpoint from Norman. It is not an independent mechanistic validation.
+
+## Guardrails
+
+Check parent exchangeability, train–query disjointness, label isolation, independent reconstruction of reference curves and overlap of events across repeated splits. Preserve full results for unsuccessful comparisons. Do not use a favorable subset to replace the primary score. The estimator combines established building blocks. Its proposed contribution is the specific transfer and directional ranking rule, with experimental controls to isolate its value.
+
+## Checks added by the independent reference review before fitting
+
+Include a capacity-matched base classifier using only the oriented sum, abundance and single-response dispersion. Compare with the full two-parent inputs and the two memory variants. Also score removal of CEBPA and CEBPE pairs from the Norman evaluation because they carry 45.9% of the reference positives. This check leaves model fits fixed. Report the raw hit count and distinct pairs in the first 100, the fraction of positive calls whose predicted direction agrees, and the fraction of recovered events that reinforce or oppose the parent sum. Use an empirical threshold on the outer training set only for Wessels. In the two-array check, orientation 1 is a double relative to D versus singles relative to S. Orientation 2 and its own single halves share T. Store all 101 recall coordinates. A second control on Norman is a strict ranking by the absolute parent product.

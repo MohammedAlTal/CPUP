@@ -1,0 +1,48 @@
+{
+  "source": "WesselsSatija2023.h5ad",
+  "selected_input_sha256": "470748abbeec66a4beb65c27313396264089cdc60dae3f04364c440a54fc3756",
+  "registry_sha256": "cc2562722f6266b5aa520cc707deac3fa2678fcf7c37a0a434a70dfb0b2f4177",
+  "selection": "All supplied Wessels A_manual and B_hallmark rows. Single labels with at least 30 cells.",
+  "rna_columns_zero_based": "[0, 20631)",
+  "excluded_tail_columns": 421,
+  "screen": "Unique non-target symbols including VPRBP/DCAF1 exclusion, S detection >=5% and CPM >=1.",
+  "minimum_panel_size": 4,
+  "candidate_genes": 3006,
+  "eligible_candidate_genes": 2946,
+  "control_seed": 4480,
+  "source_row_indexing": "Zero-based H5AD observation index.",
+  "control_pools": {
+    "D": 141,
+    "S": 142,
+    "T": 141
+  },
+  "s_controls_by_lane": {
+    "L1": 17,
+    "L2": 40,
+    "L3": 34,
+    "L4": 51
+  },
+  "single_cells": 2146,
+  "single_conditions": 26,
+  "single_conditions_in_pairs": 24,
+  "cell_half_seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "denominator_check": "Replace endogenous totals with obs/ncounts, holding cells, splits and markers fixed.",
+  "score": "Mean marker log2 ratio of pooled RNA CPM to library-weighted lane controls, pseudocount 0.05.",
+  "output_sha256": {
+    "summary.csv": "99ecd6f9b114669457ce8d4bcf69aed585e54e7526c077ebf918fafdce1b46e6",
+    "panel-qc.csv": "d0af64475d3f46bd9de378e01cf859ebd14c041f73aa4031852186c2803ade35",
+    "control-roles.csv": "44db5f8130e8bbbf2f248b6212b560820014e199c47223926886bbebaa1808de",
+    "single-support.csv": "0b5bb5b154ad9eaf7e2c2093ebe3ca52aadb166b75ca8a2b16a47f91da7fac11"
+  }
+}

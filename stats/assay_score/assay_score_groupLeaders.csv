@@ -1,0 +1,29 @@
+endpoint_group,model,assay,runner_up,absolute_gain,percent_gain,margin,margin_ci_low,margin_ci_high,unique_leader,indistinguishable_alternatives,outer_folds_selected,dataset
+All hidden programs,ridge,original,cell_cycle,0.0319203918696,4.53232935531,0.00251132614452,-0.0222224326965,0.0272450849856,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis,3,norman
+All hidden programs,ensemble,growth,original,0.0276305906132,3.99943621894,0.000357139327604,-0.0186086994164,0.0193229780716,False,bioenergetics|cell_cycle|inflammatory|original|proteostasis,2,norman
+Cell cycle and DNA repair,ridge,original,cell_cycle,0.0290718301952,3.57323858202,0.00447983140922,-0.0561742462569,0.0651339090753,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis|redox_hypoxia,2,norman
+Cell cycle and DNA repair,ensemble,original,cell_cycle,0.0216288484614,2.69660893612,0.00549786735633,-0.0410402176166,0.0520359523292,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis|redox_hypoxia,3,norman
+Degradation,ridge,growth,inflammatory,0.0458391984141,10.3994442775,0.00429834567586,-0.0288885070006,0.0374851983524,False,bioenergetics|cell_cycle|inflammatory|original|proteostasis,3,norman
+Degradation,ensemble,growth,inflammatory,0.0416240092579,9.29401019116,0.000538379777535,-0.0276115169525,0.0286882765075,False,cell_cycle|inflammatory|proteostasis,2,norman
+Metabolism,ridge,original,growth,0.0302603380787,3.9519510782,0.00123827047785,-0.0327313124064,0.0352078533621,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis|redox_hypoxia,2,norman
+Metabolism,ensemble,growth,original,0.029903691789,3.99588361769,0.000652738067671,-0.0244566926348,0.0257621687701,False,bioenergetics|cell_cycle|inflammatory|original|proteostasis|redox_hypoxia,3,norman
+RNA and translation,ridge,growth,original,0.0535838521808,9.41459310039,0.00421108564955,-0.0214643944071,0.0298865657062,False,bioenergetics|cell_cycle|inflammatory|original,4,norman
+RNA and translation,ensemble,growth,cell_cycle,0.0488731282846,8.73923220374,0.00676974509456,-0.0101722707542,0.0237117609433,False,cell_cycle|inflammatory|original,3,norman
+Respiration and mitochondria,ridge,original,growth,0.0405623036549,7.44937311238,0.0139799728343,-0.00947718609103,0.0374371317597,False,cell_cycle|growth,5,norman
+Respiration and mitochondria,ensemble,original,growth,0.0359116870092,6.56455434021,0.00945021389088,-0.0085326859161,0.0274331136979,False,cell_cycle|growth,5,norman
+Stress response,ridge,redox_hypoxia,cell_cycle,0.0103247856704,0.952812451004,0.00122995093296,-0.0521653055884,0.0546252074543,False,bioenergetics|cell_cycle|growth|inflammatory|original|proteostasis,4,norman
+Stress response,ensemble,growth,cell_cycle,0.012605212579,1.22957612581,0.00104360307038,-0.0203062953145,0.0223935014553,False,bioenergetics|cell_cycle|inflammatory|original|proteostasis|redox_hypoxia,0,norman
+All hidden programs,ridge,cell_cycle,original,0.0372966566738,7.50740130194,0.00745917595357,-0.00470443209464,0.0196227840018,False,original,5,wessels
+All hidden programs,ensemble,cell_cycle,original,0.0369375979048,7.43090270284,0.00758641046631,-0.00466647664309,0.0198392975757,False,original,5,wessels
+Cell cycle and DNA repair,ridge,cell_cycle,original,0.0567896799106,11.2691621477,0.0148952260537,-0.00975299256471,0.0395434446722,False,growth|original,5,wessels
+Cell cycle and DNA repair,ensemble,cell_cycle,original,0.0563341439012,11.1783991894,0.0151298467283,-0.00940583441276,0.0396655278694,False,growth|original,5,wessels
+Degradation,ridge,original,cell_cycle,0.0272409021424,7.6040951951,0.00280281330093,-0.0157597137476,0.0213653403495,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis,4,wessels
+Degradation,ensemble,original,cell_cycle,0.0272409021424,7.6040951951,0.00280281330093,-0.0157460665731,0.0213516931749,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis,4,wessels
+Metabolism,ridge,cell_cycle,growth,0.0539791029749,9.99869663009,0.000141848385966,-0.0144053270434,0.0146890238153,False,growth|original,4,wessels
+Metabolism,ensemble,cell_cycle,growth,0.0532586104496,9.87014617034,0.000223011271907,-0.0143401689751,0.0147861915189,False,growth|original,4,wessels
+RNA and translation,ridge,cell_cycle,proteostasis,0.0328879282001,6.99441304318,0.00330883424608,-0.0185533356213,0.0251710041134,False,bioenergetics|growth|original|proteostasis,3,wessels
+RNA and translation,ensemble,cell_cycle,proteostasis,0.0329384864512,7.01115473146,0.00346233072273,-0.0182909637462,0.0252156251917,False,bioenergetics|growth|original|proteostasis,3,wessels
+Respiration and mitochondria,ridge,cell_cycle,original,0.0157987057623,3.31369597428,3.00562286466e-05,-0.0127071484403,0.0127672608976,False,bioenergetics|growth|original|proteostasis,3,wessels
+Respiration and mitochondria,ensemble,cell_cycle,bioenergetics,0.0156979603479,3.29002665783,0.000802558798691,-0.0114336429909,0.0130387605883,False,bioenergetics|growth|original|proteostasis,4,wessels
+Stress response,ridge,original,cell_cycle,0.0178297839223,3.06447452074,0.00469241089068,-0.0153444787288,0.0247293005102,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis|redox_hypoxia,3,wessels
+Stress response,ensemble,original,cell_cycle,0.0195062682771,3.33173772648,0.0074056407577,-0.0122756493216,0.027086930837,False,bioenergetics|cell_cycle|growth|inflammatory|proteostasis|redox_hypoxia,4,wessels

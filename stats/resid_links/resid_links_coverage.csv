@@ -1,0 +1,59 @@
+program,norman_source,wessels_source,norman_present,wessels_present,shared,decision,matched_genes
+aminoacyl_trna_synthetases,20,20,0,1,0,Fewer than six matched genes,
+ap1_immediate_early,7,10,0,1,0,Fewer than six matched genes,
+apoptosis_regulators,14,16,2,0,0,Fewer than six matched genes,
+atf4_integrated_stress,13,13,1,1,1,Fewer than six matched genes,EIF4EBP1
+bcrabl_stat5_feedback,6,0,0,0,0,Fewer than six matched genes,
+cellcycle_G2M,49,53,7,16,6,Below 40% of a source list,ANP32E;CENPF;CKS2;HMGB2;SMC4;TUBB4B
+cellcycle_S,43,43,3,4,2,Fewer than six matched genes,NASP;TYMS
+cholesterol_biosynthesis_srebp2,17,17,1,1,0,Fewer than six matched genes,
+chromosome_condensation_cohesion,16,16,2,5,2,Fewer than six matched genes,PTTG1;SMC4
+complement_surface,5,0,0,0,0,Fewer than six matched genes,
+cytokine_components,6,0,0,0,0,Fewer than six matched genes,
+cytosolic_ribosomal_proteins,77,76,76,75,75,Included,RPL10;RPL10A;RPL11;RPL12;RPL13;RPL13A;RPL14;RPL15;RPL18;RPL18A;RPL19;RPL21;RPL22;RPL23;RPL23A;RPL24;RPL26;RPL27;RPL27A;RPL28;RPL29;RPL3;RPL30;RPL31;RPL32;RPL34;RPL35;RPL35A;RPL36;RPL36A;RPL37;RPL37A;RPL38;RPL39;RPL4;RPL41;RPL5;RPL7;RPL7A;RPL8;RPL9;RPLP0;RPLP1;RPLP2;RPS10;RPS11;RPS12;RPS13;RPS14;RPS15;RPS15A;RPS16;RPS17;RPS18;RPS19;RPS2;RPS20;RPS21;RPS23;RPS24;RPS25;RPS26;RPS27;RPS27A;RPS28;RPS29;RPS3;RPS3A;RPS4X;RPS5;RPS6;RPS7;RPS8;RPS9;RPSA
+dna_replication_fork,25,25,1,2,1,Fewer than six matched genes,POLD2
+erythroid_membrane_cytoskeleton,10,0,4,0,0,Fewer than six matched genes,
+erythroid_output,4,0,2,0,0,Fewer than six matched genes,
+erythroid_transcription_factors,9,0,0,0,0,Fewer than six matched genes,
+fatty_acid_lipogenesis_srebp1,11,10,0,0,0,Fewer than six matched genes,
+g1s_replication,4,4,0,0,0,Fewer than six matched genes,
+general_transcription_machinery,34,34,9,5,4,Fewer than six matched genes,GTF2I;POLR2I;POLR2J;POLR2L
+globin_genes,6,0,3,0,0,Fewer than six matched genes,
+glycolytic_enzymes,9,9,7,6,6,Included,ENO1;GAPDH;LDHA;PGK1;PKM;TPI1
+heat_shock_response_hsf1,13,12,7,8,7,Included,DNAJA1;HSP90AA1;HSP90AB1;HSPA8;HSPB1;HSPD1;HSPE1
+hematopoietic_regulators,6,0,0,0,0,Fewer than six matched genes,
+heme_biosynthesis_pathway,9,0,1,0,0,Fewer than six matched genes,
+homologous_recombination_fanconi,29,29,0,0,0,Fewer than six matched genes,
+hypoxia_hif1_targets,12,12,4,3,3,Fewer than six matched genes,ENO1;LDHA;PGK1
+interferon_stimulated_genes,0,9,0,0,0,Fewer than six matched genes,
+iron_heme_homeostasis,14,14,6,4,4,Fewer than six matched genes,FTH1;FTL;PCBP1;PCBP2
+kinetochore_spindle_checkpoint,27,28,3,4,2,Fewer than six matched genes,CENPF;CENPW
+lysosome_vatpase_tfeb,29,30,3,5,3,Fewer than six matched genes,ATP6V0B;ATP6V1F;ATP6V1G1
+mapk_erk_output,0,4,0,0,0,Fewer than six matched genes,
+mcm_prereplication_complex,16,16,0,1,0,Fewer than six matched genes,
+mhci_antigen_processing_extended,11,0,2,0,0,Fewer than six matched genes,
+mhci_loading,4,0,1,0,0,Fewer than six matched genes,
+mitochondrial_biogenesis,13,13,1,1,1,Fewer than six matched genes,SSBP1
+mitochondrial_ribosome,72,71,34,10,10,Below 40% of a source list,MRPL18;MRPL20;MRPL3;MRPL33;MRPL37;MRPL41;MRPL52;MRPL57;MRPS21;MRPS34
+mll_af9_hoxa_program,0,12,0,3,0,Fewer than six matched genes,
+monocyte_macrophage_receptors,0,9,0,0,0,Fewer than six matched genes,
+myc_targets_core,13,14,10,9,7,Overlaps glycolysis and chaperones,HSPD1;LDHA;NME1;NPM1;ODC1;PA2G4;SRM
+myeloid_phagocyte_signature,0,15,0,9,0,Fewer than six matched genes,
+myeloid_progenitor_granules,0,4,0,4,0,Fewer than six matched genes,
+nfkb_targets,6,7,0,0,0,Fewer than six matched genes,
+nrf2_antioxidant_targets,13,14,3,3,3,Fewer than six matched genes,FTH1;FTL;TKT
+oxphos_complex_I,37,37,30,27,24,Included,NDUFA1;NDUFA11;NDUFA12;NDUFA2;NDUFA3;NDUFA6;NDUFB1;NDUFB10;NDUFB11;NDUFB2;NDUFB3;NDUFB4;NDUFB5;NDUFB7;NDUFB8;NDUFB9;NDUFC1;NDUFC2;NDUFS3;NDUFS5;NDUFS6;NDUFS7;NDUFS8;NDUFV2
+oxphos_complex_III_IV_V,37,37,18,35,18,Included,COX4I1;COX5A;COX5B;COX6A1;COX6B1;COX6C;COX7A2;COX7B;COX7C;COX8A;CYC1;UQCR10;UQCR11;UQCRB;UQCRC1;UQCRFS1;UQCRH;UQCRQ
+pentose_phosphate_nadph,9,9,2,2,2,Fewer than six matched genes,TALDO1;TKT
+proteasome_core,31,31,17,16,13,Included,PSMA1;PSMA4;PSMA5;PSMA7;PSMB1;PSMB2;PSMB3;PSMB4;PSMB5;PSMC3;PSMD4;PSMD7;PSMD8
+purine_synthesis,12,12,1,0,0,Fewer than six matched genes,
+pyrimidine_dntp_synthesis,14,14,5,6,5,Fewer than six matched genes,DHFR;DTYMK;DUT;NME1;TYMS
+replication_dependent_histones,22,0,0,0,0,Fewer than six matched genes,
+ribosome_biogenesis_nucleolar,49,49,11,5,3,Fewer than six matched genes,DDX21;NHP2;NPM1
+s100_alarmins,0,7,0,5,0,Fewer than six matched genes,
+serine_glycine_one_carbon,13,13,3,1,1,Fewer than six matched genes,DHFR
+spliceosome_core,35,35,16,18,14,Included,DDX46;LSM2;LSM3;LSM5;SF3B2;SF3B5;SNRPA1;SNRPB;SNRPC;SNRPD1;SNRPD2;SNRPE;SNRPF;SNRPG
+tca_cycle,20,20,2,3,2,Fewer than six matched genes,MDH2;SDHC
+tgfb_smad_response,5,7,0,0,0,Fewer than six matched genes,
+translation_initiation_elongation,28,28,21,22,20,Included,EEF1A1;EEF1B2;EEF1D;EEF2;EIF1AX;EIF2S2;EIF2S3;EIF3A;EIF3E;EIF3F;EIF3G;EIF3H;EIF3I;EIF3K;EIF3L;EIF3M;EIF4G1;EIF4H;EIF5;EIF5B
+unfolded_protein_response,20,20,6,8,6,Below 40% of a source list,CALR;CANX;HSP90B1;PDIA6;SDF2L1;SSR2

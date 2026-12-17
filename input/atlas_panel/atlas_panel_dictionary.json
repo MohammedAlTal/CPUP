@@ -1,0 +1,1659 @@
+{
+  "source": {
+    "file": "html/BMEN4480_GroupProject_CellPrograms.html",
+    "sha256": "08b2b247ac4598d9070ba40ee3b28006a486d1f68f73b91655a62a55358f889d",
+    "html_title": "K562 Cell Programs — Norman 2019 (BMEN4480)",
+    "language": "en"
+  },
+  "title": "K562 Cell Programs — Norman et al. 2019",
+  "subtitle": "12 literature-based programs for CRISPRa perturbation modeling · BMEN4480 Class Project",
+  "reported_dataset": {
+    "header_labels": [
+      "111,445 cells · 9,629 QC-filtered genes",
+      "11,855 NegCtrl pseudobulk",
+      "K562 (CML leukemia, BCR-ABL1+)",
+      "CPM ≥ 1 & ≥ 5% cells"
+    ],
+    "total_cells": 111445,
+    "control_cells_in_pseudobulk": 11855,
+    "input_genes": 33694,
+    "qc_filtered_genes": 9629,
+    "minimum_control_pseudobulk_cpm": 1,
+    "minimum_percent_control_cells_expressing": 5,
+    "source_note": "CPM threshold ≥ 1 and ≥ 5% NegCtrl cells. CPM computed from 11,855 control cells summed to pseudobulk. Genes listed are verified in the QC-filtered set (9,629 genes from 33,694 total). Norman et al. 2019 Science doi:10.1126/science.aax4438."
+  },
+  "conversion_note": "The two Python dictionaries retain the identifiers and membership in the HTML code blocks. The K562 program cards and network use their own numbering. For example, P2 means cell cycle in PROGRAMS_K562 and JAK–STAT in the cards. Gene rows are the displayed marker tables. Network and negative-control statements are source annotations.",
+  "python_reference": {
+    "title": "Python Reference — Copy into your model code",
+    "blocks": {
+      "PROGRAMS_K562": {
+        "label": "K562 (Norman 2019) — all 12 programs",
+        "comments": [
+          "# Norman 2019 — K562 leukemia (data/norman2019/)"
+        ]
+      },
+      "PROGRAMS_PBMC": {
+        "label": "Healthy PBMC (Stephenson 2021) — 10 programs",
+        "comments": [
+          "# Stephenson 2021 — Healthy PBMC (data/stephenson2021/)",
+          "# P1 & P9 excluded (K562-specific); MT- genes not in this panel"
+        ]
+      }
+    }
+  },
+  "PROGRAMS_K562": {
+    "P1": {
+      "name": "BCR-ABL1 Signaling",
+      "genes": [
+        "ABL1",
+        "CRKL",
+        "GRB2",
+        "SOS1",
+        "STAT5A",
+        "STAT5B",
+        "BCL2",
+        "MYC",
+        "CDK4"
+      ]
+    },
+    "P2": {
+      "name": "Cell Cycle & Proliferation",
+      "genes": [
+        "CCND1",
+        "CDK4",
+        "CDK6",
+        "PCNA",
+        "MCM2",
+        "MCM7",
+        "E2F1",
+        "RB1",
+        "CDKN1A"
+      ]
+    },
+    "P3": {
+      "name": "Apoptosis & Survival",
+      "genes": [
+        "BCL2",
+        "BCL2L1",
+        "BAX",
+        "CASP3",
+        "CASP9",
+        "BIRC5",
+        "MCL1",
+        "TP53",
+        "PMAIP1"
+      ]
+    },
+    "P4": {
+      "name": "NF-kB Inflammatory",
+      "genes": [
+        "NFKB1",
+        "RELA",
+        "IKBKB",
+        "TNFAIP3",
+        "IL6",
+        "CXCL8",
+        "CCL2",
+        "TRAF2"
+      ]
+    },
+    "P5": {
+      "name": "JAK-STAT Cytokine",
+      "genes": [
+        "JAK1",
+        "JAK2",
+        "STAT3",
+        "STAT1",
+        "SOCS1",
+        "SOCS3",
+        "IRF1",
+        "IL2RG",
+        "IFNGR1"
+      ]
+    },
+    "P6": {
+      "name": "MHC-I Antigen Presentation",
+      "genes": [
+        "B2M",
+        "HLA-A",
+        "HLA-B",
+        "HLA-C",
+        "TAP1",
+        "TAP2",
+        "TAPBP",
+        "CALR",
+        "CANX",
+        "PSME1",
+        "PSME2"
+      ]
+    },
+    "P7": {
+      "name": "Complement Evasion",
+      "genes": [
+        "CD47",
+        "CD55",
+        "CD59",
+        "CFH",
+        "CFD",
+        "CFHR1"
+      ]
+    },
+    "P8": {
+      "name": "TGF-b Signaling",
+      "genes": [
+        "TGFB1",
+        "TGFBR1",
+        "TGFBR2",
+        "SMAD2",
+        "SMAD3",
+        "SMAD4",
+        "SMAD7",
+        "LTBP1"
+      ]
+    },
+    "P9": {
+      "name": "Hematopoietic TFs",
+      "genes": [
+        "GATA1",
+        "GATA2",
+        "TAL1",
+        "LMO2",
+        "KLF1",
+        "NFE2",
+        "RUNX1",
+        "FLI1"
+      ]
+    },
+    "P10": {
+      "name": "Oxidative Phosphorylation",
+      "genes": [
+        "MT-CO1",
+        "MT-CO2",
+        "MT-ND1",
+        "MT-ND5",
+        "MT-ATP6",
+        "UQCRC1",
+        "COX5A",
+        "ATP5F1A"
+      ]
+    },
+    "P11": {
+      "name": "Glycolysis",
+      "genes": [
+        "GAPDH",
+        "ENO1",
+        "ALDOA",
+        "LDHA",
+        "PKM",
+        "PGK1",
+        "TPI1",
+        "HK1",
+        "GPI"
+      ]
+    },
+    "P12": {
+      "name": "Protein Synthesis & mTOR",
+      "genes": [
+        "EIF4EBP1",
+        "RPS6KB1",
+        "EIF4E",
+        "EIF4G1",
+        "RPS6",
+        "RPL11",
+        "RPL13",
+        "RPS3"
+      ]
+    }
+  },
+  "PROGRAMS_PBMC": {
+    "P2": {
+      "name": "Cell Cycle & Proliferation",
+      "genes": [
+        "CCND1",
+        "CDK4",
+        "CDK6",
+        "PCNA",
+        "MCM2",
+        "MCM7",
+        "E2F1",
+        "RB1",
+        "CDKN1A"
+      ]
+    },
+    "P3": {
+      "name": "Apoptosis & Survival",
+      "genes": [
+        "BCL2",
+        "BCL2L1",
+        "BAX",
+        "CASP3",
+        "CASP9",
+        "BIRC5",
+        "MCL1",
+        "TP53",
+        "PMAIP1"
+      ]
+    },
+    "P4": {
+      "name": "NF-kB Inflammatory",
+      "genes": [
+        "NFKB1",
+        "RELA",
+        "IKBKB",
+        "TNFAIP3",
+        "IL6",
+        "CXCL8",
+        "CCL2",
+        "TRAF2"
+      ]
+    },
+    "P5": {
+      "name": "JAK-STAT Cytokine",
+      "genes": [
+        "JAK1",
+        "JAK2",
+        "STAT3",
+        "STAT1",
+        "SOCS1",
+        "SOCS3",
+        "IRF1",
+        "IL2RG",
+        "IFNGR1"
+      ]
+    },
+    "P6": {
+      "name": "MHC-I Antigen Presentation",
+      "genes": [
+        "B2M",
+        "HLA-A",
+        "HLA-B",
+        "HLA-C",
+        "TAP1",
+        "TAPBP",
+        "CALR",
+        "CANX",
+        "PSME1",
+        "PSME2"
+      ]
+    },
+    "P7": {
+      "name": "Complement Evasion",
+      "genes": [
+        "CD47",
+        "CD55",
+        "CD59",
+        "CFH",
+        "CFD",
+        "CFHR1"
+      ]
+    },
+    "P8": {
+      "name": "TGF-b Signaling",
+      "genes": [
+        "TGFB1",
+        "TGFBR1",
+        "TGFBR2",
+        "SMAD2",
+        "SMAD3",
+        "SMAD4",
+        "SMAD7",
+        "LTBP1"
+      ]
+    },
+    "P10": {
+      "name": "Oxidative Phosphorylation",
+      "genes": [
+        "UQCRC1",
+        "COX5A",
+        "ATP5F1A"
+      ]
+    },
+    "P11": {
+      "name": "Glycolysis",
+      "genes": [
+        "GAPDH",
+        "ENO1",
+        "ALDOA",
+        "LDHA",
+        "PKM",
+        "PGK1",
+        "TPI1",
+        "HK1",
+        "GPI"
+      ]
+    },
+    "P12": {
+      "name": "Protein Synthesis & mTOR",
+      "genes": [
+        "EIF4EBP1",
+        "RPS6KB1",
+        "EIF4E",
+        "EIF4G1",
+        "RPS6",
+        "RPL11",
+        "RPL13",
+        "RPS3"
+      ]
+    }
+  },
+  "k562_program_cards": [
+    {
+      "id": "P1",
+      "label": "Program 1",
+      "name": "BCR-ABL1 Oncogenic Kinase Signaling",
+      "category": "oncogene",
+      "category_label": "ONCOGENIC DRIVER",
+      "icon": "🔴",
+      "summary": "The defining lesion of CML. BCR-ABL1 fusion tyrosine kinase constitutively activates RAS/MAPK, PI3K/AKT, and STAT5 without ligand. CRKL is a unique BCR-ABL1 substrate used diagnostically.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "ABL1",
+          "cpm": 43.6,
+          "percent_cells": 47.8,
+          "cpm_as_displayed": "43.6",
+          "percent_cells_as_displayed": "47.8%"
+        },
+        {
+          "gene_label": "CRKL",
+          "cpm": 100.3,
+          "percent_cells": 73.0,
+          "cpm_as_displayed": "100.3",
+          "percent_cells_as_displayed": "73.0%"
+        },
+        {
+          "gene_label": "MAP2K2",
+          "cpm": 210.1,
+          "percent_cells": 88.1,
+          "cpm_as_displayed": "210.1",
+          "percent_cells_as_displayed": "88.1%"
+        },
+        {
+          "gene_label": "MAPK1",
+          "cpm": 174.0,
+          "percent_cells": 87.0,
+          "cpm_as_displayed": "174.0",
+          "percent_cells_as_displayed": "87.0%"
+        },
+        {
+          "gene_label": "MCL1",
+          "cpm": 50.0,
+          "percent_cells": 52.0,
+          "cpm_as_displayed": "50.0",
+          "percent_cells_as_displayed": "52.0%"
+        },
+        {
+          "gene_label": "TOP2A",
+          "cpm": 172.6,
+          "percent_cells": 72.7,
+          "cpm_as_displayed": "172.6",
+          "percent_cells_as_displayed": "72.7%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "BCR-ABL1 directly phosphorylates JAK2 and STAT5A/B (P2), activates RAS→IKK→NF-κB (P3), and upregulates MYC/CDK4 for cell cycle entry (P12). It is the apex driver of the K562 transcriptional program."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: BCR-ABL1",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/query?q=BCR-ABL1*signaling__;Kw!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFlZpn_w$",
+          "destination_url": "https://reactome.org/content/query?q=BCR-ABL1+signaling"
+        },
+        {
+          "label": "KEGG: hsa05220 CML",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa05220__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrNI1ILba$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa05220"
+        },
+        {
+          "label": "KEGG: hsa04010 MAPK",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04010__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrJRmjqiX$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04010"
+        },
+        {
+          "label": "KEGG: hsa04151 PI3K-Akt",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04151__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrDqwjdla$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04151"
+        },
+        {
+          "label": "WikiPathways: BCR-ABL",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP3680.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrPWfN9Zr$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP3680.html"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "label": "Program 2",
+      "name": "JAK-STAT Cytokine Signaling",
+      "category": "signaling",
+      "category_label": "SIGNALING",
+      "icon": "📡",
+      "summary": "Canonical cytokine-receptor pathway amplified by BCR-ABL1. STAT5A/B are primary BCR-ABL1 effectors; STAT3 drives survival genes. Negative regulators SOCS1/CISH provide feedback dampening.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "STAT5A",
+          "cpm": 70.0,
+          "percent_cells": 62.5,
+          "cpm_as_displayed": "70.0",
+          "percent_cells_as_displayed": "62.5%"
+        },
+        {
+          "gene_label": "STAT3",
+          "cpm": 52.3,
+          "percent_cells": 53.9,
+          "cpm_as_displayed": "52.3",
+          "percent_cells_as_displayed": "53.9%"
+        },
+        {
+          "gene_label": "JAK1",
+          "cpm": 39.2,
+          "percent_cells": 46.1,
+          "cpm_as_displayed": "39.2",
+          "percent_cells_as_displayed": "46.1%"
+        },
+        {
+          "gene_label": "STAT5B",
+          "cpm": 31.8,
+          "percent_cells": 38.2,
+          "cpm_as_displayed": "31.8",
+          "percent_cells_as_displayed": "38.2%"
+        },
+        {
+          "gene_label": "STAT1",
+          "cpm": 19.3,
+          "percent_cells": 26.1,
+          "cpm_as_displayed": "19.3",
+          "percent_cells_as_displayed": "26.1%"
+        },
+        {
+          "gene_label": "SOCS1",
+          "cpm": 20.5,
+          "percent_cells": 25.7,
+          "cpm_as_displayed": "20.5",
+          "percent_cells_as_displayed": "25.7%"
+        },
+        {
+          "gene_label": "CISH",
+          "cpm": 23.2,
+          "percent_cells": 29.6,
+          "cpm_as_displayed": "23.2",
+          "percent_cells_as_displayed": "29.6%"
+        },
+        {
+          "gene_label": "PIAS1",
+          "cpm": 24.3,
+          "percent_cells": 31.5,
+          "cpm_as_displayed": "24.3",
+          "percent_cells_as_displayed": "31.5%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "STAT1 (a JAK-STAT target) heterodimerizes with IRF9 to form ISGF3, the master IFN-stimulated gene complex (P4). STAT5-driven CCND1/CDK4 induction feeds directly into cell cycle entry (P12). TGF-β (P9) suppresses STAT signaling via SMAD3-STAT3 sequestration."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome R-HSA-449147",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-449147__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrCTUPxOF$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-449147"
+        },
+        {
+          "label": "KEGG: hsa04630 JAK-STAT",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04630__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAArBmNS$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04630"
+        },
+        {
+          "label": "MSigDB: JAK_STAT3",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_JAK_STAT3_SIGNALING.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrCxaop8r$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_JAK_STAT3_SIGNALING.html"
+        },
+        {
+          "label": "MSigDB: IL6_JAK_STAT3",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_IL6_JAK_STAT3_SIGNALING.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrIxPeq0g$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_IL6_JAK_STAT3_SIGNALING.html"
+        },
+        {
+          "label": "WikiPathways: WP1253",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP1253.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrGDeHIof$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP1253.html"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "label": "Program 3",
+      "name": "NF-κB Inflammatory Signaling",
+      "category": "signaling",
+      "category_label": "SIGNALING",
+      "icon": "🔥",
+      "summary": "Pro-survival and pro-inflammatory pathway activated by BCR-ABL1 via TRAF2/RIP1/IKK. NFKBIB (IκBβ) is an atypical NF-κB inhibitor highly expressed here, suggesting maintained basal NF-κB tone. REL, NFKB1, RELA form the canonical complex.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "NFKBIB",
+          "cpm": 34.3,
+          "percent_cells": 40.4,
+          "cpm_as_displayed": "34.3",
+          "percent_cells_as_displayed": "40.4%"
+        },
+        {
+          "gene_label": "REL",
+          "cpm": 29.7,
+          "percent_cells": 37.0,
+          "cpm_as_displayed": "29.7",
+          "percent_cells_as_displayed": "37.0%"
+        },
+        {
+          "gene_label": "NFKB1",
+          "cpm": 19.4,
+          "percent_cells": 26.4,
+          "cpm_as_displayed": "19.4",
+          "percent_cells_as_displayed": "26.4%"
+        },
+        {
+          "gene_label": "RELA",
+          "cpm": 16.7,
+          "percent_cells": 23.2,
+          "cpm_as_displayed": "16.7",
+          "percent_cells_as_displayed": "23.2%"
+        },
+        {
+          "gene_label": "TRAF2",
+          "cpm": 13.3,
+          "percent_cells": 18.9,
+          "cpm_as_displayed": "13.3",
+          "percent_cells_as_displayed": "18.9%"
+        },
+        {
+          "gene_label": "IKBKB",
+          "cpm": 13.0,
+          "percent_cells": 18.8,
+          "cpm_as_displayed": "13.0",
+          "percent_cells_as_displayed": "18.8%"
+        },
+        {
+          "gene_label": "NFKBIA",
+          "cpm": 12.9,
+          "percent_cells": 17.5,
+          "cpm_as_displayed": "12.9",
+          "percent_cells_as_displayed": "17.5%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "NF-κB transcriptionally induces CD47 and CD55 (complement evasion genes, P7) and primes PYCARD/MAVS expression for innate sensing (P5). Also induces MCL1 anti-apoptotic gene (P1 feedback). TGF-β (P9) suppresses NF-κB via SMAD3 binding to RELA."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome R-HSA-5676590",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-5676590__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrLoivexm$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-5676590"
+        },
+        {
+          "label": "KEGG: hsa04064 NF-κB",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04064__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrD-md9Vn$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04064"
+        },
+        {
+          "label": "MSigDB: TNFA_NFKB",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_TNFA_SIGNALING_VIA_NFKB.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrCqOAreC$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_TNFA_SIGNALING_VIA_NFKB.html"
+        },
+        {
+          "label": "WikiPathways: WP75",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP75.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrF8HhfDg$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP75.html"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "label": "Program 4",
+      "name": "Interferon Response / ISG Program",
+      "category": "immune",
+      "category_label": "IMMUNE",
+      "icon": "⚡",
+      "summary": "Basal type-I IFN signaling maintains a low-level antiviral and immunogenic state. IRF3 is the innate immune transcription factor at CPM=45 (50% cells); ISG15 marks IFN activation. IFNAR1/2 are the type-I IFN receptor subunits expressed in K562. IRF1 is a Norman CRISPRa perturbation target.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "IRF3",
+          "cpm": 44.8,
+          "percent_cells": 49.7,
+          "cpm_as_displayed": "44.8",
+          "percent_cells_as_displayed": "49.7%"
+        },
+        {
+          "gene_label": "ISG15",
+          "cpm": 39.0,
+          "percent_cells": 44.3,
+          "cpm_as_displayed": "39.0",
+          "percent_cells_as_displayed": "44.3%"
+        },
+        {
+          "gene_label": "IFNAR1",
+          "cpm": 25.8,
+          "percent_cells": 32.8,
+          "cpm_as_displayed": "25.8",
+          "percent_cells_as_displayed": "32.8%"
+        },
+        {
+          "gene_label": "IFNAR2",
+          "cpm": 25.4,
+          "percent_cells": 32.7,
+          "cpm_as_displayed": "25.4",
+          "percent_cells_as_displayed": "32.7%"
+        },
+        {
+          "gene_label": "TRIM25",
+          "cpm": 16.2,
+          "percent_cells": 22.4,
+          "cpm_as_displayed": "16.2",
+          "percent_cells_as_displayed": "22.4%"
+        },
+        {
+          "gene_label": "IRF1",
+          "cpm": 5.2,
+          "percent_cells": 7.9,
+          "cpm_as_displayed": "5.2",
+          "percent_cells_as_displayed": "7.9%"
+        },
+        {
+          "gene_label": "STAT1",
+          "cpm": 19.3,
+          "percent_cells": 26.1,
+          "cpm_as_displayed": "19.3",
+          "percent_cells_as_displayed": "26.1%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↑ Upstream / ↓ Downstream causation",
+        "text": "STAT1 (driven by BCR-ABL1/JAK-STAT, P2) complexes with IRF9 → ISGF3 → ISG transcription. MAVS (P5) activates IRF3 via TBK1. IRF1 activates B2M and TAP genes → feeds MHC-I (P6). IRF3 also co-activates NF-κB (P3) during innate immune activation."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: IFN-α/β",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-909733__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrIoyID72$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-909733"
+        },
+        {
+          "label": "KEGG: hsa04060 Cytokines",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04060__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAPBqV81$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04060"
+        },
+        {
+          "label": "MSigDB: IFN_ALPHA",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_ALPHA_RESPONSE.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrCJmVmz-$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_ALPHA_RESPONSE.html"
+        },
+        {
+          "label": "MSigDB: IFN_GAMMA",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAgerzUQ$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html"
+        },
+        {
+          "label": "WikiPathways: WP585",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP585.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFtVnWhr$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP585.html"
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "label": "Program 5",
+      "name": "Innate Immune Sensing (PRR / PYCARD)",
+      "category": "immune",
+      "category_label": "IMMUNE",
+      "icon": "🛡️",
+      "summary": "Pattern-recognition receptor (PRR) machinery. PYCARD/ASC (CPM=115, 78% cells!) is an inflammasome adaptor expressed at surprisingly high levels — K562 may carry a \"primed\" innate sensing scaffold. MAVS mediates RIG-I/MDA5 antiviral signaling. TMEM173/STING senses cytosolic DNA from BCR-ABL1-driven replication stress.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "PYCARD (ASC)",
+          "cpm": 114.7,
+          "percent_cells": 78.2,
+          "cpm_as_displayed": "114.7",
+          "percent_cells_as_displayed": "78.2%"
+        },
+        {
+          "gene_label": "MAVS",
+          "cpm": 39.2,
+          "percent_cells": 44.7,
+          "cpm_as_displayed": "39.2",
+          "percent_cells_as_displayed": "44.7%"
+        },
+        {
+          "gene_label": "MYD88",
+          "cpm": 11.9,
+          "percent_cells": 17.2,
+          "cpm_as_displayed": "11.9",
+          "percent_cells_as_displayed": "17.2%"
+        },
+        {
+          "gene_label": "TMEM173 (STING)",
+          "cpm": 5.3,
+          "percent_cells": 8.0,
+          "cpm_as_displayed": "5.3",
+          "percent_cells_as_displayed": "8.0%"
+        },
+        {
+          "gene_label": "IRF3",
+          "cpm": 44.8,
+          "percent_cells": 49.7,
+          "cpm_as_displayed": "44.8",
+          "percent_cells_as_displayed": "49.7%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "MAVS→TBK1→IRF3 activates IFN response (P4). PYCARD/MAVS→IKK activates NF-κB (P3). STING (TMEM173) senses leakage of mitochondrial DNA — a potential BCR-ABL1 collateral effect from OXPHOS (P10). Note: TLR4 and CASP1 absent in K562, so PYCARD likely acts as an NLRP3-independent signaling scaffold here."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: Innate Immune",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-168928__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrApXMz6A$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-168928"
+        },
+        {
+          "label": "KEGG: hsa04621 NOD-like",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04621__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrPTw_Oib$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04621"
+        },
+        {
+          "label": "KEGG: hsa04623 cGAS-STING",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04623__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrBFGRqc0$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04623"
+        },
+        {
+          "label": "MSigDB: IFN_GAMMA",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAgerzUQ$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html"
+        },
+        {
+          "label": "WikiPathways: STING",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP4836.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAAGmThv$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP4836.html"
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "label": "Program 6",
+      "name": "MHC-I Antigen Presentation",
+      "category": "immune",
+      "category_label": "IMMUNE",
+      "icon": "🔬",
+      "summary": "Classical MHC class I loading machinery. B2M (β2-microglobulin, CPM=641) is ubiquitously expressed as the invariant chain. The ER chaperones CALR (calreticulin, CPM=267) and CANX (calnexin, CPM=172) fold HLA-peptide complexes. PSME1/2 (11S proteasome) generates immunopeptides. This program makes K562 T cell-visible despite being leukemic.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "B2M",
+          "cpm": 641.2,
+          "percent_cells": 99.4,
+          "cpm_as_displayed": "641.2",
+          "percent_cells_as_displayed": "99.4%"
+        },
+        {
+          "gene_label": "CALR",
+          "cpm": 267.1,
+          "percent_cells": 96.0,
+          "cpm_as_displayed": "267.1",
+          "percent_cells_as_displayed": "96.0%"
+        },
+        {
+          "gene_label": "CANX",
+          "cpm": 171.9,
+          "percent_cells": 89.4,
+          "cpm_as_displayed": "171.9",
+          "percent_cells_as_displayed": "89.4%"
+        },
+        {
+          "gene_label": "PSME2",
+          "cpm": 78.9,
+          "percent_cells": 63.3,
+          "cpm_as_displayed": "78.9",
+          "percent_cells_as_displayed": "63.3%"
+        },
+        {
+          "gene_label": "PDIA3",
+          "cpm": 55.4,
+          "percent_cells": 56.5,
+          "cpm_as_displayed": "55.4",
+          "percent_cells_as_displayed": "56.5%"
+        },
+        {
+          "gene_label": "PSME1",
+          "cpm": 36.9,
+          "percent_cells": 42.5,
+          "cpm_as_displayed": "36.9",
+          "percent_cells_as_displayed": "42.5%"
+        },
+        {
+          "gene_label": "TAPBP",
+          "cpm": 25.6,
+          "percent_cells": 32.3,
+          "cpm_as_displayed": "25.6",
+          "percent_cells_as_displayed": "32.3%"
+        },
+        {
+          "gene_label": "HLA-C",
+          "cpm": 21.8,
+          "percent_cells": 28.1,
+          "cpm_as_displayed": "21.8",
+          "percent_cells_as_displayed": "28.1%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↑ Upstream causation",
+        "text": "RUNX1 and IRF1 (P8/P4) transcriptionally activate B2M, TAP1/2, and TAPBP. MHC-I surface expression drives NK-cell surveillance alongside complement evasion (P7) — K562 is paradoxically NK-sensitive because NKG2D ligands MICA/MICB override inhibitory KIR signals."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: MHC-I",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-983169__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrGnk8xPB$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-983169"
+        },
+        {
+          "label": "KEGG: hsa04612 Antigen",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04612__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrJMN8zKW$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04612"
+        },
+        {
+          "label": "MSigDB: IFN_GAMMA",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrAgerzUQ$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_INTERFERON_GAMMA_RESPONSE.html"
+        },
+        {
+          "label": "GO: antigen presentation",
+          "href": "https://urldefense.com/v3/__https://amigo.geneontology.org/amigo/term/GO:0019886__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrGiFSmbY$",
+          "destination_url": "https://amigo.geneontology.org/amigo/term/GO:0019886"
+        }
+      ]
+    },
+    {
+      "id": "P7",
+      "label": "Program 7",
+      "name": "Complement Evasion & Immune Checkpoint",
+      "category": "immune",
+      "category_label": "IMMUNE",
+      "icon": "🛡️",
+      "summary": "K562 actively suppresses complement-mediated lysis and phagocytosis. CD47 (\"don't-eat-me\" signal, CPM=75) engages SIRPα on macrophages. CD55 (DAF) and CD59 (MIRL) block MAC formation. CFD (complement factor D, CPM=115) and CFH provide fluid-phase regulation. PVRL2 (Nectin-2) is a checkpoint ligand for TIGIT on T cells.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "CFD",
+          "cpm": 115.1,
+          "percent_cells": 79.2,
+          "cpm_as_displayed": "115.1",
+          "percent_cells_as_displayed": "79.2%"
+        },
+        {
+          "gene_label": "CD47",
+          "cpm": 75.1,
+          "percent_cells": 64.9,
+          "cpm_as_displayed": "75.1",
+          "percent_cells_as_displayed": "64.9%"
+        },
+        {
+          "gene_label": "CD59",
+          "cpm": 51.3,
+          "percent_cells": 53.0,
+          "cpm_as_displayed": "51.3",
+          "percent_cells_as_displayed": "53.0%"
+        },
+        {
+          "gene_label": "PVRL2",
+          "cpm": 36.7,
+          "percent_cells": 43.9,
+          "cpm_as_displayed": "36.7",
+          "percent_cells_as_displayed": "43.9%"
+        },
+        {
+          "gene_label": "CD46",
+          "cpm": 24.4,
+          "percent_cells": 31.7,
+          "cpm_as_displayed": "24.4",
+          "percent_cells_as_displayed": "31.7%"
+        },
+        {
+          "gene_label": "CD55",
+          "cpm": 21.0,
+          "percent_cells": 27.7,
+          "cpm_as_displayed": "21.0",
+          "percent_cells_as_displayed": "27.7%"
+        },
+        {
+          "gene_label": "CFH",
+          "cpm": 16.1,
+          "percent_cells": 21.7,
+          "cpm_as_displayed": "16.1",
+          "percent_cells_as_displayed": "21.7%"
+        },
+        {
+          "gene_label": "MICB",
+          "cpm": 9.2,
+          "percent_cells": 13.7,
+          "cpm_as_displayed": "9.2",
+          "percent_cells_as_displayed": "13.7%"
+        },
+        {
+          "gene_label": "MICA",
+          "cpm": 7.6,
+          "percent_cells": 11.5,
+          "cpm_as_displayed": "7.6",
+          "percent_cells_as_displayed": "11.5%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↑ Upstream causation",
+        "text": "NF-κB (P3) transcriptionally drives CD47 and CD55 — a known survival mechanism in leukemic cells. BCR-ABL1 (P1) further enhances CD47 expression. High MHC-I (P6) coexists with CD47, creating a dual T cell-visible/macrophage-evading phenotype unique to CML blasts. MICA/MICB on the other hand activate NK cytotoxicity."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: Complement",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-166658__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrDNpTK7h$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-166658"
+        },
+        {
+          "label": "KEGG: hsa04610 Complement",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04610__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrNma1eSJ$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04610"
+        },
+        {
+          "label": "WikiPathways: Complement",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP545.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrM5LnoIf$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP545.html"
+        },
+        {
+          "label": "GO: complement activation",
+          "href": "https://urldefense.com/v3/__https://amigo.geneontology.org/amigo/term/GO:0006956__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrEqUVKl0$",
+          "destination_url": "https://amigo.geneontology.org/amigo/term/GO:0006956"
+        }
+      ]
+    },
+    {
+      "id": "P8",
+      "label": "Program 8",
+      "name": "Hematopoietic Transcription Factor Network",
+      "category": "hemato",
+      "category_label": "HEMATOPOIETIC",
+      "icon": "🧬",
+      "summary": "K562 retains a multi-lineage hematopoietic TF network. GATA1/2 (erythroid-megakaryocyte master TFs), TAL1/LMO2 (erythroid SCL complex), KLF1 (erythroid), and SPI1/PU.1 (myeloid) are co-expressed — reflecting K562 blast-crisis multi-potential state. RUNX1 is a pan-hematopoietic TF. Many of these are Norman 2019 CRISPRa perturbation targets.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "GATA1",
+          "cpm": 107.0,
+          "percent_cells": 76.3,
+          "cpm_as_displayed": "107.0",
+          "percent_cells_as_displayed": "76.3%"
+        },
+        {
+          "gene_label": "LMO2",
+          "cpm": 105.3,
+          "percent_cells": 71.7,
+          "cpm_as_displayed": "105.3",
+          "percent_cells_as_displayed": "71.7%"
+        },
+        {
+          "gene_label": "KLF1",
+          "cpm": 65.0,
+          "percent_cells": 59.5,
+          "cpm_as_displayed": "65.0",
+          "percent_cells_as_displayed": "59.5%"
+        },
+        {
+          "gene_label": "RUNX1",
+          "cpm": 42.0,
+          "percent_cells": 47.1,
+          "cpm_as_displayed": "42.0",
+          "percent_cells_as_displayed": "47.1%"
+        },
+        {
+          "gene_label": "GATA2",
+          "cpm": 38.9,
+          "percent_cells": 42.6,
+          "cpm_as_displayed": "38.9",
+          "percent_cells_as_displayed": "42.6%"
+        },
+        {
+          "gene_label": "SPI1 (PU.1)",
+          "cpm": 30.4,
+          "percent_cells": 35.9,
+          "cpm_as_displayed": "30.4",
+          "percent_cells_as_displayed": "35.9%"
+        },
+        {
+          "gene_label": "TAL1",
+          "cpm": 25.8,
+          "percent_cells": 33.2,
+          "cpm_as_displayed": "25.8",
+          "percent_cells_as_displayed": "33.2%"
+        },
+        {
+          "gene_label": "CEBPB",
+          "cpm": 24.3,
+          "percent_cells": 30.3,
+          "cpm_as_displayed": "24.3",
+          "percent_cells_as_displayed": "30.3%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "RUNX1 and IRF1 together activate MHC-I components (B2M, TAP1, TAPBP), establishing P6. SPI1/PU.1 promotes innate immune gene expression including MYD88 (P5). GATA1 drives erythroid identity genes. These TFs are directly perturbable in Norman 2019, making this program experimentally tractable."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: Hematopoiesis",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-5628897__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrMPBukUj$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-5628897"
+        },
+        {
+          "label": "WikiPathways: Hematopoiesis",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP2849.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrIizbzAM$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP2849.html"
+        },
+        {
+          "label": "MSigDB: HEME_METABOLISM",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_HEME_METABOLISM.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrI8SdO-o$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_HEME_METABOLISM.html"
+        },
+        {
+          "label": "GO: hemopoiesis",
+          "href": "https://urldefense.com/v3/__https://amigo.geneontology.org/amigo/term/GO:0030097__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFK-ehaF$",
+          "destination_url": "https://amigo.geneontology.org/amigo/term/GO:0030097"
+        }
+      ]
+    },
+    {
+      "id": "P9",
+      "label": "Program 9",
+      "name": "TGF-β Immunosuppressive Signaling",
+      "category": "signaling",
+      "category_label": "SIGNALING",
+      "icon": "🌀",
+      "summary": "TGF-β1 (CPM=85, 71% cells) is highly expressed — K562 secretes TGF-β to suppress surrounding immune cells. TGFBR1 (ALK5) and SMAD2/3 transduce canonical signals. EIF4EBP1 (CPM=307, 95% cells) is a TGF-β/mTOR target controlling cap-dependent translation. TGF-β both suppresses immune surveillance and promotes stem-like quiescence.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "TGFB1",
+          "cpm": 84.5,
+          "percent_cells": 70.5,
+          "cpm_as_displayed": "84.5",
+          "percent_cells_as_displayed": "70.5%"
+        },
+        {
+          "gene_label": "EIF4EBP1",
+          "cpm": 307.3,
+          "percent_cells": 95.4,
+          "cpm_as_displayed": "307.3",
+          "percent_cells_as_displayed": "95.4%"
+        },
+        {
+          "gene_label": "TGFBR1",
+          "cpm": 34.5,
+          "percent_cells": 41.1,
+          "cpm_as_displayed": "34.5",
+          "percent_cells_as_displayed": "41.1%"
+        },
+        {
+          "gene_label": "SMAD2",
+          "cpm": 28.2,
+          "percent_cells": 35.8,
+          "cpm_as_displayed": "28.2",
+          "percent_cells_as_displayed": "35.8%"
+        },
+        {
+          "gene_label": "SMAD3",
+          "cpm": 5.4,
+          "percent_cells": 8.2,
+          "cpm_as_displayed": "5.4",
+          "percent_cells_as_displayed": "8.2%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "⊣ Inhibitory causation (immunosuppression)",
+        "text": "SMAD3 directly binds and sequesters RELA (NF-κB, P3) and STAT3 (JAK-STAT, P2), providing negative feedback on inflammatory signaling. TGF-β suppresses RUNX1 and GATA1 (P8) to impair hematopoietic differentiation. EIF4EBP1 is an mTOR node regulating cap-dependent translation affecting protein synthesis (P-ribosome bridge to P12)."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome R-HSA-170834",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-170834__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrDcfnhRs$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-170834"
+        },
+        {
+          "label": "KEGG: hsa04350 TGF-β",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04350__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFFy4nMa$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04350"
+        },
+        {
+          "label": "MSigDB: TGF_BETA",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_TGF_BETA_SIGNALING.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrNgKYvEp$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_TGF_BETA_SIGNALING.html"
+        },
+        {
+          "label": "WikiPathways: WP366",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP366.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrLqBSEJ3$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP366.html"
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "label": "Program 10",
+      "name": "Mitochondrial Oxidative Phosphorylation",
+      "category": "metabolic",
+      "category_label": "METABOLIC",
+      "icon": "⚡",
+      "summary": "K562 mitochondria are highly active — the most abundant transcripts in the pseudobulk are mitochondrial (MT-CO1 CPM=9388, virtually every cell). Respiratory chain complexes I, III, IV, V are robustly expressed. COX5A links nuclear and mitochondrial transcription. BCR-ABL1 enhances OXPHOS via increased mitochondrial biogenesis and ROS production.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "MT-CO1",
+          "cpm": 9388,
+          "percent_cells": 99.8,
+          "cpm_as_displayed": "9,388",
+          "percent_cells_as_displayed": "99.8%"
+        },
+        {
+          "gene_label": "MT-ATP6",
+          "cpm": 4617,
+          "percent_cells": 99.5,
+          "cpm_as_displayed": "4,617",
+          "percent_cells_as_displayed": "99.5%"
+        },
+        {
+          "gene_label": "MT-ND1",
+          "cpm": 4354,
+          "percent_cells": 99.4,
+          "cpm_as_displayed": "4,354",
+          "percent_cells_as_displayed": "99.4%"
+        },
+        {
+          "gene_label": "COX5A",
+          "cpm": 725,
+          "percent_cells": 98.1,
+          "cpm_as_displayed": "725",
+          "percent_cells_as_displayed": "98.1%"
+        },
+        {
+          "gene_label": "UQCRC1",
+          "cpm": 121.6,
+          "percent_cells": 78.6,
+          "cpm_as_displayed": "121.6",
+          "percent_cells_as_displayed": "78.6%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "ATP from OXPHOS (P10) and glycolysis (P11) energetically sustains rapid cell cycle progression (P12) and ribosome biogenesis. BCR-ABL1-induced ROS from mitochondria activates the cGAS-STING axis via mitochondrial DNA leakage → innate sensing (P5). OXPHOS is an emerging vulnerability in CML stem cells."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: OXPHOS",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-611105__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrOHIt5NP$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-611105"
+        },
+        {
+          "label": "KEGG: hsa00190 OXPHOS",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa00190__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFiRuLga$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa00190"
+        },
+        {
+          "label": "MSigDB: OXPHOS",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_OXIDATIVE_PHOSPHORYLATION.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrPNLfxHB$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_OXIDATIVE_PHOSPHORYLATION.html"
+        },
+        {
+          "label": "WikiPathways: WP111",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP111.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrGPMZeo_$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP111.html"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "label": "Program 11",
+      "name": "Glycolysis / Warburg Metabolic Reprogramming",
+      "category": "metabolic",
+      "category_label": "METABOLIC",
+      "icon": "🍬",
+      "summary": "Classic Warburg effect: K562 upregulates aerobic glycolysis. ENO1 (CPM=665, 99%) and ALDOA (CPM=594, 99%) are highly expressed glycolytic enzymes. GAPDH (CPM=2040) is ubiquitous. LDHA converts pyruvate → lactate for NAD+ regeneration. BCR-ABL1 activates MYC → HK2/LDHA/PKM2 upregulation as a leukemia metabolic signature.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "GAPDH",
+          "cpm": 2040,
+          "percent_cells": 100,
+          "cpm_as_displayed": "2,040",
+          "percent_cells_as_displayed": "100%"
+        },
+        {
+          "gene_label": "ENO1",
+          "cpm": 665,
+          "percent_cells": 99.2,
+          "cpm_as_displayed": "665",
+          "percent_cells_as_displayed": "99.2%"
+        },
+        {
+          "gene_label": "ALDOA",
+          "cpm": 594,
+          "percent_cells": 98.9,
+          "cpm_as_displayed": "594",
+          "percent_cells_as_displayed": "98.9%"
+        },
+        {
+          "gene_label": "LDHA",
+          "cpm": 278,
+          "percent_cells": 92.3,
+          "cpm_as_displayed": "278",
+          "percent_cells_as_displayed": "92.3%"
+        },
+        {
+          "gene_label": "PKM",
+          "cpm": 224,
+          "percent_cells": 93.0,
+          "cpm_as_displayed": "224",
+          "percent_cells_as_displayed": "93.0%"
+        },
+        {
+          "gene_label": "HK1",
+          "cpm": 109,
+          "percent_cells": 77.5,
+          "cpm_as_displayed": "109",
+          "percent_cells_as_displayed": "77.5%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↓ Downstream causation",
+        "text": "Warburg metabolism (P11) provides nucleotide and amino acid precursors for rapid cell division (P12) and ribosome biogenesis. Glycolytic intermediates feed the pentose phosphate pathway for nucleotide synthesis needed in S-phase DNA replication. BCR-ABL1→MYC→glycolytic enzymes is a well-established oncometabolic axis in CML."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: Glycolysis",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-70171__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrFiALv9y$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-70171"
+        },
+        {
+          "label": "KEGG: hsa00010 Glycolysis",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa00010__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrDNr9vrs$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa00010"
+        },
+        {
+          "label": "MSigDB: GLYCOLYSIS",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_GLYCOLYSIS.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrNTJtl2S$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_GLYCOLYSIS.html"
+        },
+        {
+          "label": "WikiPathways: WP534",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP534.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrGLghvNJ$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP534.html"
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "label": "Program 12",
+      "name": "Cell Cycle Progression & Proliferation",
+      "category": "cell-cycle",
+      "category_label": "CELL CYCLE",
+      "icon": "🔄",
+      "summary": "Terminal output of BCR-ABL1 signaling: unrestrained proliferation. MYC (CPM=108) coordinates the transcriptional burst entering cycle. CDK4/CDK1 drive G1→S and G2→M. Replication licensing factors MCM6, CDT1, and E2F1 are expressed. BCL2L1/MCL1 (anti-apoptotic) protect cycling cells from mitotic stress. TOP2A is a Norman CRISPRa perturbation target.",
+      "table_headings": [
+        "Gene",
+        "CPM",
+        "% Cells"
+      ],
+      "gene_rows": [
+        {
+          "gene_label": "CDK4",
+          "cpm": 275,
+          "percent_cells": 92.3,
+          "cpm_as_displayed": "275",
+          "percent_cells_as_displayed": "92.3%"
+        },
+        {
+          "gene_label": "TOP2A",
+          "cpm": 173,
+          "percent_cells": 72.7,
+          "cpm_as_displayed": "173",
+          "percent_cells_as_displayed": "72.7%"
+        },
+        {
+          "gene_label": "MYC",
+          "cpm": 108,
+          "percent_cells": 75.3,
+          "cpm_as_displayed": "108",
+          "percent_cells_as_displayed": "75.3%"
+        },
+        {
+          "gene_label": "PCNA",
+          "cpm": 99.4,
+          "percent_cells": 73.0,
+          "cpm_as_displayed": "99.4",
+          "percent_cells_as_displayed": "73.0%"
+        },
+        {
+          "gene_label": "CDK1",
+          "cpm": 70.1,
+          "percent_cells": 60.8,
+          "cpm_as_displayed": "70.1",
+          "percent_cells_as_displayed": "60.8%"
+        },
+        {
+          "gene_label": "BCL2L1",
+          "cpm": 56.6,
+          "percent_cells": 55.9,
+          "cpm_as_displayed": "56.6",
+          "percent_cells_as_displayed": "55.9%"
+        },
+        {
+          "gene_label": "MCM6",
+          "cpm": 44.3,
+          "percent_cells": 48.2,
+          "cpm_as_displayed": "44.3",
+          "percent_cells_as_displayed": "48.2%"
+        },
+        {
+          "gene_label": "E2F1",
+          "cpm": 27.5,
+          "percent_cells": 33.4,
+          "cpm_as_displayed": "27.5",
+          "percent_cells_as_displayed": "33.4%"
+        }
+      ],
+      "relationship_annotation": {
+        "label": "↑ Convergent causation (downstream endpoint)",
+        "text": "P12 is the downstream convergence: BCR-ABL1 (P1)→STAT5→CCND1/CDK4; MYC→E2F1→MCM replication licensing; metabolic supply (P10/P11→ATP+nucleotides). BCL2L1 prevents apoptosis during mitotic stress. This program's output — leukemic expansion — is the phenotype the Norman 2019 CRISPRa perturbations aim to modulate."
+      },
+      "evidence_label": "Pathway Evidence",
+      "pathway_links": [
+        {
+          "label": "Reactome: Cell Cycle",
+          "href": "https://urldefense.com/v3/__https://reactome.org/content/detail/R-HSA-1640170__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrJRMwXIC$",
+          "destination_url": "https://reactome.org/content/detail/R-HSA-1640170"
+        },
+        {
+          "label": "KEGG: hsa04110 Cell cycle",
+          "href": "https://urldefense.com/v3/__https://www.kegg.jp/pathway/hsa04110__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrKo0c-U-$",
+          "destination_url": "https://www.kegg.jp/pathway/hsa04110"
+        },
+        {
+          "label": "MSigDB: G2M",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_G2M_CHECKPOINT.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrL9jUyKf$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_G2M_CHECKPOINT.html"
+        },
+        {
+          "label": "MSigDB: E2F_TARGETS",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrH1Vqspc$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_E2F_TARGETS.html"
+        },
+        {
+          "label": "MSigDB: MYC_TARGETS",
+          "href": "https://urldefense.com/v3/__https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_MYC_TARGETS_V1.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrIy95LU3$",
+          "destination_url": "https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/HALLMARK_MYC_TARGETS_V1.html"
+        },
+        {
+          "label": "WikiPathways: WP179",
+          "href": "https://urldefense.com/v3/__https://www.wikipathways.org/pathways/WP179.html__;!!BDUfV1Et5lrpZQ!WA57FR1ir-I2EQIDeoaMUHA60YIECRydxgMJN0TSSha5G9-lqzLQujqFGe6WXdOQHKviH9YyTJVbX1Hh1J4UrJc8J9p6$",
+          "destination_url": "https://www.wikipathways.org/pathways/WP179.html"
+        }
+      ]
+    }
+  ],
+  "k562_network_annotation": {
+    "title": "Causal Network (BCR-ABL1–Centered)",
+    "program_id_source": "k562_program_cards",
+    "rows": [
+      [
+        {
+          "type": "node",
+          "text": "P1 BCR-ABL1"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P2 JAK-STAT"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P4 IFN Response"
+        },
+        {
+          "type": "connector",
+          "text": "&"
+        },
+        {
+          "type": "node",
+          "text": "P12 Cell Cycle"
+        }
+      ],
+      [
+        {
+          "type": "node",
+          "text": "P1 BCR-ABL1"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P3 NF-κB"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P7 Complement Evasion"
+        },
+        {
+          "type": "connector",
+          "text": "&"
+        },
+        {
+          "type": "node",
+          "text": "P5 Innate Sensing"
+        }
+      ],
+      [
+        {
+          "type": "node",
+          "text": "P8 Hemato TFs"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P6 MHC-I Presentation"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P7 Complement Evasion"
+        }
+      ],
+      [
+        {
+          "type": "node",
+          "text": "P9 TGF-β"
+        },
+        {
+          "type": "connector",
+          "text": "⊣"
+        },
+        {
+          "type": "node",
+          "text": "P2 JAK-STAT & P3 NF-κB"
+        },
+        {
+          "type": "note",
+          "text": "(immunosuppression)"
+        }
+      ],
+      [
+        {
+          "type": "node",
+          "text": "P10 OXPHOS"
+        },
+        {
+          "type": "connector",
+          "text": "+"
+        },
+        {
+          "type": "node",
+          "text": "P11 Glycolysis"
+        },
+        {
+          "type": "connector",
+          "text": "→"
+        },
+        {
+          "type": "node",
+          "text": "P12 Cell Cycle"
+        },
+        {
+          "type": "note",
+          "text": "(energy & biosynthesis)"
+        }
+      ]
+    ]
+  },
+  "proposed_negative_controls": {
+    "title": "Negative Controls — Pairs With No Causal Relationship",
+    "introduction": "These program pairs should produce zero predicted effect when perturbed. If your model assigns a non-trivial causal weight between them, that indicates spurious correlation rather than true causation — use them as falsification checks.",
+    "program_id_source": "k562_program_cards",
+    "pairs": [
+      {
+        "label": "NC-1 · P6 (MHC-I) ↔ P11 (Glycolysis)",
+        "program_ids": [
+          "P6",
+          "P11"
+        ],
+        "paragraphs": [
+          "MHC-I genes (B2M, CALR, CANX, PSME1/2, TAPBP) live in the ER lumen & cell surface, regulated by IRF/RUNX. Glycolytic enzymes (GAPDH, ENO1, ALDOA, LDHA, PKM) live in the cytoplasm, regulated by HIF1/MYC/energy sensing. No published mechanism connects peptide loading machinery to glycolytic flux in any hematopoietic cell line. Perturbing B2M (a Norman target) should not change glycolytic gene expression."
+        ]
+      },
+      {
+        "label": "NC-2 · P7 (Complement Evasion) ↔ P10 (OXPHOS)",
+        "program_ids": [
+          "P7",
+          "P10"
+        ],
+        "paragraphs": [
+          "CD47, CD55, CD59, CFH are GPI-anchored or secreted surface proteins driven by NF-κB. Mitochondrial respiratory chain genes (MT-CO1, MT-ATP6, MT-ND1) are encoded in the mitochondrial genome and regulated by PGC-1α/TFAM. These operate in entirely different cellular compartments with no known causal link in K562.",
+          "⚠️ Note: P10 ↔ P11 are not good negative controls — both are co-induced by BCR-ABL1→MYC and will correlate without direct causation."
+        ]
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "category": "all",
+      "label": "All (12)"
+    },
+    {
+      "category": "oncogene",
+      "label": "Oncogenic"
+    },
+    {
+      "category": "immune",
+      "label": "Immune"
+    },
+    {
+      "category": "signaling",
+      "label": "Signaling"
+    },
+    {
+      "category": "hemato",
+      "label": "Hematopoietic"
+    },
+    {
+      "category": "metabolic",
+      "label": "Metabolic"
+    },
+    {
+      "category": "cell-cycle",
+      "label": "Cell Cycle"
+    }
+  ],
+  "legend": [
+    "Oncogenic",
+    "Immune (4 programs)",
+    "Signaling",
+    "Hematopoietic",
+    "Metabolic",
+    "Cell Cycle"
+  ]
+}

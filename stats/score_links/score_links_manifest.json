@@ -1,0 +1,32 @@
+{
+  "source": "Norman GSE133344, measured single-activation responses",
+  "panel_version": "k562-review-v1",
+  "input_sha256": {
+    "panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "responses.csv": "2a1e52f5d9384940b0460f857e645a102fed7a87c3ed068f958fddd232eb0cee",
+    "marker-effects.csv": "1b47854cb7efa3ab1334b833bf956add0dbd9492f4aee9efdea1f28b32e2a33c"
+  },
+  "n_targets": 105,
+  "statistic": "Pairwise Spearman rank correlation of signed response across targets",
+  "primary_figures": "Focal primary program and the three other primary programs",
+  "exploratory_figure": "Cytokine component score compared with each primary score",
+  "descriptive_figures": "Individual marker shifts compared with each primary score",
+  "output_sha256": {
+    "figures/complement-surface.png": "82d56975a2bf6f8fb851e448e850bd3fba58b74bd5fdc690cfb082c3f8ce86aa",
+    "figures/complement-surface.svg": "069dd4da337f421f8e0f21d52596628e2ba2defb5082feb6537eaae45436ed1d",
+    "figures/cytokine-components.png": "d6ab570f5117f3e2977cb5bbac1fa742fbb18fc31f8ae5f097ec9cf957837058",
+    "figures/cytokine-components.svg": "f4600aa952ffdcc7d56f56cfbbe60df9398cb594f6784d442c38bdd4291ae6b1",
+    "figures/erythroid-output.png": "044da55cd5f8459edd64e2bbb12edbf08089a301fd0cd53dac5a8245147b600a",
+    "figures/erythroid-output.svg": "aab6de6019ee524cc35139b2defe522b21f400f622771c20be21e542cc4b9c0f",
+    "figures/g1s-replication.png": "3e10cb03cab6d2873124bc84594e4fbea2af540f82829164a214aa03239ceacf",
+    "figures/g1s-replication.svg": "7fbca085d9d0d8a493d69cfe21be4fe6ae9a8f14bb32248c9b45d9eaacecc1d4",
+    "figures/glycolytic-enzymes.png": "efcc6ae73f41487ad60cdca75da18fc3ebe6a68223a0ab2676cff62b83ad9348",
+    "figures/glycolytic-enzymes.svg": "b37e027891f14af186776628f9fd63dcb3feceacdb302efd78350cfffbe4ad64",
+    "figures/hematopoietic-regulators.png": "1e61129bdbe60b9b06f027cb976c17dc4435027ae500defa9d36af9463815fa7",
+    "figures/hematopoietic-regulators.svg": "274308aef55f6120a892ca7d08348bf7f617a9d83f62e0a70aa026f8cb84a547",
+    "figures/mhci-loading.png": "270c92e88bdf68dda03609c0e73bc15e4bfdeb0c2a78c07642b017abf4489dc0",
+    "figures/mhci-loading.svg": "0a859dc27184876427845f192a19865efc4c5822bf7ecac1f5313db558c95480",
+    "marker-to-program.csv": "7f3c47289095302dbb22d95ad5ac78f048dec50ec377e383ac694c08f51a3862",
+    "program-correlations.csv": "beacdc5eea484a1c636719f69eae4cee0f62ec8ef09d8308846f2eee68ad1e70"
+  }
+}

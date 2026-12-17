@@ -1,0 +1,46 @@
+{
+  "version": "norman-development-ridge-v1",
+  "input_sha256": {
+    "development-addition.csv": "1f4f41cdcd15d746361c93d162f12c20a14b3199e9db72839ebcbaf3c0f03d55",
+    "single-score-scales.csv": "823e492e381c47eddda2d02d354e1b8af409ed69fa35a4bba9d2a2406e417be1",
+    "pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e"
+  },
+  "pair_split": "norman-pairs-v1",
+  "scope": "Five-fold out-of-fold predictions for the 104 development pairs.",
+  "model": "One ridge per training fold and primary program, with an unpenalized intercept.",
+  "outcome": "Observed double shift minus parent sum, divided by the fixed single-response scale.",
+  "features": [
+    "scaled parent sum",
+    "absolute scaled parent difference",
+    "scaled parent product"
+  ],
+  "feature_standardization": "Training mean and population SD, with divisor one for a constant feature.",
+  "objective": "Mean squared training residual error plus 0.1 times the sum of squared slopes.",
+  "prediction_units": "Native program log2 shift. Standardized errors use the fixed single-response scales.",
+  "observed_partition": "development",
+  "ridge_fits": 20,
+  "table_rows": {
+    "oof-predictions.csv": 416,
+    "fold-fits.csv": 20,
+    "program-metrics.csv": 5,
+    "pair-errors.csv": 104,
+    "fold-metrics.csv": 5
+  },
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  },
+  "output_sha256": {
+    "figures/dusp9-snai1.png": "1060be6e0d5faf69a5a04e76d8782887adf162f28f0c5c7aa1819d4d58685b70",
+    "figures/dusp9-snai1.svg": "1d28f085e7df55a2fef6f4d259b788a1603d9271c58f8a7c04d4e0d704b493fe",
+    "figures/ridge-errors.png": "964619d9262d05cade76aff78630c8ba28bb13f902ae4977af91f54cfb4416ef",
+    "figures/ridge-errors.svg": "9098e8b81f4a98345f65738be31d29688b8be924e9e52582efe8993fcf7b4bbd",
+    "fold-fits.csv": "79d2c288b954b63405529962e41ee169b3ba90b06885d8d3d89275e41427629c",
+    "fold-metrics.csv": "a47b7801e16c2c793d505948971a1857fcaf2193fea725dd88bd46f28af9f837",
+    "oof-predictions.csv": "64ac3537ae3eeba391bab9ab7cf7aa07f874c8fd828cbf610a8c5f3633426deb",
+    "pair-errors.csv": "3bd3ce53861a26bba5652801e13be6059a03871633fddaec0d9557d03c73a1cf",
+    "program-metrics.csv": "015a33a543d6d6ed0dc5c2a4e8c41f00fa0dcc417ea70e217bab5ad832a97995"
+  }
+}

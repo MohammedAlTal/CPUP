@@ -1,0 +1,74 @@
+{
+  "version": "norman-development-addition-v1",
+  "pair_split": "norman-pairs-v1",
+  "panel_version": "k562-review-v1",
+  "input_sha256": {
+    "pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "responses.csv": "2a1e52f5d9384940b0460f857e645a102fed7a87c3ed068f958fddd232eb0cee"
+  },
+  "measurement": {
+    "development_pairs": 104,
+    "development_cells": 28281,
+    "d_controls": 2425,
+    "d_barcode_sha256": "aaedb20ae1fb5826f3783b79a4cf573e5ac8bc405b7dea3f374e76c86349fce0",
+    "primary_panels": [
+      "g1s_replication",
+      "mhci_loading",
+      "glycolytic_enzymes",
+      "erythroid_output"
+    ],
+    "marker_count": 21,
+    "lane_count": 8,
+    "pseudocount_cpm": 0.05,
+    "marker_extraction_roles": [
+      "development",
+      "D_control"
+    ],
+    "frozen_pairs_sha256": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "verified_geo_sha256": {
+      "features": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+      "barcodes": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+      "guides": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+      "matrix": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+    }
+  },
+  "pseudocount_cpm": 0.05,
+  "prediction": "Sum of the two measured S-referenced single shifts, in native log2 units.",
+  "residual": "D-referenced observed double shift minus the sum of its two single shifts.",
+  "scaling": "Per-panel RMS of equally weighted eligible single-target scores (minimum 30 cells), floor 0.05.",
+  "evaluation": "Equal average of standardized absolute errors across four panels, then across development pairs.",
+  "observed_partition": "development",
+  "locked_test_contents": "Parent scores and additive forecast only.",
+  "fitted_parameters": 0,
+  "table_rows": {
+    "development-labels.csv": 416,
+    "development-marker-effects.csv": 2184,
+    "development-lane-counts.csv": 840,
+    "development-addition.csv": 416,
+    "locked-test-addition.csv": 108,
+    "single-score-scales.csv": 4,
+    "development-metrics.csv": 5,
+    "development-pair-errors.csv": 104
+  },
+  "python": "3.13.9",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9"
+  },
+  "output_sha256": {
+    "development-addition.csv": "1f4f41cdcd15d746361c93d162f12c20a14b3199e9db72839ebcbaf3c0f03d55",
+    "development-labels.csv": "e8a986bb072a01fb7930b4f4243a5adb0e6e97cf254187e4bd846e1320e90eed",
+    "development-lane-counts.csv": "b4ba2647a820884c18e7e817c1d1e2a0a1bfcd37365146c56a14824947da7861",
+    "development-marker-effects.csv": "7c9d68e57e1eb7c5aec56116ca0d4829e6cc263831df14685d2190c6310fb603",
+    "development-metrics.csv": "aaaefaa0dd7044c3c9f22b554d5071e46e6b59fa5e5cb9ea62076cb65b27036f",
+    "development-pair-errors.csv": "bc7114adb3021dc3ea730ac39583798aaa6419dc18f04370ad7d1b99bb8f7cad",
+    "figures/addition-errors.png": "bb603633cc5c0844088b9bbc12a0a743c87861e1ac311970b13886d519a1f8c5",
+    "figures/addition-errors.svg": "de8213443d8623332fd16da329a7477d5fe255907103cf39ce2e99d3c53caf84",
+    "figures/addition-examples.png": "201d1c7256c3ef0d0f972aa3cd6b2741bc7fafdf86ca8652b5d4c05340b56bcd",
+    "figures/addition-examples.svg": "a9637a4fce56cfb32d2affb048bee7feab1297a97a4ff4994c5574adee53986f",
+    "locked-test-addition.csv": "e571d9c376cba2f982f6320755a55ac523a1e7c7215b44d3d3698bdced9ef9b1",
+    "single-score-scales.csv": "823e492e381c47eddda2d02d354e1b8af409ed69fa35a4bba9d2a2406e417be1"
+  }
+}

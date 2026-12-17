@@ -1,0 +1,4 @@
+method,pooled_pearson,source,rank
+cdse_ridge,0.888216287018,local fit,1
+additive_model,0.871745654948,local sum,2
+sherlock,0.8362336,"lab notebook, mean of 5 runs",3

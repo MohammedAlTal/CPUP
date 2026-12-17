@@ -1,0 +1,8 @@
+program,v1_role,v1_aggregation,exact_members,reported_usable,top_cpm_share,control_coherence_p,gene_half_r,flags
+g1s_replication,primary,equal_positive_mean,True,True,0.409,0,0.892,
+cytokine_components,exploratory,equal_positive_mean,True,False,0.368,0.8,0.239,genes not more correlated than random in controls; gene halves disagree on direction across conditions (r<=0.3)
+mhci_loading,primary,equal_positive_mean,True,False,0.926,0.25,0.625,one gene dominates (>60% of CPM); genes not more correlated than random in controls
+complement_surface,descriptive,individual_markers,True,True,0.411,0.017,0.362,
+hematopoietic_regulators,descriptive,individual_markers,True,True,0.288,0,0.413,
+glycolytic_enzymes,primary,equal_positive_mean,True,True,0.424,0,0.819,
+erythroid_output,primary,equal_positive_mean,True,True,0.563,0,0.741,

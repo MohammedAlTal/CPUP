@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "results/published_benchmark/profiles.npz": "d10a29d76d202c1398e49bf29448b727203214605269150d59e7583996fcceac",
+    "results/published_benchmark/splits.csv": "0acbb2a90f8f66c72d10e402ef16e204f829ad528865e385c2ee795ab8c3e878",
+    "results/published_benchmark/archive-audit.json": "937099282755b2ac0ccf40b671780abea50d3e3c92ca5e8bf47c86ca2ab7e8c3",
+    "results/interaction_retrieval/partner-predictions.npz": "c5b4c98a9a711f2eb03e4e58e4613ef60b273c79e834aa06965aa657681fe548",
+    "results/interaction_retrieval/manifest.json": "b1d6ad11e00033787d2fc06ddcfb3847c70491817256da5e5fdbfae195d9ad80",
+    "data/program-panels/thp1-review-v1/retrieval.npz": "e623694c23228938ca885baaf1d87b74c262bf6a3059a18dc0ec0d65fb663278",
+    "data/program-panels/residual-networks/manual.json": "d5428f4b7199ec50ed8d0f2657d42b194257aa0d05b6428353fa486d7ac28042",
+    "data/program-panels/residual-networks/controls.npz": "54db4b35436764e9142ff3b4873afbc91a856134be75ef13af0f6dfb692e6f47",
+    "results/variance_measurements/measurements.npz": "8dd815aed038876c3f16c0997bec415f55c8791dd493e5f91506b3f625984815",
+    "results/variance_measurements/manifest.json": "8ea9036ee49990380ff173446857da1f06176819a7bd3b2e17aaab74bf4c15e0",
+    "results/v1_freeze/development-predictions.csv": "d1d1f951decf9fb7b15b3c2272cc085897feaa2b17048c3879f04553ab67c47f",
+    "mkd/ensemble/residual-network.md": "2824336f6374aef76e3673e8f5930f893331fe413e7213f903725d19e4ae72bb"
+  },
+  "outputs": {
+    "coverage.csv": "e989c0ed51ea737811ce00e28b4a03ad2c0fc15357c84f9ea064ca344c14cde5",
+    "edges.csv": "f88720dd8041cf077702e8a0601ba204de366f9694760821fa25271c98f8fa90",
+    "events.csv": "59dceea38b75cdbd0e9f516c2cf8266840f7f4c3095e399bbe252fae45df1421",
+    "markers.csv": "21008ff38aa9d8a652128296e61bcd7a9b39888a5f0d900f9322a01e1635d3d1",
+    "models.csv": "6722e270f8593a6e59c2943c93cf876591ae4774b4844e2c238d2f0a58d8d426",
+    "nodes.csv": "99eb53d096134e292c223cb29bc5f885df8da7c11b4cabed8fd3424a6970e627",
+    "norman-splits.csv": "fb3e640a3fc6a51f45bdacbfdf2def485db4f5d7f4b221ebd6f50fb4b59a8c2d",
+    "null-maxima.csv": "b569618fc46fda702c3081fd6095ad285599ff55417ee3446bbfb2581c5ae252",
+    "original-programs.csv": "219e862d6d1545ab9bbf23cf486e738f28266ad4c97b2aaea5e7971d5a92dcd3",
+    "profiles.csv": "18864950b4e0ef91afa9448dd4b944957fdd60625f1a8bb43ffa162ea2cc0cef",
+    "screens.csv": "ce16afb3d84219a784de18e595fe098cdb799a534be9ac37d7d48081e767a8e2",
+    "stability.csv": "6bd54494e63352ac83e11f6203c6ec10fbdc01c5787838595235015d453cccd8"
+  },
+  "programs": 8,
+  "genes": 177,
+  "shuffles": 1999,
+  "seed": 44806,
+  "matched_universe": 628,
+  "call_fraction": 0.04,
+  "direction": "Score sign denotes above or below addition. Edges are undirected.",
+  "source": "The 104 development-pair program resamples are separate from the retrieval benchmark."
+}

@@ -1,0 +1,34 @@
+{
+  "freeze_sha256": "59dd19b08bc8595091005f9ffaa73876b9d79fb48a24abe18e64a6185c4dbfa5",
+  "measurement": {
+    "test_pairs": 27,
+    "test_cells": 5916,
+    "t_controls": 2425,
+    "t_barcode_sha256": "8e6241d9ccf8ce0afc423a54aff63ff4399def3e0499a6ea577dce05724803ab",
+    "primary_panels": [
+      "g1s_replication",
+      "mhci_loading",
+      "glycolytic_enzymes",
+      "erythroid_output"
+    ],
+    "marker_count": 21,
+    "lane_count": 8,
+    "pseudocount_cpm": 0.05,
+    "marker_extraction_roles": [
+      "test",
+      "T_control"
+    ],
+    "frozen_pairs_sha256": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "verified_geo_sha256": {
+      "features": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+      "barcodes": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+      "guides": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+      "matrix": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+    }
+  },
+  "sha256": {
+    "test-labels.csv": "c6e41fec1249101bd9addd1542876f0907fef03e8d6156c6bb2b7f85622af64b",
+    "test-lane-counts.csv": "3f59153c42dd53bfa9a32d05f304c092dfa32d9291880d6cfb6ca7f5ff7eb81a",
+    "test-marker-effects.csv": "969bf1b2fd64e03da2d61032d9c7e22d89ad5ecdce99a9703e57a78a5e5ce4c3"
+  }
+}

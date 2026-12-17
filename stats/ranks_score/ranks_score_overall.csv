@@ -1,0 +1,3 @@
+weighting,n_pairs,n_targets,n_programs,n_draws,variance_mae,center_mae,variance_minus_center,gain_pct_vs_variance,draws_favor_center,draws_favor_variance,draws_tied,draw_difference_q025,draw_difference_q975,mean_difference_mc_se,pair_bootstrap_low,pair_bootstrap_high
+pair,104,70,32,499,0.53579404556,0.540578487704,-0.00478444214429,-0.89296291811,155,344,0,-0.0256111945225,0.0156673916864,0.000479039158006,-0.0104111985947,0.000716668828769
+target,104,70,32,499,0.553237524656,0.558344648227,-0.0051071235711,-0.923133978354,163,336,0,-0.0278870685495,0.0197842865799,0.000545653837473,,

@@ -1,0 +1,86 @@
+{
+  "input_sha256": {
+    "results/pair_split/manifest.json": "b82d16f4f9b58cdd4860937d7f0203e8a085bb6fb6b8eb277aaca588f946ec0a",
+    "results/pair_split/pairs.csv": "fe490d631cd554bb6b6f3ac3565550753de28a14f8f4cbf04114c7beee72ef7e",
+    "results/single_responses/responses.csv": "2a1e52f5d9384940b0460f857e645a102fed7a87c3ed068f958fddd232eb0cee",
+    "results/development_addition/development-labels.csv": "e8a986bb072a01fb7930b4f4243a5adb0e6e97cf254187e4bd846e1320e90eed",
+    "data/program-panels/k562-review-v1/panels.json": "708cc4e0ca9a42891f8551cd4189fc377eb55e3998cd3d59060960ea27c4275c",
+    "data/program-panels/k562-review-v1/single-and-control-counts.csv.gz": "d3d5cc9eb9a89d511f9b9d369dee87c8f0fd2d03e0aca8e5ab57566d436df19f"
+  },
+  "geo_sha256": {
+    "features": "0dcba3cf4f3095b3fc1fa31b402c562bca7eea8d7d9ffd753e7b446dc37b9e3d",
+    "barcodes": "49529cff274aada5757e0b5ce320133437282398a22af14afc314e16eecade66",
+    "guides": "daf30337e7f6f07096d57e0d81db784bef00c87bd1fc927f018792c2f7af81e4",
+    "matrix": "7af10888c29be7e5be0466af100dfd6c5f1bc87f6d7cbfcb48270248d3639120"
+  },
+  "output_sha256": {
+    "measurements.npz": "8dd815aed038876c3f16c0997bec415f55c8791dd493e5f91506b3f625984815"
+  },
+  "draws": 300,
+  "checks": {
+    "S": {
+      "seed": 4517,
+      "strata": 1256,
+      "cells": 47269,
+      "conditions": 105,
+      "controls": 2425,
+      "control_sha256": "232342d2cf9896aa754fa7f306b1be189d2fd88b37e075e2faf16ffa4350a2d3",
+      "maximum_original_score_difference": 4.6629367034256575e-15
+    },
+    "D": {
+      "seed": 4518,
+      "strata": 864,
+      "cells": 28281,
+      "conditions": 104,
+      "controls": 2425,
+      "control_sha256": "aaedb20ae1fb5826f3783b79a4cf573e5ac8bc405b7dea3f374e76c86349fce0",
+      "maximum_original_score_difference": 4.6629367034256575e-15
+    }
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "resampling": "Draw cells with replacement within each condition, lane and full guide label at its original size.",
+  "dependence": "Each draw shares reference cells across conditions and parent scores across pairs. S and D use separate streams.",
+  "score": "Native log2 CPM shifts versus library-weighted lane controls, pseudocount 0.05 CPM, equal marker weights.",
+  "arrays": {
+    "panels": [
+      4
+    ],
+    "targets": [
+      105
+    ],
+    "target_a": [
+      104
+    ],
+    "target_b": [
+      104
+    ],
+    "folds": [
+      104
+    ],
+    "singles": [
+      105,
+      4
+    ],
+    "single_draws": [
+      300,
+      105,
+      4
+    ],
+    "single_n": [
+      105
+    ],
+    "doubles": [
+      104,
+      4
+    ],
+    "double_draws": [
+      300,
+      104,
+      4
+    ],
+    "double_n": [
+      104
+    ]
+  }
+}

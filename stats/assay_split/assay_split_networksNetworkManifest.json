@@ -1,0 +1,19 @@
+{
+  "definition_commit": "674e4eb4081935dfa76c033f30d5008d0848f28e",
+  "min_abs_spearman": 0.35,
+  "min_splits": 8,
+  "pairs": 104,
+  "programs": 32,
+  "input_sha256": {
+    "program_repeatability/half-residuals.csv.gz": "94bf85447559d0bb80975d42fa44e522b375ee68e227c92e9479cab855b0d7a4",
+    "program_ablation/oof-predictions.csv": "a28a6bd7054c71c523633befb953f874c37522e6a3b86e52bf24bf88f0dfd224",
+    "program_nonlinear/oof-predictions.csv": "ae1e0f284fea536c7d46d7edc7450d40aef1a0f37c3fafcbc2f18dd74e3421b1",
+    "program_errors/robustness/half-scores.csv": "7d00498fa5ddffa60956915aa836f73083101b7fed65c6fd1bbbf12a8090e3ea",
+    "shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b"
+  },
+  "output_sha256": {
+    "crossed-correlations.csv.gz": "7fef26d4afdeae7522a413781ae33f6931ebf01d23a68ad4e0ecbee82606134e",
+    "network-edges.csv": "96971053953e59e7fa5f103fd0f73e63d26e4f89a81482cd8705d9bd34724858"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "protocol_commit": "173f5ff5c72077d68a0d0719edf6e504d6d66055",
+  "input_sha256": {
+    "data/h5ad/WesselsSatija2023.h5ad": "5da0485aed81b23bda57b4a7b4510a394682d54911416db89b4846ff6dd34732",
+    "GSE213957_THP1-CaRPool-seq_and_GSE213957_HEX293FTstabRNA.tar.gz": "0e13c092c8128cd71406ce24c6d92a662651125cbbd886fd5af038eec86c199f",
+    "mkd/project/planning/external/wessels-rank-link-protocol.md": "179bdb837b6a2a10bdd257a5dcca65708dcdc2dc7628a3a5ec90c9057544ca4d",
+    "results/shared_panel_freeze/endpoints.csv": "a66a1c7951c3d59750577ba81f14eee91752ce6982f98adb14f2c79f151b6d5b",
+    "results/shared_panel_freeze/markers.csv": "6f0f30e3410e425e2c5760f956dd90d4c6e898aec0f5f37abd9f58ce030aa030",
+    "results/wessels_freeze/pairs.csv": "f7377a30ea2a9e571dea0284e0708fb950b6843c7e6aaed07fd069d68326b0b3",
+    "results/wessels_singles/control-roles.csv": "44db5f8130e8bbbf2f248b6212b560820014e199c47223926886bbebaa1808de"
+  },
+  "programs": 32,
+  "unique_markers": 749,
+  "eligible_pairs": 136,
+  "pairs_with_two_orders": 86,
+  "endogenous_library_features": 20631,
+  "cells_by_role": {
+    "development": 26365,
+    "single": 2146,
+    "S_control": 142,
+    "D_control": 141
+  },
+  "single_targets": 26,
+  "single_shift_genes_verified": 732,
+  "seeds": [
+    4500,
+    4501,
+    4502,
+    4503,
+    4504,
+    4505,
+    4506,
+    4507,
+    4508,
+    4509
+  ],
+  "normalization": "Full Wessels single RMS for each readout with log RMS floor 0.05.",
+  "order_definition": "Lexical order of both full construct labels. A has the first in primary and second in swapped. Parent/control A and B stay fixed.",
+  "half_assignment": "Barcode sorted; condition role, condition, construct and lane strata; S for singles and D for doubles.",
+  "partitions": {
+    "4500-A": {
+      "sorted_barcode_sha256": "899dfec2e4c74f1cc80bf740c47377535d99a5afeb473aa14ae50ea8148dbc77",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4500-B": {
+      "sorted_barcode_sha256": "dbcf1232ec55a2bfeaf53818c7d7b7c406d46853486f5d9d26377beca45db6c9",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4501-A": {
+      "sorted_barcode_sha256": "d65c14e4915a585d951a26104dd5169735df432aa065abb716af51f5dd390c4c",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4501-B": {
+      "sorted_barcode_sha256": "cdf72ae70d4e240ef6824e6c7a477f55dc42097d7cf44806dd283ed955b226fa",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4502-A": {
+      "sorted_barcode_sha256": "b390c78094bcb7703e63ab2620fd666089b251aeaab6bfb50ce780383ab425a6",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4502-B": {
+      "sorted_barcode_sha256": "704aad1a862463c7d492a414844ce99962617d8d455abcec25c87dc0c054f254",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4503-A": {
+      "sorted_barcode_sha256": "be8a567067ff76b4388273a54b2f365d94560e864e10843965d9d658830a8489",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4503-B": {
+      "sorted_barcode_sha256": "bd61d8ea56fb1aa12e90520b77f49c53385fa0ab62f32a13065e2bf2560593ce",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4504-A": {
+      "sorted_barcode_sha256": "0eb5840cab86883e1dac25a1e70f858e4cc5572abb97961fdaccc252f0271482",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4504-B": {
+      "sorted_barcode_sha256": "465052752360e2fb91774f65fd697be53229d0671061cf0cdec029d32a364244",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4505-A": {
+      "sorted_barcode_sha256": "eb5398a0bc3497497d5ac8e8a74bfc40bca50cc0a2bac3f7f145cdc60525c328",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4505-B": {
+      "sorted_barcode_sha256": "c75a18a9463d8ca4b721bf8d5f6d7a0e21e675760d7eea4510cc52ee564a8489",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4506-A": {
+      "sorted_barcode_sha256": "678b7cb13eac06af6863bfa4f3687592a9333253cb31a71b34c0056ff09baea6",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4506-B": {
+      "sorted_barcode_sha256": "fe53f42d4c5ce962d2bd2b6ba2f3e051d4461be1512a3f931a09055221a4da99",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4507-A": {
+      "sorted_barcode_sha256": "0f23431c994870332cd7b0463a2b361fee50a5a4ce95cca5ac4585ac2d6ad16c",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4507-B": {
+      "sorted_barcode_sha256": "d73938f2de516d01a0cf8c60659f78a16f0e9908830b111b3ade63d96b797f2a",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4508-A": {
+      "sorted_barcode_sha256": "bcc686aee81e07e1764a19efe256a2a6ea2dd61254353e04a93d55204b8440b1",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4508-B": {
+      "sorted_barcode_sha256": "f5bdf17017f9252df7b7b3a1ad1316f7aa81a5d25e7739515b94959b8ec4a462",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    },
+    "4509-A": {
+      "sorted_barcode_sha256": "f323e9439a05ea2b9fb0404572161d18429198ca3b74ff2bc5f70e838c1fd410",
+      "cell_counts": {
+        "development": 13182,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 71
+      }
+    },
+    "4509-B": {
+      "sorted_barcode_sha256": "8f4eaacc475144404cdb9da54ec4d4f1dc752ea6b87cdc2ce4a39ba383c7991f",
+      "cell_counts": {
+        "development": 13183,
+        "single": 1073,
+        "S_control": 71,
+        "D_control": 70
+      }
+    }
+  },
+  "output_sha256": {
+    "full-residuals.csv.gz": "74b23854f0efdef0c6957f010b06b67db2934568a1fbde30de5d4fa4f7f490c3",
+    "half-residuals.csv.gz": "499a1b46d0e374e6eba7ef2c3f04f9d81c076d3a05289a822cfef9ac1c72884b",
+    "guide-order-residuals.csv.gz": "cc76d71da2c5b300933ef67790a7b418010d78e322b9fc247d124a80f6ee459b",
+    "pair-support.csv": "a541f31588d791e49967994d209d725caf254487f90517e28410ba798dc35971"
+  }
+}

@@ -1,0 +1,4 @@
+dataset,cells_in_file,features_in_file,control_cells_before_reference_selection,single_conditions,single_conditions_ge30,pair_conditions,pair_conditions_ge30,pairs_with_both_singles,pairs_ge30_each,parents_in_eligible_pairs
+norman,111445,33694,9702,105,105,131,131,131,131,73
+wessels,30707,21052,424,28,26,158,157,158,136,24
+combosciplex,63378,27518,1451,6,6,25,25,7,7,6

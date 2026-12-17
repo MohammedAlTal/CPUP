@@ -1,0 +1,11 @@
+# Repeatability of measured single-target responses
+
+Do separate cell samples from the same single-target conditions rank activation targets similarly? The completed analysis uses the 105 measured singles and their S controls, with four signed-off primary endpoints and a separate exploratory score. [Panel decision](panel_notes_panelDecision.md) · [Review dataset](../assay_notes/assay_notes_reviewDataset.md) · [Results and figures](panel_notes_singleResponseResults.md)
+
+Within each technical lane, group single-activation cells by target and S controls by control construct. For each seed from 4500 through 4509, sort groups by role, target or construct name, and numeric lane. Sort barcodes within each group and permute them with NumPy’s default random generator. Assign consecutive shuffled cells alternately to A and B, carrying the A/B alternation across groups. Both halves are balanced to within one cell per group.
+
+Recompute the target and lane-specific control pseudobulks separately for each half. Within each panel and seed, correlate the two response vectors across targets using Spearman correlation with average ranks for ties. Report the median, range, target count and number of undefined correlations across the ten splits. A constant vector yields an undefined correlation. These splits quantify sampling repeatability within this screen. Replication across cultures would require independent experiments. [Per-split results](../../stats/genes_shift/genes_shift_repeatabilityBySeed.csv)
+
+For the three four-marker primary endpoints, compare the full score with each three-marker leave-one-out average on the same 105 targets. Signed change equals the reduced score minus the full score. Count a reversal only when the two scores have strictly opposite signs, and retain the full effect magnitude for context. Compute their Spearman rank correlation across targets for each omitted marker. All primary outcomes use the signed-off membership. [Biological rationale](panel_notes_biologicalReview.md) · [Omission results](../../stats/genes_shift/genes_shift_omissionSummary.csv)
+
+[Draft map](../README.md) · [Lane-matched program response scores](panel_notes_responseScoring.md) · [Sensitivity checks and interpretation](../score_notes/score_notes_sensitivityChecks.md)

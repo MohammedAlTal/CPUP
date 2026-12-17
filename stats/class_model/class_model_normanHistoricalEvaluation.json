@@ -1,0 +1,9 @@
+{
+  "fit_receipt_sha256": "7dab1329c190b2cb126c855155b8ec9e1e5c7d308c2ea6450206ba5c0363a813",
+  "outcome_sha256": "7deff9f20dd02cc9b11ada01d4fcefc98e3cba8f57882be0c763e72b85770dd8",
+  "pairs": 27,
+  "output_sha256": {
+    "norman-historical-common.csv.gz": "abfba2e6da0d796a8d488d7a82e79fec471d8cf399e9f864434a2f7a3ea64811",
+    "norman-historical-own.csv.gz": "fa5f811cf64b7b73f158c386fb35c5810e742ec4888bfcc285a201b70e702e05"
+  }
+}

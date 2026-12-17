@@ -1,0 +1,13 @@
+role,magnitude,model,n_pairs,n_pair_programs,mae
+primary,large,addition,71,357,1.72200375091147
+primary,large,calibrated,71,357,1.32923991232151
+primary,large,nonlinear,71,357,1.28174805427835
+primary,other,addition,104,2971,0.489527244144644
+primary,other,calibrated,104,2971,0.445936540783863
+primary,other,nonlinear,104,2971,0.462432489179659
+sensitivity,large,addition,44,77,2.05321344353802
+sensitivity,large,calibrated,44,77,1.52945465319867
+sensitivity,large,nonlinear,44,77,1.52949782752455
+sensitivity,other,addition,104,651,0.585398259220537
+sensitivity,other,calibrated,104,651,0.525951419665832
+sensitivity,other,nonlinear,104,651,0.550830875420591

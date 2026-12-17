@@ -1,0 +1,39 @@
+{
+  "source_revision": "cebd6fae655b9c585a4807daa3ac31bb764f06b4",
+  "source_sha256": {
+    "model.py": "4ae77618cc6f12a7d1f6d946fee3f7bd5c56f3e9e103073394a590ceba5a35ed",
+    "data_collator.py": "4543e16e5fd162ba935c8e7687059953503db1878189dfd33c0ecda3375428e9",
+    "preprocess.py": "e0928ef5cbbdbe5012869cf890740d972c4faa6852e22006ac8dc52846fd5c84",
+    "util.py": "3d482631610b5be35474d43b778099e8b515437a0fcde0e3f69d1eef90e05160"
+  },
+  "matched_barcode_count": 64,
+  "checked_reference_tokens_and_expression_bins": true,
+  "frozen_encoder_tensors_identical_to_upstream": 153,
+  "upstream_cpu_vs_mps_max_abs_diff": 2.980232238769531e-07,
+  "upstream_cpu_vs_mps_min_cosine": 0.9999998807907104,
+  "upstream_cpu_vs_portable_cpu_first_eight_max_abs_diff": 0.0,
+  "barcode_order_sha256": "974e64cf1be8b52abc91f99abf65896a8cde344dc4eb665dc148a2d6149eb843",
+  "torch": "2.15.0",
+  "numpy": "2.3.5",
+  "cells": "First 64 barcodes in frozen results/rna_pca/cells.csv",
+  "barcode_order_hash_format": "UTF-8 barcodes, one per line, final newline",
+  "source_repository": "https://github.com/bowang-lab/scGPT",
+  "checkpoint": "wanglab/scGPT-human",
+  "checkpoint_revision": "a24c237737a40f3720f75abb555489e9fe753be6",
+  "checkpoint_sha256": {
+    "args.json": "c18e075e018140cb8b2d9029387b9de26607a5ce6a8ccabd6ead70cd76b95d60",
+    "vocab.json": "acca93d114ca62c3f0f50debbd23e8c87f0714f4737764454f6b2b13f2e8580f",
+    "best_model.pt": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922"
+  },
+  "verified_remapped_attention_tensors": 24,
+  "portable_device": "Apple M5, PyTorch MPS",
+  "upstream_device": "CPU, float32",
+  "expression_binning_and_token_sampling_seed": 4486,
+  "tested_sequence_limit_including_cls": 1200,
+  "batch_size": 8,
+  "min_unit_norm": 0.9999999403953552,
+  "max_unit_norm": 1.0000001192092896,
+  "portable_64_encoding_seconds": 2.530652457033284,
+  "torch_threads_for_reference": 4,
+  "replay_test": "tests/test_scgpt_reference.py"
+}
