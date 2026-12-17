@@ -10,8 +10,7 @@ The [32-program marker table](../stats/panel_fixed/panel_fixed_markers.csv) reco
 
 First [prepare the study directory](../README.md#reproduce-an-analysis) and run the following from inside `cpup-study/`.
 
-- **Original Norman analysis (K562 activation).** The four compressed count and annotation files come from GEO accession GSE133344. Run `PYTHONPATH=src python -m cdse_panel` to download them and check marker coverage. The files go in `~/Library/Caches/cdse/GSE133344/` on macOS or `~/.cache/cdse/GSE133344/` on Linux. Use `--data-dir PATH` to choose another directory. [Norman downloader](../codes/assay_count/assay_count_downloadNormanFiles.py) · [Original GEO files](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344)
-- **Expanded Norman analysis (same K562 screen).** Use pertpy’s raw-count loader to download `data/h5ad/norman_2019_raw.h5ad`. Setting Scanpy’s dataset directory puts the original H5AD directly where CPUP reads it. [pertpy loader documentation](https://pertpy.scverse.org/en/1.0.3/api/data/pertpy.data.norman_2019_raw.html)
+- **Norman · K562 activation (pertpy).** The expanded Norman analyses use pertpy’s raw-count H5AD. Run the loader below to download `data/h5ad/norman_2019_raw.h5ad`. Setting Scanpy’s dataset directory puts the original H5AD directly where CPUP reads it. [pertpy loader documentation](https://pertpy.scverse.org/en/1.0.3/api/data/pertpy.data.norman_2019_raw.html)
 
   ```sh
   python -m pip install "pertpy==1.0.3"
@@ -26,7 +25,7 @@ First [prepare the study directory](../README.md#reproduce-an-analysis) and run 
   PYTHON
   ```
 
-- **Wessels analysis (THP-1 knockdown).** The H5AD for GSE213957 comes from scPerturb. Save it as `data/h5ad/WesselsSatija2023.h5ad`, creating the directory if needed. [Download the Wessels scPerturb H5AD](https://zenodo.org/records/13350497/files/WesselsSatija2023.h5ad?download=1)
+- **Wessels · THP-1 knockdown (scPerturb).** Download the Wessels H5AD from scPerturb. Save it as `data/h5ad/WesselsSatija2023.h5ad`, creating the directory if needed. [Download the Wessels scPerturb H5AD](https://zenodo.org/records/13350497/files/WesselsSatija2023.h5ad?download=1)
 
 The [dataset guide](../mkrp/assay_notes/assay_notes_publicSources.md#main-analyses) links to the recorded checksums for both screens.
 

@@ -1,8 +1,10 @@
 # Norman K562 data and release provenance
 
-Use the original filtered count matrix from Norman et al.’s K562 CRISPR activation screen. Cells received non-targeting guides, a single activation, or a pair of activations. One pooled experiment was distributed across eight sequencing channels (`gemgroup`). Those channels allow technical comparisons and control matching. Biological replication across cultures remains an open question for any follow-up. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6746554/) · [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344)
+The original four-program analysis used the filtered count matrix from Norman et al.’s K562 CRISPR activation screen. Cells received non-targeting guides, a single activation, or a pair of activations. One pooled experiment was distributed across eight sequencing channels (`gemgroup`). Those channels allow technical comparisons and control matching. Biological replication across cultures remains an open question for any follow-up. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6746554/) · [GEO series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344)
 
 ## Download and verify one release
+
+To reproduce the original marker-coverage audit, run `PYTHONPATH=src python -m cdse_panel` from the [prepared study directory](../../README.md#reproduce-an-analysis). The downloader retrieves four compressed GEO files and the audit checks marker coverage. Its cache is `~/Library/Caches/cdse/GSE133344/` on macOS and `~/.cache/cdse/GSE133344/` on Linux. Use `--data-dir PATH` to choose a different location. [Norman downloader](../../codes/assay_count/assay_count_downloadNormanFiles.py)
 
 All four objects below belong to GSE133344. The initial availability check read the annotation files and verified the matrix header by a byte-range request. The completed audit later streamed the full matrix. The review-input manifest records SHA-256 digests for all four downloads and identifies the expression measurements used for the signed-off endpoints. [Baseline audit manifest](../../stats/panel_cover/panel_cover_auditManifest.json) · [Review-input manifest](../../input/panel_k562s/panel_k562s_manifest.json)
 

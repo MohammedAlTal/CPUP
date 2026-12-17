@@ -6,7 +6,7 @@ We measure a **cell program** by averaging changes in RNA for a fixed set of mar
 
 ## What we found
 
-The Norman screen activated genes in K562 leukemia cells. We used 105 single-gene measurements, trained on 104 pairs and reserved 27 other pairs for the original test. To see whether the approach also worked in a knockdown experiment, we fitted it again in Wessels THP-1 cells. That screen supplied 26 eligible singles and 136 eligible pairs. [Norman study and data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344) · [Wessels study and data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213957)
+The Norman screen activated genes in K562 leukemia cells. We used 105 single-gene measurements, trained on 104 pairs and reserved 27 other pairs for the original test. To see whether the approach also worked in a knockdown experiment, we fitted it again in Wessels THP-1 cells. That screen supplied 26 eligible singles and 136 eligible pairs. [Retrieve the Norman data from pertpy and the Wessels data from scPerturb](input/README.md#retrieve-the-datasets)
 
 | Question | Result | Evidence |
 | --- | --- | --- |
