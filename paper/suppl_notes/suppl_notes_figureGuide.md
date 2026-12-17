@@ -14,7 +14,7 @@ The table follows the original figure register. The course manuscript numbers it
 | 4. Measured-panel forecasts | Same development pairs, 13 input markers in separate cells from 30 hidden programs | [Figure](../../stats/panel_score/panel_score_figuresMeasuredPanelGain.png) · [Scores](../../stats/panel_score/panel_score_overall.csv) · [Run All](../../books/panel_graph/panel_graph_crossPanelForecasts.ipynb) |
 | 5. Mediator knockdown | Selected Wessels pairs, reciprocal guide orders and alternative reference groups | [Figure](../../stats/media_trace/media_trace_figuresGuideOrderMarkers.png) · [Four events](../../stats/media_trace/media_trace_eventSummary.csv) · [Run All](../../books/media_pairs/media_pairs_wesselsMediatorMarkers.ipynb) |
 
-[Main paper](../first_draft/paper_manuscript_draft.md) · [Prescoring figure register](suppl_notes_headlineRegister.md) · [Supplement and source review](suppl_notes_appendix.md) · [Clean replay](../../mkdwn/usage_notes/usage_notes_manuscriptReplay.md)
+[Main paper](../first_draft/paper_manuscript_draft.md) · [Prescoring figure register](suppl_notes_headlineRegister.md) · [Supplement and source review](suppl_notes_appendix.md) · [Clean replay](../../mkrp/usage_notes/usage_notes_manuscriptReplay.md)
 
 ## Supporting figures from earlier analyses
 
@@ -27,7 +27,7 @@ The table follows the original figure register. The course manuscript numbers it
 | Does the correction improve reproducibility? | [Held-out scores](../../stats/noise_model/noise_model_figuresAccuracy.png) · [SVG](../../stats/noise_model/noise_model_figuresAccuracy.svg) | Error fell against crossed measurements. The simpler controls still led. |
 | Which links changed? | [Wessels matrices](../../stats/noise_model/noise_model_figuresWessels.png) · [Norman graph](../../stats/noise_model/noise_model_figuresNorman.png) | The matched Wessels and original Norman panels are different. Compare estimates within each screen. |
 
-The [four-figure notebook](../../books/noise_model/noise_model_networkMeasurementError.ipynb) regenerates the measurement study as editable SVG and 320-dpi PNG. The [project review](../../mkdwn/study_notes/study_notes_findings.md) maps each figure to its claim and limitations.
+The [four-figure notebook](../../books/noise_model/noise_model_networkMeasurementError.ipynb) regenerates the measurement study as editable SVG and 320-dpi PNG. The [project review](../../mkrp/study_notes/study_notes_findings.md) maps each figure to its claim and limitations.
 
 ## Original atlas
 
@@ -45,6 +45,6 @@ The seven pages of the atlas use archived predictions and measured RNA. The firs
 
 **Reading a program page.** The five named targets occur at the minimum, first quartile, median, third quartile and maximum of that program’s measured shift. The same rule selects examples on all four pages. The heatmap shows how the program ranks targets together with each of the other three programs. On the cumulative error curve, the height at a given error is the fraction of all 105 targets with an absolute error at or below that value. RNA half agreement at the foot of each page uses distinct cells. Readout agreement uses the same cells for the measured and decoded scores. [Target-level shifts](../../stats/embed_scgpt/embed_scgpt_targetShifts.csv) · [All six correlations](../../stats/embed_scgpt/embed_scgpt_programRelationships.csv) · [Rank agreement and errors](../../stats/embed_scgpt/embed_scgpt_programMetrics.csv)
 
-**Development sensitivity figure.** A supplementary chart shows how agreement with the predicted correction changes when the measured departure uses a disjoint half of the parent cells. It covers all four programs on the 104 development pairs. [Figure](../../stats/scope_check/scope_check_parentHalfResiduals.svg) · [Diagnostic and notebook](../../mkdwn/score_notes/score_notes_parentHalfResiduals.md)
+**Development sensitivity figure.** A supplementary chart shows how agreement with the predicted correction changes when the measured departure uses a disjoint half of the parent cells. It covers all four programs on the 104 development pairs. [Figure](../../stats/scope_check/scope_check_parentHalfResiduals.svg) · [Diagnostic and notebook](../../mkrp/score_notes/score_notes_parentHalfResiduals.md)
 
 [Course report](../first_draft/paper_manuscript_draft.md) · [Methods](suppl_notes_methods.md)

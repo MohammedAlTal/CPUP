@@ -8,7 +8,7 @@ Frozen settings selected before opening the original 27 Norman test pairs.
 
 | File | Description |
 | --- | --- |
-| [model_fixed_amendment.txt](model_fixed_amendment.txt) | Exact signed protocol preserved by the freeze checksum. The [reading copy](../../mkdwn/score_notes/score_notes_v1Amendment.md) links to the current design documents. |
+| [model_fixed_amendment.txt](model_fixed_amendment.txt) | Exact signed protocol preserved by the freeze checksum. The [reading copy](../../mkrp/score_notes/score_notes_v1Amendment.md) links to the current design documents. |
 
 ## Tables
 
