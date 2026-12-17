@@ -36,7 +36,7 @@ flowchart LR
 | --- | --- |
 | [paper](paper/README.md) | Chunni and Mohammed’s revised report, the scientific appendix, and the earlier manuscript draft. The revised report is available in Markdown and PDF. |
 | [mkrp](mkrp/README.md) | Scientific protocols, program definitions, model choices, validation rules and experiment-by-experiment interpretation. |
-| [input](input/README.md) | Marker lists, program definitions and compact inputs derived from the public screens. |
+| [input](input/README.md) | [Retrieve the datasets](input/README.md#retrieve-the-datasets) for Norman and Wessels. This folder also contains marker lists and program definitions. |
 | [codes](codes/README.md) | Python implementations for scoring RNA, fitting models, evaluating predictions and drawing the figures. |
 | [stats](stats/README.md) | Frozen splits, measurements, fitted predictions, comparison tables, figures and computational verification records. |
 | [books](books/README.md) | Run All notebooks for individual analyses. |
