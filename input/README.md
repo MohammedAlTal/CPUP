@@ -10,10 +10,25 @@ The [32-program marker table](../stats/panel_fixed/panel_fixed_markers.csv) reco
 
 First [prepare the study directory](../README.md#reproduce-an-analysis) and run the following from inside `cpup-study/`.
 
-- **Norman · K562 activation (GSE133344).** Run `PYTHONPATH=src python -m cdse_panel` to download the four compressed GEO files and check marker coverage. The files go in `~/Library/Caches/cdse/GSE133344/` on macOS or `~/.cache/cdse/GSE133344/` on Linux. To choose another directory, pass `--data-dir PATH`. [Norman downloader](../codes/assay_count/assay_count_downloadNormanFiles.py)
-- **Wessels · THP-1 knockdown (GSE213957).** Create `data/h5ad/` inside the study directory and save the file there as `data/h5ad/WesselsSatija2023.h5ad`. [Download the Wessels H5AD](https://zenodo.org/records/13350497/files/WesselsSatija2023.h5ad?download=1)
+- **Original Norman analysis (K562 activation).** The four compressed count and annotation files come from GEO accession GSE133344. Run `PYTHONPATH=src python -m cdse_panel` to download them and check marker coverage. The files go in `~/Library/Caches/cdse/GSE133344/` on macOS or `~/.cache/cdse/GSE133344/` on Linux. Use `--data-dir PATH` to choose another directory. [Norman downloader](../codes/assay_count/assay_count_downloadNormanFiles.py) · [Original GEO files](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344)
+- **Expanded Norman analysis (same K562 screen).** Use pertpy’s raw-count loader to download `data/h5ad/norman_2019_raw.h5ad`. Setting Scanpy’s dataset directory puts the original H5AD directly where CPUP reads it. [pertpy loader documentation](https://pertpy.scverse.org/en/1.0.3/api/data/pertpy.data.norman_2019_raw.html)
 
-The expanded Norman analyses also read `data/h5ad/norman_2019_raw.h5ad`. Its source and the checksums for both screens are in the [dataset guide](../mkrp/assay_notes/assay_notes_publicSources.md#main-analyses).
+  ```sh
+  python -m pip install "pertpy==1.0.3"
+  python - <<'PYTHON'
+  from pathlib import Path
+  import pertpy as pt
+  import scanpy as sc
+
+  sc.settings.datasetdir = Path("data/h5ad")
+  sc.settings.datasetdir.mkdir(parents=True, exist_ok=True)
+  pt.dt.norman_2019_raw()
+  PYTHON
+  ```
+
+- **Wessels analysis (THP-1 knockdown).** The H5AD for GSE213957 comes from scPerturb. Save it as `data/h5ad/WesselsSatija2023.h5ad`, creating the directory if needed. [Download the Wessels scPerturb H5AD](https://zenodo.org/records/13350497/files/WesselsSatija2023.h5ad?download=1)
+
+The [dataset guide](../mkrp/assay_notes/assay_notes_publicSources.md#main-analyses) links to the recorded checksums for both screens.
 
 ## Contents
 
