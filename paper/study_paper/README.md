@@ -2,7 +2,7 @@
 
 The authors’ revised BMEN4480 manuscript presents the rationale, principal results and limitations.
 
-[Report and supporting materials](../README.md) · [Repository guide](../../README.md)
+[Supplementary appendix (S1–S11)](../suppl_notes/suppl_notes_appendix.md) · [Report and supporting materials](../README.md) · [Repository guide](../../README.md)
 
 ## Documents
 
